@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Raag Clock</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;600&display=swap">
+<style>
+/* The palette follows the hour being played, so it is the same in light and dark themes. */
+:root{--bg:#f6c667;--ink:#2a1405;--accent:#b3261e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Mukta,system-ui,sans-serif;transition:background-color 1.5s}
+main{max-width:1080px;margin:0 auto;padding:20px 16px 48px;display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+h1{font:400 34px/1.05 "Rozha One",Georgia,serif;margin:0}
+h2{font:400 32px/1.1 "Rozha One",Georgia,serif;margin:0}
+h3{font-size:17px;margin:0 0 8px}
+p{margin:0}
+#dial{position:relative;width:min(100%,480px);margin:12px auto 0;aspect-ratio:1}
+#dial svg{width:100%;height:100%;display:block}
+#dial path{stroke:var(--bg);stroke-width:3;transition:stroke 1.5s}
+#dial text{font:600 13px Mukta,system-ui,sans-serif;text-anchor:middle;dominant-baseline:central}
+#play{position:absolute;inset:29%;border:0;border-radius:50%;background:var(--ink);color:var(--bg);font:400 clamp(22px,6vw,30px)/1.1 "Rozha One",Georgia,serif;cursor:pointer}
+#now{display:grid;gap:6px;align-content:start}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+button.small{min-height:44px;padding:0 20px;border:2px solid var(--ink);border-radius:22px;background:none;color:inherit;font:600 16px Mukta,system-ui,sans-serif;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+#picks,#settings{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+label{display:grid;gap:4px;font-weight:600;font-size:15px}
+select{min-height:44px;font:16px Mukta,system-ui,sans-serif;padding:0 10px;border:2px solid var(--ink);border-radius:8px;background:var(--bg);color:var(--ink)}
+progress{width:100%;height:6px;accent-color:var(--accent)}
+ul{list-style:none;margin:0;padding:0}
+li button{width:100%;min-height:48px;padding:8px 0;border:0;border-top:1px solid var(--ink);background:none;color:inherit;font:inherit;text-align:start;cursor:pointer}
+li button[aria-current=true]{font-weight:600}
+li button[aria-current=true] b::before{content:"Playing: "}
+a{color:inherit}
+.fine{font-size:14px}
+@media(min-width:820px){main{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 56px}#side{grid-column:2;grid-row:1/3;padding-top:16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<section>
+  <h1>Raag Clock</h1>
+  <div id="dial"><svg viewBox="-200 -200 400 400" aria-hidden="true"></svg><button id="play">Play</button></div>
+</section>
+<div id="side">
+<section id="now" aria-live="polite">
+  <p id="slot"></p>
+  <h2 id="title">Tap play</h2>
+  <p id="who"></p>
+  <p id="credit" class="fine"></p>
+  <progress id="bar" max="1" value="0" aria-label="Song progress"></progress>
+  <p id="msg"></p>
+  <div class="row"><button class="small" id="next">Next song</button></div>
+</section>
+<section style="margin-top:28px">
+  <h3>Choose, if you want to</h3>
+  <div id="picks">
+    <label>Raag<select id="raag"></select></label>
+    <label>Time<select id="time"></select></label>
+    <label>Mood<select id="mood"></select></label>
+    <label>Season<select id="season"></select></label>
+    <label>Type<select id="type"></select></label>
+    <label>Frequency tone<select id="tone"></select></label>
+  </div>
+  <h3 style="margin-top:24px">Settings</h3>
+  <div id="settings">
+    <label>Time slots<select id="slots"></select></label>
+    <label>Sama Veda chant<select id="chant"></select></label>
+    <label>Place, for sunrise<select id="place"></select></label>
+  </div>
+  <p id="sun" class="fine" style="margin-top:8px"></p>
+  <p id="toneNote" class="fine" style="margin-top:8px" hidden>The tone plays quietly under the music. Beats need stereo headphones. Do not use them while driving.</p>
+</section>
+</div>
+<section>
+  <h3 id="listHead"></h3>
+  <ul id="list"></ul>
+</section>
+</main>
+<audio id="audio" preload="auto"></audio>
+<script>
+{
+const $=id=>document.getElementById(id), audio=$("audio");
+// One entry per three-hour slot, starting at midnight: background, text, accent.
+const SKY=[["#141b3c","#f3ead2","#f0a35e"],["#3a2a5e","#f8e9dc","#ff9f80"],["#f7b98a","#33130a","#a3221c"],["#f9d56e","#2a1c05","#a8321a"],
+           ["#8fcdea","#07263a","#a82a1c"],["#f2b544","#2e1604","#8f1d1d"],["#c4472d","#fff1de","#ffd27a"],["#46204f","#fbe6ea","#ffb35c"]];
+const TONES=[["","None"],["200,202","Sleep: 2 Hz beat"],["200,206","Meditation: 6 Hz beat"],["200,210","Relaxation: 10 Hz beat"],
+             ["200,216","Focus: 16 Hz beat"],["400,440","Alertness: 40 Hz beat"],["432,432","Calm: 432 Hz"],["528,528","528 Hz tone"]];
+const hour=n=>((n%12)||12)+(n%24<12?" am":" pm"), slotName=s=>hour(s)+" to "+hour(s+3);
+// Sunrise and sunset for one day, in milliseconds, from the standard sunrise equation (within a few minutes).
+function sunTimes(date){
+  const [lat,lon]=$("place").value.split(",").map(Number), rad=Math.PI/180, noon=new Date(date); noon.setHours(12,0,0,0);
+  const n=Math.round(noon/864e5-10957.5+lon/360), J=n-lon/360, M=(357.5291+.98560028*J)%360;
+  const C=1.9148*Math.sin(M*rad)+.02*Math.sin(2*M*rad), L=(M+C+282.9372)%360;
+  const mid=J+.0053*Math.sin(M*rad)-.0069*Math.sin(2*L*rad), d=Math.asin(Math.sin(L*rad)*Math.sin(23.44*rad));
+  const w=Math.acos((Math.sin(-.833*rad)-Math.sin(lat*rad)*Math.sin(d))/(Math.cos(lat*rad)*Math.cos(d)))/rad/360;
+  return [mid-w,mid+w].map(j=>(j+10957.5)*864e5);
+}
+const DAY=864e5;
+// Fixed slots start every three hours. Sun slots split day and night into four equal parts each.
+function clockSlot(){
+  const now=Date.now();
+  if($("slots").value!=="sun")return Math.floor(new Date().getHours()/3)*3;
+  const [rise,set]=sunTimes(now);
+  if(now>=rise&&now<set)return 6+3*Math.floor((now-rise)/(set-rise)*4);
+  const [from,to]=now<rise?[sunTimes(now-DAY)[1],rise]:[set,sunTimes(now+DAY)[0]];
+  return (18+3*Math.floor((now-from)/(to-from)*4))%24;
+}
+// Rain raags belong to the monsoon and Basant raags to spring. In season they join every slot and come up sooner.
+const seasonNow=()=>{const m=new Date().getMonth();return m>=5&&m<=8?"Monsoon":m===1||m===2?"Spring":""};
+const inSeason=t=>!!t.season&&t.season===seasonNow();
+const PLACES=[["28.61,77.21","New Delhi"],["19.08,72.88","Mumbai"],["22.57,88.36","Kolkata"],["13.08,80.27","Chennai"],["12.97,77.59","Bengaluru"],
+              ["17.39,78.49","Hyderabad"],["23.02,72.57","Ahmedabad"],["18.52,73.86","Pune"],["26.91,75.79","Jaipur"],["26.85,80.95","Lucknow"],["25.32,82.97","Varanasi"],["23.26,77.41","Bhopal"]];
+const PICKS=["raag","time","mood","season","type","tone","slots","chant","place"];
+
+const SONGS=/*SONGS*/[];
+let tracks=[], current=null, wanted=false, bag=[], fails=0, slot=0, chanting=false, lastCheck=Date.now(), fading=false, began=0;
+let saved={}; try{saved=JSON.parse(localStorage.getItem("raagclock")||"{}")}catch{}
+
+function options(id,pairs){
+  const el=$(id), keep=el.options.length?el.value:(saved[id]||"");
+  el.replaceChildren(...pairs.map(([v,t])=>new Option(t,v)));
+  el.value=pairs.some(p=>p[0]===keep)?keep:"";
+}
+function fillPicks(){
+  const values=k=>[...new Set(tracks.flatMap(t=>t[k]).filter(Boolean))].sort().map(v=>[v,v]);
+  options("raag",[["","All raags"],...values("raag")]);
+  options("mood",[["","Any mood"],...values("mood")]);
+  options("season",[["","Any season"],...values("season")]);
+  options("type",[["","All"],...values("type")]);
+}
+options("slots",[["","Fixed, every 3 hours"],["sun","By sunrise and sunset"]]);
+options("chant",[["","Dawn, noon, sunset"],["off","Off"]]);
+options("place",PLACES); if(!$("place").value)$("place").value=PLACES[0][0];
+options("time",[["","Follow the clock"],...SKY.map((_,i)=>[String(i*3),slotName(i*3)])]);
+options("tone",TONES);
+
+const activeSlot=()=>$("time").value===""?clockSlot():+$("time").value;
+// Songs that match the choices. If none suit this slot, the other choices win over the time.
+function pool(){
+  const match=tracks.filter(t=>["raag","mood","season","type"].every(k=>!$(k).value||[t[k]].flat().includes($(k).value)));
+  const here=match.filter(t=>t.slot===slot||inSeason(t));
+  return {songs:here.length?here:match, offSlot:!here.length&&match.length>0};
+}
+function pickNext(){
+  const {songs}=pool(), ids=new Set(songs.map(t=>t.id));
+  bag=bag.filter(t=>ids.has(t.id));
+  if(!bag.length){
+    bag=songs.map(t=>[Math.random()*(inSeason(t)?.5:1),t]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+    if(bag.length>1&&current&&bag[0].id===current.id)bag.push(bag.shift());
+  }
+  return bag.shift();
+}
+
+const raagName=t=>t.raag==="Sama Veda"?"Sama Veda chant":"Raag "+t.raag;
+function start(track){
+  if(!track){wanted=false;audio.pause();current=null;draw();return}
+  current=track; wanted=true; fading=false; chanting=false; began=Date.now();
+  audio.volume=1; audio.src=track.src;
+  audio.play().catch(e=>{if(e.name==="NotAllowedError"){wanted=false;draw()}});
+  if("mediaSession" in navigator)navigator.mediaSession.metadata=new MediaMetadata({title:track.title,artist:track.artist||"",album:raagName(track)});
+  draw();
+}
+function next(){$("msg").textContent="";start(pickNext())}
+function toggle(){
+  $("msg").textContent="";
+  if(wanted){wanted=false;audio.pause()}
+  else if(current&&audio.src){wanted=true;audio.play().catch(()=>{wanted=false;draw()})}
+  else next();
+  tone(); draw();
+}
+
+// Optional tone: one frequency in each ear.
+let ctx,osc=[];
+function tone(){
+  osc.forEach(o=>o.stop()); osc=[];
+  const v=$("tone").value; $("toneNote").hidden=!v;
+  if(!v||!wanted)return;
+  ctx??=new AudioContext(); ctx.resume();
+  v.split(",").forEach((f,i)=>{
+    const o=ctx.createOscillator(),g=ctx.createGain(),p=ctx.createStereoPanner();
+    o.frequency.value=+f; g.gain.value=.04; p.pan.value=i?1:-1;
+    o.connect(g).connect(p).connect(ctx.destination); o.start(); osc.push(o);
+  });
+}
+
+// Runs on a timer and on playback progress, because timers slow down when the phone is locked.
+function checkSlot(){
+  const now=Date.now(), s=activeSlot(), changed=s!==slot;
+  if(changed){slot=s;bag=[]}
+  if(wanted&&chantDue(now)){const c=tracks.filter(t=>t.raag==="Sama Veda");fadeTo(()=>{start(c[Math.floor(Math.random()*c.length)]);chanting=true;draw()})}
+  else if(wanted&&chanting){if(audio.currentTime>180)fadeTo(next)}
+  else if(changed&&wanted&&!pool().songs.some(t=>t.id===current?.id))fadeTo(next);
+  else if(changed&&!wanted){current=null;audio.removeAttribute("src")}
+  lastCheck=now;
+  if(changed)draw();
+}
+// A chant is due ten minutes before sunrise, at noon and at sunset, if the player is already running then.
+function chantDue(now){
+  if($("chant").value==="off"||now-lastCheck>12e4||!tracks.some(t=>t.raag==="Sama Veda"))return false;
+  const [rise,set]=sunTimes(now), noon=new Date(now).setHours(12,0,0,0);
+  return [rise-6e5,noon,set].some(t=>lastCheck<t&&now>=t);
+}
+function fadeTo(then){
+  if(fading)return;
+  fading=true;
+  const from=Date.now(), step=setInterval(()=>{
+    if(!fading)return clearInterval(step);
+    const left=1-(Date.now()-from)/4000;
+    if(left>0)audio.volume=left; else{clearInterval(step);fading=false;audio.volume=1;if(wanted)then()}
+  },100);
+}
+
+function draw(){
+  const [bg,ink,accent]=SKY[slot/3], r=document.documentElement.style;
+  r.setProperty("--bg",bg); r.setProperty("--ink",ink); r.setProperty("--accent",accent);
+  const at=(h,d)=>{const a=(h/24*360+90)*Math.PI/180;return [Math.cos(a)*d,Math.sin(a)*d]}; // midnight at the bottom
+  const now=new Date(), [hx,hy]=at(now.getHours()+now.getMinutes()/60,190);
+  $("dial").firstElementChild.innerHTML=SKY.map(([c,i],n)=>{
+    const h=n*3,on=h===slot,R=on?182:166,a=at(h,R),b=at(h+3,R),c1=at(h+3,92),d=at(h,92),m=at(h+1.5,on?142:134);
+    return `<path d="M${a}A${R} ${R} 0 0 1 ${b}L${c1}A92 92 0 0 0 ${d}Z" fill="${c}"${on?` style="stroke:${ink}"`:""}/>`+
+      `<text x="${m[0]}" y="${m[1]}" fill="${i}">${hour(h).replace(" ","\u00a0")}</text>`}).join("")+
+    `<circle cx="${hx}" cy="${hy}" r="8" fill="${accent}"/>`;
+  $("play").textContent=wanted?"Pause":"Play";
+  $("slot").textContent=(chanting?"Sama Veda chant, then ":"")+slotName(slot)+($("time").value!==""?", chosen by you":$("slots").value==="sun"?", by the sun":", by your clock");
+  const clock=t=>new Date(t).toLocaleTimeString([],{hour:"numeric",minute:"2-digit"}), [rise,set]=sunTimes(now);
+  $("sun").textContent=`Sunrise ${clock(rise)}, sunset ${clock(set)}.`+($("slots").value==="sun"?" Each slot is a quarter of the day or night, so its real times shift from the hours on the dial.":"");
+  const {songs,offSlot}=pool();
+  $("title").textContent=current?current.title:songs.length?"Tap play":"No songs match";
+  $("who").textContent=current?`${raagName(current)}${current.artist?" · "+current.artist:""}`:songs.length?"":"Set one of the choices back to All or Any.";
+  $("credit").replaceChildren();
+  if(current?.source){
+    const text=`From ${current.source}${current.licence?", "+current.licence:""}`;
+    if(/^https:\/\//.test(current.page||"")){const a=document.createElement("a");a.href=current.page;a.textContent=text;$("credit").append(a)}
+    else $("credit").textContent=text;
+  }
+  $("listHead").textContent=!songs.length?"":offSlot?"No match in this slot, so playing from other times":`Shuffling ${songs.length} ${songs.length===1?"song":"songs"}`;
+  $("list").replaceChildren(...songs.map(t=>{
+    const li=document.createElement("li"),b=document.createElement("button"),n=document.createElement("b");
+    n.style.fontWeight="inherit"; n.textContent=t.title;
+    b.append(n,`${t.title.includes(t.raag)?"":" · "+raagName(t)}${t.artist?" · "+t.artist:""}`);
+    b.setAttribute("aria-current",String(current?.id===t.id));
+    b.onclick=()=>{$("msg").textContent="";start(t);tone()};
+    li.append(b); return li;
+  }));
+}
+
+audio.onended=()=>{fails=0;next()};
+audio.ontimeupdate=()=>{if(audio.currentTime>1)fails=0;$("bar").value=audio.duration?audio.currentTime/audio.duration:0;checkSlot()};
+function failed(){
+  if(!audio.getAttribute("src"))return;
+  if(++fails<Math.min(5,pool().songs.length))next();
+  else{wanted=false;tone();draw();$("msg").textContent="These songs would not load. Check your connection and tap play."; current=null; fails=0}
+}
+audio.onerror=failed;
+$("play").onclick=toggle; $("next").onclick=()=>{next();tone()};
+for(const id of PICKS)$(id).onchange=()=>{
+  try{localStorage.setItem("raagclock",JSON.stringify(Object.fromEntries(PICKS.map(p=>[p,$(p).value]))))}catch{}
+  if(id==="tone")return tone();
+  if(id==="chant")return;
+  slot=activeSlot(); bag=[]; fading=false; audio.volume=1;
+  if(!pool().songs.some(t=>t.id===current?.id)){if(wanted)next();else{current=null;audio.removeAttribute("src")}}
+  draw();
+};
+if("mediaSession" in navigator)for(const [a,f] of [["play",toggle],["pause",toggle],["nexttrack",next]])navigator.mediaSession.setActionHandler(a,f);
+setInterval(()=>{
+  checkSlot(); draw();
+  if(wanted&&!audio.currentTime&&Date.now()-began>25000)failed(); // the library is not answering
+},10000);
+document.addEventListener("visibilitychange",checkSlot);
+
+function useSongs(songs){
+  tracks=songs.filter(t=>/^https:\/\/(archive\.org|upload\.wikimedia\.org)\//.test(t.audio)
+    &&(!/\.(ogg|opus)$/.test(t.audio)||audio.canPlayType('audio/ogg; codecs="vorbis"')))
+    .map(t=>({...t,id:t.audio,src:t.audio,slot:+t.slot,
+      mood:(t.mood||"").split(",").map(m=>m.trim()).filter(Boolean).map(m=>m[0].toUpperCase()+m.slice(1)),
+      type:[t.type,t.region].filter(Boolean)}));
+  fillPicks(); slot=activeSlot(); draw();
+}
+// On the web, songs.json is the song list. It is read again every hour, so new songs join without a reload.
+const online=location.protocol.startsWith("http");
+async function refresh(){
+  try{
+    const r=await fetch("songs.json",{cache:"no-cache"});
+    if(!r.ok)throw new Error(r.status);
+    useSongs(await r.json());
+  }catch{if(!tracks.length)$("msg").textContent="The song list did not load. Check your connection and reload the page."}
+}
+async function boot(){
+  useSongs(SONGS);
+  if(online){await refresh();setInterval(refresh,36e5)}
+  if(tracks.length&&!current)next(); // starts by itself where the browser allows sound; otherwise Play is one tap
+}
+boot();
+}
+</script>
+</body>
+</html>
