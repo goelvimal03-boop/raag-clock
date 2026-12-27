@@ -1,11 +1,28 @@
-"""Build the player as one file that opens without a web server: python3 make_offline.py "Adi Naad.html" """
-import base64, pathlib, re, sys
+"""Build the player as one file that opens without a web server:
+
+python3 make_offline.py "Adi Naad.html" [audio-links.json]
+
+With the links file, which is kept outside this repository, the file plays every song. It is for private testing only.
+Without it, the file plays what the website plays: the songs cleared for public use.
+"""
+import base64, json, pathlib, re, sys
 
 here = pathlib.Path(__file__).resolve().parent
 page = (here / "index.html").read_text()
-for mark, name in (("/*SONGS*/[]", "songs.json"), ("/*RAAGS*/{}", "raags.json"), ("/*FREQUENCIES*/[]", "frequencies.json"), ("/*CHAKRAS*/{}", "chakras.json")):
+songs = json.loads((here / "songs.json").read_text())
+if len(sys.argv) > 2:
+    links = json.loads(pathlib.Path(sys.argv[2]).read_text())
+    for s in songs:
+        if "audio" not in s:
+            s["audio"] = links[s["id"]]
+    assert page.count("clearedOnly:true") == 1
+    page = page.replace("clearedOnly:true", "clearedOnly:false")
+data = {"/*SONGS*/[]": json.dumps(songs, ensure_ascii=False)}
+for mark, name in (("/*RAAGS*/{}", "raags.json"), ("/*FREQUENCIES*/[]", "frequencies.json"), ("/*CHAKRAS*/{}", "chakras.json")):
+    data[mark] = (here / name).read_text().strip()
+for mark, text in data.items():
     assert page.count(mark) == 1, mark
-    page = page.replace(mark, (here / name).read_text().strip().replace("<", "\\u003c"))
+    page = page.replace(mark, text.replace("<", "\\u003c"))
 
 
 def embed(path, kind):

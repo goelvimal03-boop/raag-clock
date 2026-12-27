@@ -4,14 +4,14 @@ An audio-only player that shuffles raags suited to this part of the day and move
 
 - `index.html` is the player.
 - `songs.json` is the song list. The page reads it when it opens and every hour.
-- `python3 add_songs.py batch.json` adds songs.
+- `python3 add_songs.py batch.json --links audio-links.json` adds songs. The page lists every song but plays only those with `clearance` set to `cleared`. This repository is public, so `songs.json` has no `audio` link for the others, only an `id`. Their links go in `audio-links.json`, which must stay outside the repository.
 - The clock is `PARTS` in `index.html`: the seven parts of the day in Chandogya Upanishad 2.9, following the sun, and two night watches the passage does not name. Each part plays the raags of one `slot`, so songs need no extra field. The passage names no raags and no lengths; both are this project's own step, and the page says so.
 - When the page opens, ritu, time, raag, mood, chakra and kind are set for the moment by `moment()`. If fewer than `ENOUGH` songs fit, the choices in `GIVE_WAY` open up in that order.
 - `ritu.py` says which raags belong to which of the six ritus, with sources.
 - `raags.json` holds the definition shown for each raag: `origin`, `structure`, `texture`, `tradition` (what it is said to do), `tested` (what a listening study found, or empty) and `sources` (links). Write it in your own words and keep "tradition" apart from "tested". Small letters are flat notes, `m` is natural Ma and `M` is sharp Ma.
 - `frequencies.json` is the frequency library. The browser makes each sound from `hz`, the left and right pitch. A pitch must make whole turns in 20 seconds, so use steps of 0.05 Hz.
 - `chakras.json` ties each raag to a chakra by its main note (`raags`: `vadi`, `chakra`, `source`, and `unsure` for a caution) and holds the chakra details and the hours after sunrise. Both the match and the hours are this project's own, and the page says so. A raag with no sourced main note stays out. Make no healing claims here.
-- `python3 make_offline.py "Adi Naad.html"` builds the player as one file that opens without a server.
+- `python3 make_offline.py "Adi Naad.html"` builds the player as one file that opens without a server and plays what the website plays. Add the path of `audio-links.json` for a private test copy that plays every song. Do not publish that copy.
 
 Optional song fields: `year` (of the recording), `form`, `taal` (list of names), `tempo`, `rights` (holder named by the source), `with` (accompanists), `clearance` (`cleared`, `doubtful` or `not allowed`), `clearanceNote`, `nonCommercial` (`true` or `false`) and `sargam` (`true` when the source says the note names are sung). Leave out what the source does not give.
 
@@ -19,7 +19,7 @@ Optional song fields: `year` (of the recording), `form`, `taal` (list of names),
 
 The settings are in `SITE`, near the top of the script in `index.html`. To change the name, edit `name` and `tagline` there, the `title` and `og:` lines in the head, and `manifest.webmanifest`.
 
-1. Set `clearedOnly` to `true`, so that only songs marked `cleared` play.
+1. Check that `clearedOnly` is `true`, so that only songs marked `cleared` play. The others stay in the list with a note.
 2. For a visitor count, make a free account at goatcounter.com, turn on "Allow adding visitor counts on your website" there, and put its code in `counter`.
 3. Check the owner, email and Beta label.
 4. Check the name. An "Adi Naad Academy" (adinaadgong.org) has taught gong and sound healing since 2012.

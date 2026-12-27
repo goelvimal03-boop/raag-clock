@@ -112,7 +112,6 @@
   "region": "National",
   "minutes": 34.4,
   "plays": 761,
-  "audio": "https://archive.org/download/dni.ncaa.SNA-18-ACD/SNA-18-ACD_TRACK_2.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SNA-18-ACD",
@@ -121,7 +120,8 @@
   "with": "Ustad Mehendi Hasan, Ustad Munne Khan (Tabla)",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "6684f546d2da"
  },
  {
   "note": "",
@@ -135,7 +135,6 @@
   "region": "National",
   "minutes": 36.8,
   "plays": 366,
-  "audio": "https://archive.org/download/dni.ncaa.SNA-16-ACD/SNA-16-ACD_TRACK_1.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SNA-16-ACD",
@@ -148,7 +147,8 @@
   "tempo": "Slow",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "b77b82d02a2e"
  },
  {
   "note": "",
@@ -162,7 +162,6 @@
   "region": "National",
   "minutes": 13.4,
   "plays": 366,
-  "audio": "https://archive.org/download/dni.ncaa.SNA-16-ACD/SNA-16-ACD_TRACK_2.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SNA-16-ACD",
@@ -174,7 +173,8 @@
   ],
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "8e136b005604"
  },
  {
   "note": "Concert tape that also holds other songs and bhajans. The source names Malkauns for the recording but does not say where it begins",
@@ -188,7 +188,6 @@
   "region": "National",
   "minutes": 46.5,
   "plays": 351,
-  "audio": "https://archive.org/download/dni.ncaa.SPK-82-AC/SPK-82-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SPK-82-AC",
@@ -196,7 +195,8 @@
   "rights": "Sangeet Parishad Kashi",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "9fe25da75263"
  },
  {
   "note": "Concert tape that also holds other songs and bhajans. The source names Malkauns for the recording but does not say where it begins",
@@ -210,7 +210,6 @@
   "region": "National",
   "minutes": 43.4,
   "plays": 351,
-  "audio": "https://archive.org/download/dni.ncaa.SPK-82-AC/SPK-82-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SPK-82-AC",
@@ -218,7 +217,8 @@
   "rights": "Sangeet Parishad Kashi",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "8068fd881f55"
  },
  {
   "note": "",
@@ -232,7 +232,6 @@
   "region": "National",
   "minutes": 44.3,
   "plays": 297,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-M138-AC/SKSS-M138-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-M138-AC",
@@ -240,7 +239,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "c9e332d56c02"
  },
  {
   "note": "",
@@ -254,7 +254,6 @@
   "region": "National",
   "minutes": 44.0,
   "plays": 297,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-M138-AC/SKSS-M138-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-M138-AC",
@@ -262,7 +261,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "52e6d289365b"
  },
  {
   "note": "",
@@ -276,7 +276,6 @@
   "region": "National",
   "minutes": 31.3,
   "plays": 242,
-  "audio": "https://archive.org/download/dni.ncaa.SPK-54-AC/SPK-54-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SPK-54-AC",
@@ -286,7 +285,8 @@
   "with": "Ustad Shafaat Ahmad Khan (Tabla)",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "8aacc42aa208"
  },
  {
   "note": "",
@@ -454,7 +454,6 @@
   "region": "National",
   "minutes": 47.3,
   "plays": 199,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-C25-AC/SKSS-C25-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-C25-AC",
@@ -462,7 +461,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "1b43b2d4c07a"
  },
  {
   "note": "",
@@ -476,7 +476,6 @@
   "region": "National",
   "minutes": 25.4,
   "plays": 199,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-C25-AC/SKSS-C25-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-C25-AC",
@@ -484,7 +483,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "c63af40da441"
  },
  {
   "note": "",
@@ -498,7 +498,6 @@
   "region": "National",
   "minutes": 46.8,
   "plays": 148,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-L128-AC/SKSS-L128-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-L128-AC",
@@ -506,7 +505,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "88374dcb5655"
  },
  {
   "note": "",
@@ -520,7 +520,6 @@
   "region": "National",
   "minutes": 21.6,
   "plays": 148,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-L128-AC/SKSS-L128-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-L128-AC",
@@ -528,7 +527,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "229f70aaf0bb"
  },
  {
   "note": "",
@@ -542,7 +542,6 @@
   "region": "National",
   "minutes": 7.3,
   "plays": 136,
-  "audio": "https://archive.org/download/dni.ncaa.SNA-7-ACD/SNA-7-ACD_TRACK_3.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SNA-7-ACD",
@@ -556,7 +555,8 @@
   ],
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "677e6b7811cf"
  },
  {
   "note": "",
@@ -570,7 +570,6 @@
   "region": "National",
   "minutes": 26.7,
   "plays": 113,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-D39-AC/SKSS-D39-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-D39-AC",
@@ -578,7 +577,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "554287fa97c6"
  },
  {
   "note": "Vedic chant, older than raags, so no raag is given. Early morning is our choice",
@@ -821,7 +821,6 @@
   "region": "National",
   "minutes": 4.7,
   "plays": 391,
-  "audio": "https://archive.org/download/dni.ncaa.SNA-11-ACD/SNA-11-ACD_TRACK_8.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SNA-11-ACD",
@@ -832,7 +831,8 @@
   "with": "Pandit Lalit Kumar (Tabla), Shri Sohanlal (Harmonium)",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "d586d985013d"
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -846,7 +846,6 @@
   "region": "National",
   "minutes": 9.8,
   "plays": 386,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-Q178-AC/SKSS-Q178-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-Q178-AC",
@@ -855,7 +854,8 @@
   "form": "Bhajan",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "e6442952fd5b"
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -869,7 +869,6 @@
   "region": "National",
   "minutes": 44.0,
   "plays": 244,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-B20-AC/SKSS-B20-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-B20-AC",
@@ -877,7 +876,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "94e755505dcb"
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -891,7 +891,6 @@
   "region": "National",
   "minutes": 45.0,
   "plays": 244,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-B20-AC/SKSS-B20-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-B20-AC",
@@ -899,7 +898,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "30ba9128828a"
  },
  {
   "note": "Vedic chant, older than raags, so no raag is given. Early morning is our choice",
@@ -1011,7 +1011,6 @@
   "region": "National",
   "minutes": 47.4,
   "plays": 216,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-K391-AC/SKSS-K391-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-K391-AC",
@@ -1020,7 +1019,8 @@
   "form": "Khayal",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "3bfa89b5e1e5"
  },
  {
   "note": "",
@@ -1034,7 +1034,6 @@
   "region": "National",
   "minutes": 26.9,
   "plays": 216,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-K391-AC/SKSS-K391-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-K391-AC",
@@ -1043,7 +1042,8 @@
   "form": "Khayal",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "177fa63923c1"
  },
  {
   "note": "Late morning, before noon",
@@ -1057,7 +1057,6 @@
   "region": "National",
   "minutes": 35.7,
   "plays": 214,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-J106-AC/SKSS-J106-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-J106-AC",
@@ -1065,7 +1064,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "b7666e89d14c"
  },
  {
   "note": "Late morning, before noon",
@@ -1079,7 +1079,6 @@
   "region": "National",
   "minutes": 30.7,
   "plays": 214,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-J106-AC/SKSS-J106-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-J106-AC",
@@ -1087,7 +1086,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "6929c7345115"
  },
  {
   "note": "",
@@ -1101,7 +1101,6 @@
   "region": "National",
   "minutes": 44.3,
   "plays": 205,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-T207-AC/SKSS-T207-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-T207-AC",
@@ -1109,7 +1108,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "9f4fca586e00"
  },
  {
   "note": "",
@@ -1123,7 +1123,6 @@
   "region": "National",
   "minutes": 43.3,
   "plays": 205,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-T207-AC/SKSS-T207-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-T207-AC",
@@ -1131,7 +1130,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "651475c15c1a"
  },
  {
   "note": "The archive's title says Bilaskhani Todi, but its description says Miyan ki Todi",
@@ -1145,7 +1145,6 @@
   "region": "National",
   "minutes": 42.6,
   "plays": 192,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-N424-AC/SKSS-N424-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-N424-AC",
@@ -1153,7 +1152,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "62e47089ef0d"
  },
  {
   "note": "The archive's title says Bilaskhani Todi, but its description says Miyan ki Todi",
@@ -1167,7 +1167,6 @@
   "region": "National",
   "minutes": 47.5,
   "plays": 192,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-N424-AC/SKSS-N424-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-N424-AC",
@@ -1175,7 +1174,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "75697909fc2e"
  },
  {
   "note": "",
@@ -1189,7 +1189,6 @@
   "region": "National",
   "minutes": 6.7,
   "plays": 184,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-L123-AC/SKSS-L123-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-L123-AC",
@@ -1197,7 +1196,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "3b66eb8becd8"
  },
  {
   "note": "",
@@ -1211,7 +1211,6 @@
   "region": "National",
   "minutes": 47.3,
   "plays": 294,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-B293-AC/SKSS-B293-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-B293-AC",
@@ -1219,7 +1218,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "872fb53aac44"
  },
  {
   "note": "",
@@ -1233,7 +1233,6 @@
   "region": "National",
   "minutes": 47.3,
   "plays": 215,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-D315-AC/SKSS-D315-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-D315-AC",
@@ -1241,7 +1240,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "9d9173d01427"
  },
  {
   "note": "",
@@ -1255,7 +1255,6 @@
   "region": "National",
   "minutes": 36.2,
   "plays": 215,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-D315-AC/SKSS-D315-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-D315-AC",
@@ -1263,7 +1262,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "6b1cfc69d208"
  },
  {
   "note": "",
@@ -1277,7 +1277,6 @@
   "region": "National",
   "minutes": 47.2,
   "plays": 150,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-S197-AC/SKSS-S197-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-S197-AC",
@@ -1285,7 +1284,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "bffe56a55834"
  },
  {
   "note": "",
@@ -1299,7 +1299,6 @@
   "region": "National",
   "minutes": 44.1,
   "plays": 150,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-S197-AC/SKSS-S197-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-S197-AC",
@@ -1307,7 +1306,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "a7b29118fede"
  },
  {
   "note": "",
@@ -1321,7 +1321,6 @@
   "region": "National",
   "minutes": 3.6,
   "plays": 87,
-  "audio": "https://archive.org/download/dni.ncaa.VSV-15-78RPM/VSV-15-78RPM.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.VSV-15-78RPM",
@@ -1330,7 +1329,8 @@
   "form": "Hori",
   "clearance": "doubtful",
   "clearanceNote": "An old 78 rpm record. Its copyright may have ended in India, but no release date is given and the archive asks for permission.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "1b247300ec0a"
  },
  {
   "note": "",
@@ -1394,7 +1394,6 @@
   "region": "National",
   "minutes": 43.0,
   "plays": 304,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-V228-AC/SKSS-V228-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-V228-AC",
@@ -1402,7 +1401,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "28deac5135d4"
  },
  {
   "note": "",
@@ -1416,7 +1416,6 @@
   "region": "National",
   "minutes": 18.2,
   "plays": 304,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-V228-AC/SKSS-V228-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-V228-AC",
@@ -1424,7 +1423,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "a39ee30a4887"
  },
  {
   "note": "",
@@ -1438,7 +1438,6 @@
   "region": "National",
   "minutes": 33.4,
   "plays": 289,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-L122-AC/SKSS-L122-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-L122-AC",
@@ -1446,7 +1445,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "40cc0934abe0"
  },
  {
   "note": "",
@@ -1460,7 +1460,6 @@
   "region": "National",
   "minutes": 27.2,
   "plays": 289,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-L122-AC/SKSS-L122-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-L122-AC",
@@ -1468,7 +1467,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "d5b02a306750"
  },
  {
   "note": "Light raag; often sung at any hour",
@@ -1482,7 +1482,6 @@
   "region": "National",
   "minutes": 12.4,
   "plays": 207,
-  "audio": "https://archive.org/download/dni.ncaa.SNA-9-ACD/SNA-9-ACD_TRACK_6.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SNA-9-ACD",
@@ -1496,7 +1495,8 @@
   ],
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "71a74d7d4248"
  },
  {
   "note": "",
@@ -1510,7 +1510,6 @@
   "region": "National",
   "minutes": 44.7,
   "plays": 185,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-M136-AC/SKSS-M136-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-M136-AC",
@@ -1518,7 +1517,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "c65f72a95192"
  },
  {
   "note": "",
@@ -1532,7 +1532,6 @@
   "region": "National",
   "minutes": 45.1,
   "plays": 185,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-M136-AC/SKSS-M136-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-M136-AC",
@@ -1540,7 +1539,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "dde8d384c683"
  },
  {
   "note": "Light raag; often sung at any hour",
@@ -1554,7 +1554,6 @@
   "region": "National",
   "minutes": 35.1,
   "plays": 151,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-D38-AC/SKSS-D38-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-D38-AC",
@@ -1562,7 +1561,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "080865f762c7"
  },
  {
   "note": "Light raag; often sung at any hour",
@@ -1576,7 +1576,6 @@
   "region": "National",
   "minutes": 17.0,
   "plays": 146,
-  "audio": "https://archive.org/download/dni.ncaa.SNA-6-ACD/SNA-6-ACD_TRACK_1.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SNA-6-ACD",
@@ -1590,7 +1589,8 @@
   ],
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "04a38820789e"
  },
  {
   "note": "",
@@ -1604,7 +1604,6 @@
   "region": "National",
   "minutes": 34.4,
   "plays": 127,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-M135-AC/SKSS-M135-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-M135-AC",
@@ -1612,7 +1611,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "b098a2089f9b"
  },
  {
   "note": "",
@@ -1775,7 +1775,6 @@
   "region": "National",
   "minutes": 47.1,
   "plays": 12236,
-  "audio": "https://archive.org/download/dni.ncaa.SNA-20-ACD/SNA-20-ACD_TRACK_1.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SNA-20-ACD",
@@ -1788,7 +1787,8 @@
   "tempo": "Slow, Fast",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "f8ff2e6c0f01"
  },
  {
   "note": "Some traditions place it later in the evening",
@@ -1859,7 +1859,6 @@
   "region": "National",
   "minutes": 8.8,
   "plays": 391,
-  "audio": "https://archive.org/download/dni.ncaa.SNA-11-ACD/SNA-11-ACD_TRACK_1.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SNA-11-ACD",
@@ -1872,7 +1871,8 @@
   ],
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "94de5c463e81"
  },
  {
   "note": "",
@@ -1886,7 +1886,6 @@
   "region": "National",
   "minutes": 43.6,
   "plays": 366,
-  "audio": "https://archive.org/download/dni.ncaa.SNA-19-ACD/SNA-19-ACD_TRACK_1.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SNA-19-ACD",
@@ -1895,7 +1894,8 @@
   "with": "Pandit Samta Prasad (Tabla)",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "11a9722bdd61"
  },
  {
   "note": "",
@@ -1909,7 +1909,6 @@
   "region": "National",
   "minutes": 7.1,
   "plays": 317,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-M142-AC/SKSS-M142-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-M142-AC",
@@ -1917,7 +1916,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "9d679e326b82"
  },
  {
   "note": "",
@@ -2091,7 +2091,6 @@
   "region": "National",
   "minutes": 12.2,
   "plays": 391,
-  "audio": "https://archive.org/download/dni.ncaa.SNA-11-ACD/SNA-11-ACD_TRACK_2.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SNA-11-ACD",
@@ -2102,7 +2101,8 @@
   "with": "Pandit Lalit Kumar (Tabla), Shri Sohanlal (Harmonium)",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "5cd2be18dd9f"
  },
  {
   "note": "Some sources place it at midnight or allow any hour",
@@ -2116,7 +2116,6 @@
   "region": "National",
   "minutes": 15.7,
   "plays": 366,
-  "audio": "https://archive.org/download/dni.ncaa.SNA-19-ACD/SNA-19-ACD_TRACK_2.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SNA-19-ACD",
@@ -2125,7 +2124,8 @@
   "with": "Pandit Samta Prasad (Tabla)",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "fa9e241296a3"
  },
  {
   "note": "",
@@ -2139,7 +2139,6 @@
   "region": "National",
   "minutes": 33.5,
   "plays": 268,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-D49-AC/SKSS-D49-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-D49-AC",
@@ -2147,7 +2146,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "53d974f5b212"
  },
  {
   "note": "",
@@ -2161,7 +2161,6 @@
   "region": "National",
   "minutes": 43.0,
   "plays": 266,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-T204-AC/SKSS-T204-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-T204-AC",
@@ -2169,7 +2168,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "0b6aa702b6be"
  },
  {
   "note": "",
@@ -2183,7 +2183,6 @@
   "region": "National",
   "minutes": 37.4,
   "plays": 266,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-T204-AC/SKSS-T204-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-T204-AC",
@@ -2191,7 +2190,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "5d931fa4d0b5"
  },
  {
   "note": "",
@@ -2205,7 +2205,6 @@
   "region": "National",
   "minutes": 22.5,
   "plays": 258,
-  "audio": "https://archive.org/download/dni.ncaa.SNA-10-ACD/SNA-10-ACD_TRACK_2.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SNA-10-ACD",
@@ -2216,7 +2215,8 @@
   "with": "Pandit Yogesh Samshi (Tabla), Pandit Brajeshwar Mukherjee (Harmonium)",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "ab3faa369e01"
  },
  {
   "slot": 0,
@@ -2881,7 +2881,6 @@
   "region": "National",
   "minutes": 28.8,
   "plays": 187,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-D45-AC/SKSS-D45-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-D45-AC",
@@ -2889,7 +2888,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "fa8d14601fa6"
  },
  {
   "note": "",
@@ -2903,7 +2903,6 @@
   "region": "National",
   "minutes": 27.6,
   "plays": 168,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-D46-AC/SKSS-D46-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-D46-AC",
@@ -2911,7 +2910,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "2cfb5bc07fc4"
  },
  {
   "note": "",
@@ -2925,7 +2925,6 @@
   "region": "National",
   "minutes": 3.3,
   "plays": 142,
-  "audio": "https://archive.org/download/dni.ncaa.VSV-10-78RPM/VSV-10-78RPM.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.VSV-10-78RPM",
@@ -2934,7 +2933,8 @@
   "form": "Khayal",
   "clearance": "doubtful",
   "clearanceNote": "An old 78 rpm record. Its copyright may have ended in India, but no release date is given and the archive asks for permission.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "d157f2dcd2de"
  },
  {
   "note": "",
@@ -2991,7 +2991,6 @@
   "region": "National",
   "minutes": 3.7,
   "plays": 190,
-  "audio": "https://archive.org/download/dni.ncaa.VSV-1-78RPM/VSV-1-78RPM.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.VSV-1-78RPM",
@@ -3000,7 +2999,8 @@
   "form": "Khayal",
   "clearance": "doubtful",
   "clearanceNote": "An old 78 rpm record. Its copyright may have ended in India, but no release date is given and the archive asks for permission.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "b1355b550715"
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -3014,7 +3014,6 @@
   "region": "National",
   "minutes": 14.0,
   "plays": 125,
-  "audio": "https://archive.org/download/dni.ncaa.SNA-8-ACD/SNA-8-ACD_TRACK_2.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SNA-8-ACD",
@@ -3027,7 +3026,8 @@
   ],
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "bbb61ab622f5"
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -3041,7 +3041,6 @@
   "region": "National",
   "minutes": 3.1,
   "plays": 109,
-  "audio": "https://archive.org/download/dni.ncaa.VSV-14-78RPM/VSV-14-78RPM.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.VSV-14-78RPM",
@@ -3050,7 +3049,8 @@
   "form": "Thumri",
   "clearance": "doubtful",
   "clearanceNote": "An old 78 rpm record. Its copyright may have ended in India, but no release date is given and the archive asks for permission.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "3f46713d2736"
  },
  {
   "note": "Vedic chant, older than raags, so no raag is given. Time of day is our choice",
@@ -3085,7 +3085,6 @@
   "region": "National",
   "minutes": 19.7,
   "plays": 180,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-V229-AC/SKSS-V229-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-V229-AC",
@@ -3093,7 +3092,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "b45d78fff545"
  },
  {
   "note": "",
@@ -3107,7 +3107,6 @@
   "region": "National",
   "minutes": 14.0,
   "plays": 179,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-D43-AC/SKSS-D43-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-D43-AC",
@@ -3116,7 +3115,8 @@
   "form": "Khayal",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "56458f894707"
  },
  {
   "note": "",
@@ -3130,7 +3130,6 @@
   "region": "National",
   "minutes": 8.9,
   "plays": 174,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-D41-AC/SKSS-D41-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-D41-AC",
@@ -3138,7 +3137,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "b17fa6985e70"
  },
  {
   "note": "Vedic chant, older than raags, so no raag is given. Time of day is our choice",
@@ -3173,7 +3173,6 @@
   "region": "National",
   "minutes": 3.4,
   "plays": 77,
-  "audio": "https://archive.org/download/dni.ncaa.VSV-8-78RPM/VSV-8-78RPM.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.VSV-8-78RPM",
@@ -3182,7 +3181,8 @@
   "form": "Khayal",
   "clearance": "doubtful",
   "clearanceNote": "An old 78 rpm record. Its copyright may have ended in India, but no release date is given and the archive asks for permission.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "3839a6abbc55"
  },
  {
   "note": "",
@@ -3196,7 +3196,6 @@
   "region": "National",
   "minutes": 47.1,
   "plays": 127,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-M135-AC/SKSS-M135-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-M135-AC",
@@ -3204,7 +3203,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "53bd3089f206"
  },
  {
   "note": "",
@@ -3218,7 +3218,6 @@
   "region": "National",
   "minutes": 7.4,
   "plays": 317,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-M142-AC/SKSS-M142-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-M142-AC",
@@ -3226,7 +3225,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "246760a70c45"
  },
  {
   "note": "",
@@ -3240,7 +3240,6 @@
   "region": "National",
   "minutes": 25.3,
   "plays": 176,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-P166-AC/SKSS-P166-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-P166-AC",
@@ -3248,7 +3247,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "9a851fe7999c"
  },
  {
   "note": "",
@@ -3262,7 +3262,6 @@
   "region": "National",
   "minutes": 16.3,
   "plays": 174,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-S200-AC/SKSS-S200-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-S200-AC",
@@ -3270,7 +3269,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "af5080955b54"
  },
  {
   "note": "Vedic chant, older than raags, so no raag is given. Time of day is our choice",
@@ -3305,7 +3305,6 @@
   "region": "National",
   "minutes": 11.3,
   "plays": 258,
-  "audio": "https://archive.org/download/dni.ncaa.SNA-10-ACD/SNA-10-ACD_TRACK_3.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SNA-10-ACD",
@@ -3316,7 +3315,8 @@
   "with": "Pandit Yogesh Samshi (Tabla), Pandit Brajeshwar Mukherjee (Harmonium)",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "fed01b522e5a"
  },
  {
   "note": "Some sources place it at midnight or allow any hour",
@@ -3330,7 +3330,6 @@
   "region": "National",
   "minutes": 3.6,
   "plays": 250,
-  "audio": "https://archive.org/download/dni.ncaa.VSV-18-78RPM/VSV-18-78RPM.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.VSV-18-78RPM",
@@ -3339,7 +3338,8 @@
   "form": "Bhajan",
   "clearance": "doubtful",
   "clearanceNote": "An old 78 rpm record. Its copyright may have ended in India, but no release date is given and the archive asks for permission.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "d2b05a6a3d0d"
  },
  {
   "note": "",
@@ -3353,7 +3353,6 @@
   "region": "National",
   "minutes": 14.6,
   "plays": 212,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-A12-AC/SKSS-A12-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-A12-AC",
@@ -3361,7 +3360,8 @@
   "rights": "Shri Kashi Sangeet Samaj",
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "id": "48610d6153a9"
  },
  {
   "note": "Monsoon raag; sung at any hour in the rains",
@@ -3375,7 +3375,6 @@
   "region": "National",
   "minutes": 25.2,
   "plays": 122,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-N427-AC/SKSS-N427-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-N427-AC",
@@ -3383,7 +3382,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "36db102c395c"
  },
  {
   "note": "",
@@ -3397,7 +3397,6 @@
   "region": "National",
   "minutes": 20.4,
   "plays": 132,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-M140-AC/SKSS-M140-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-M140-AC",
@@ -3405,7 +3404,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "55436996ebaa"
  },
  {
   "note": "",
@@ -3419,7 +3419,6 @@
   "region": "National",
   "minutes": 6.9,
   "plays": 111,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-K111-AC/SKSS-K111-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-K111-AC",
@@ -3428,7 +3427,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "01fe99d723f6"
  },
  {
   "note": "",
@@ -3442,7 +3442,6 @@
   "region": "National",
   "minutes": 25.2,
   "plays": 761,
-  "audio": "https://archive.org/download/dni.ncaa.SNA-18-ACD/SNA-18-ACD_TRACK_1.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SNA-18-ACD",
@@ -3451,7 +3450,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "8c6dfc34da6a"
  },
  {
   "note": "",
@@ -3465,7 +3465,6 @@
   "region": "National",
   "minutes": 9.7,
   "plays": 125,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-C26-AC/SKSS-C26-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-C26-AC",
@@ -3473,7 +3472,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "22c1fbea3125"
  },
  {
   "note": "",
@@ -3487,7 +3487,6 @@
   "region": "National",
   "minutes": 42.3,
   "plays": 208,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-B291-AC/SKSS-B291-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-B291-AC",
@@ -3495,7 +3494,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "ac29d0af1a9c"
  },
  {
   "note": "Vedic chant, older than raags, so no raag is given. Time of day is our choice",
@@ -3532,7 +3532,6 @@
   "region": "National",
   "minutes": 43.0,
   "plays": 210,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-B21-AC/SKSS-B21-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-B21-AC",
@@ -3540,7 +3539,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "75e59397052c"
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -3554,7 +3554,6 @@
   "region": "National",
   "minutes": 45.0,
   "plays": 210,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-B21-AC/SKSS-B21-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-B21-AC",
@@ -3562,7 +3561,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "0680fa3f2b52"
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -3576,7 +3576,6 @@
   "region": "National",
   "minutes": 40.4,
   "plays": 206,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-B23-AC/SKSS-B23-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-B23-AC",
@@ -3584,7 +3583,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "56a575760ea8"
  },
  {
   "note": "Vedic chant, older than raags, so no raag is given. Time of day is our choice",
@@ -3621,7 +3621,6 @@
   "region": "National",
   "minutes": 3.2,
   "plays": 143,
-  "audio": "https://archive.org/download/dni.ncaa.VSV-12-78RPM/VSV-12-78RPM.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.VSV-12-78RPM",
@@ -3630,7 +3629,8 @@
   "clearance": "doubtful",
   "clearanceNote": "An old 78 rpm record. Its copyright may have ended in India, but no release date is given and the archive asks for permission.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "2eed214ff2c9"
  },
  {
   "note": "",
@@ -3644,7 +3644,6 @@
   "region": "National",
   "minutes": 28.6,
   "plays": 135,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-T206-AC/SKSS-T206-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-T206-AC",
@@ -3652,7 +3651,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "8ca2b02feaf2"
  },
  {
   "note": "Some sources place it earlier, 6 to 9 am",
@@ -3666,7 +3666,6 @@
   "region": "National",
   "minutes": 20.8,
   "plays": 126,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-B298-AC/SKSS-B298-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-B298-AC",
@@ -3675,7 +3674,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "dcedc556ec6d"
  },
  {
   "note": "Monsoon raag; some traditions sing it in the evening or at any hour in the rains",
@@ -3716,7 +3716,6 @@
   "region": "National",
   "minutes": 3.3,
   "plays": 115,
-  "audio": "https://archive.org/download/dni.ncaa.VSV-4-78RPM/VSV-4-78RPM.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.VSV-4-78RPM",
@@ -3725,7 +3724,8 @@
   "clearance": "doubtful",
   "clearanceNote": "An old 78 rpm record. Its copyright may have ended in India, but no release date is given and the archive asks for permission.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "037fcbf6634b"
  },
  {
   "note": "Monsoon raag; some traditions sing it in the evening or at any hour in the rains",
@@ -3739,7 +3739,6 @@
   "region": "National",
   "minutes": 42.0,
   "plays": 191,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-D311-AC/SKSS-D311-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-D311-AC",
@@ -3747,7 +3746,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "577d8403830d"
  },
  {
   "note": "Vedic chant, older than raags, so no raag is given. Time of day is our choice",
@@ -3885,7 +3885,6 @@
   "region": "National",
   "minutes": 13.5,
   "plays": 191,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-M133-AC/SKSS-M133-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-M133-AC",
@@ -3893,7 +3892,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "cea25fa0168d"
  },
  {
   "note": "Some sources place it at midnight or allow any hour",
@@ -3907,7 +3907,6 @@
   "region": "National",
   "minutes": 27.6,
   "plays": 178,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-K118-AC/SKSS-K118-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-K118-AC",
@@ -3915,7 +3914,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "e736a865afa3"
  },
  {
   "note": "",
@@ -3929,7 +3929,6 @@
   "region": "National",
   "minutes": 14.6,
   "plays": 170,
-  "audio": "https://archive.org/download/dni.ncaa.SNA-3-ACD/SNA-3-ACD_TRACK_1.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SNA-3-ACD",
@@ -3943,7 +3942,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "2eb683878176"
  },
  {
   "note": "",
@@ -3957,7 +3957,6 @@
   "region": "National",
   "minutes": 31.5,
   "plays": 242,
-  "audio": "https://archive.org/download/dni.ncaa.SPK-54-AC/SPK-54-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SPK-54-AC",
@@ -3967,7 +3966,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "8a565e9d28c3"
  },
  {
   "note": "",
@@ -3981,7 +3981,6 @@
   "region": "National",
   "minutes": 46.4,
   "plays": 237,
-  "audio": "https://archive.org/download/dni.ncaa.IGNCA-PNS_25-AC/IGNCA-PNS_25-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.IGNCA-PNS_25-AC",
@@ -3995,7 +3994,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "949df033b68a"
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -4009,7 +4009,6 @@
   "region": "National",
   "minutes": 20.8,
   "plays": 604,
-  "audio": "https://archive.org/download/dni.ncaa.SPK-53-AC/SPK-53-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SPK-53-AC",
@@ -4017,7 +4016,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "8409386a50a6"
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -4031,7 +4031,6 @@
   "region": "National",
   "minutes": 30.4,
   "plays": 604,
-  "audio": "https://archive.org/download/dni.ncaa.SPK-53-AC/SPK-53-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SPK-53-AC",
@@ -4039,7 +4038,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "d9eec6541677"
  },
  {
   "note": "",
@@ -4053,7 +4053,6 @@
   "region": "National",
   "minutes": 44.3,
   "plays": 262,
-  "audio": "https://archive.org/download/dni.ncaa.IGRMS-A_563-AC/IGRMS-A_563-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.IGRMS-A_563-AC",
@@ -4061,7 +4060,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "b1a6a2ac587d"
  },
  {
   "note": "",
@@ -4075,7 +4075,6 @@
   "region": "National",
   "minutes": 47.8,
   "plays": 262,
-  "audio": "https://archive.org/download/dni.ncaa.IGRMS-A_563-AC/IGRMS-A_563-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.IGRMS-A_563-AC",
@@ -4083,7 +4082,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "73a2017ee960"
  },
  {
   "note": "",
@@ -4097,7 +4097,6 @@
   "region": "National",
   "minutes": 47.4,
   "plays": 213,
-  "audio": "https://archive.org/download/dni.ncaa.IGRMS-A_564-AC/IGRMS-A_564-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.IGRMS-A_564-AC",
@@ -4105,7 +4104,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "46b3a43112e3"
  },
  {
   "note": "",
@@ -4119,7 +4119,6 @@
   "region": "National",
   "minutes": 22.9,
   "plays": 165,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-N416-AC/SKSS-N416-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-N416-AC",
@@ -4127,7 +4126,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "3e3fa4830303"
  },
  {
   "note": "",
@@ -4141,7 +4141,6 @@
   "region": "National",
   "minutes": 26.1,
   "plays": 135,
-  "audio": "https://archive.org/download/dni.ncaa.SNA-17-ACD/SNA-17-ACD_TRACK_2.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SNA-17-ACD",
@@ -4150,7 +4149,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "481e77da64d0"
  },
  {
   "note": "",
@@ -4164,7 +4164,6 @@
   "region": "National",
   "minutes": 47.4,
   "plays": 514,
-  "audio": "https://archive.org/download/dni.ncaa.IGNCA-PNS_28-AC/IGNCA-PNS_28-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.IGNCA-PNS_28-AC",
@@ -4173,7 +4172,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "e1179d60bc41"
  },
  {
   "note": "",
@@ -4187,7 +4187,6 @@
   "region": "National",
   "minutes": 31.7,
   "plays": 165,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-N416-AC/SKSS-N416-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-N416-AC",
@@ -4195,7 +4194,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "58ec7e1327a0"
  },
  {
   "note": "",
@@ -4209,7 +4209,6 @@
   "region": "National",
   "minutes": 32.5,
   "plays": 135,
-  "audio": "https://archive.org/download/dni.ncaa.SNA-17-ACD/SNA-17-ACD_TRACK_1.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SNA-17-ACD",
@@ -4218,7 +4217,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "92e7cbbda9f4"
  },
  {
   "note": "",
@@ -4232,7 +4232,6 @@
   "region": "National",
   "minutes": 46.1,
   "plays": 130,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-Q177-AC/SKSS-Q177-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-Q177-AC",
@@ -4241,7 +4240,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "45e45ef200cc"
  },
  {
   "note": "",
@@ -4255,7 +4255,6 @@
   "region": "National",
   "minutes": 37.7,
   "plays": 130,
-  "audio": "https://archive.org/download/dni.ncaa.SKSS-Q177-AC/SKSS-Q177-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-Q177-AC",
@@ -4264,7 +4263,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "0daecc9022ef"
  },
  {
   "note": "",
@@ -4277,7 +4277,6 @@
   "season": "",
   "region": "National",
   "minutes": 4.1,
-  "audio": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Raga_Tilanga.ogg",
   "source": "Wikimedia Commons",
   "licence": "Public domain",
   "page": "https://commons.wikimedia.org/wiki/File:Raga_Tilanga.ogg",
@@ -4285,7 +4284,8 @@
   "clearanceNote": "Made in 1937. In the public domain in France, but it may still be protected in the United States.",
   "nonCommercial": true,
   "year": "1937",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "f829666eeb73"
  },
  {
   "note": "Spring raag; sung at any hour in spring",
@@ -4298,7 +4298,6 @@
   "season": "Vasant",
   "region": "National",
   "minutes": 4.2,
-  "audio": "https://upload.wikimedia.org/wikipedia/commons/5/55/Raga_Bahar.ogg",
   "source": "Wikimedia Commons",
   "licence": "Public domain",
   "page": "https://commons.wikimedia.org/wiki/File:Raga_Bahar.ogg",
@@ -4306,7 +4305,8 @@
   "clearanceNote": "Made in 1937. In the public domain in France, but it may still be protected in the United States.",
   "nonCommercial": true,
   "year": "1937",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "a1b7d6c10f0b"
  },
  {
   "note": "",
@@ -4319,7 +4319,6 @@
   "season": "",
   "region": "National",
   "minutes": 4.3,
-  "audio": "https://upload.wikimedia.org/wikipedia/commons/6/62/Raga_Adana.ogg",
   "source": "Wikimedia Commons",
   "licence": "Public domain",
   "page": "https://commons.wikimedia.org/wiki/File:Raga_Adana.ogg",
@@ -4327,7 +4326,8 @@
   "clearanceNote": "Made in 1937. In the public domain in France, but it may still be protected in the United States.",
   "nonCommercial": true,
   "year": "1937",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "0f6e2c4bd1cf"
  },
  {
   "note": "",
@@ -4340,7 +4340,6 @@
   "season": "Shishir",
   "region": "National",
   "minutes": 4.2,
-  "audio": "https://upload.wikimedia.org/wikipedia/commons/8/87/Raga_Malkounsa.ogg",
   "source": "Wikimedia Commons",
   "licence": "Public domain",
   "page": "https://commons.wikimedia.org/wiki/File:Raga_Malkounsa.ogg",
@@ -4348,7 +4347,8 @@
   "clearanceNote": "Made in 1937. In the public domain in France, but it may still be protected in the United States.",
   "nonCommercial": true,
   "year": "1937",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "3179fc0a6a9d"
  },
  {
   "note": "",
@@ -4361,7 +4361,6 @@
   "season": "Shishir",
   "region": "National",
   "minutes": 3.8,
-  "audio": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Raga_Malkounsa_2.ogg",
   "source": "Wikimedia Commons",
   "licence": "Public domain",
   "page": "https://commons.wikimedia.org/wiki/File:Raga_Malkounsa_2.ogg",
@@ -4369,7 +4368,8 @@
   "clearanceNote": "Made in 1937. In the public domain in France, but it may still be protected in the United States.",
   "nonCommercial": true,
   "year": "1937",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "dd49226b71fa"
  },
  {
   "note": "",
@@ -4382,7 +4382,6 @@
   "season": "Sharad",
   "region": "National",
   "minutes": 3.3,
-  "audio": "https://upload.wikimedia.org/wikipedia/commons/7/73/Raga_Bhairava.ogg",
   "source": "Wikimedia Commons",
   "licence": "Public domain",
   "page": "https://commons.wikimedia.org/wiki/File:Raga_Bhairava.ogg",
@@ -4390,7 +4389,8 @@
   "clearanceNote": "Made in 1937. In the public domain in France, but it may still be protected in the United States.",
   "nonCommercial": true,
   "year": "1937",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "6d28f55029e2"
  },
  {
   "note": "",
@@ -4478,7 +4478,6 @@
   "region": "National",
   "minutes": 13.9,
   "plays": 1217,
-  "audio": "https://archive.org/download/ClassicalSarodRecitalByMr.ShirazAliKhan-03Apr-2016/01_Sarod_Recital_by_Mr_Shiraz_Ali_Khan%40Ramakrishna_Mission_Delhi.mp3",
   "source": "Internet Archive: Ramakrishna Mission Delhi",
   "licence": "CC BY-NC-ND 3.0",
   "page": "https://archive.org/details/ClassicalSarodRecitalByMr.ShirazAliKhan-03Apr-2016",
@@ -4489,6 +4488,7 @@
   "clearance": "doubtful",
   "clearanceNote": "Shared by the concert's organiser, but the artist's permission is not stated.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "id": "15ea4604336c"
  }
 ]
