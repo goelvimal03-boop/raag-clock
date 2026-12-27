@@ -7,14 +7,15 @@
   "artist": "Kaustuv Kanti Ganguli",
   "type": "Classical",
   "mood": "Rainy, longing",
-  "season": "Monsoon",
+  "season": "Varsha",
   "region": "National",
   "minutes": 9.1,
   "plays": 33668,
   "audio": "https://archive.org/download/HindustaniAlaps/05%20-%20%20Kaustuv%20Kanti%20Ganguli%20-%20Raag%20Miyan%20Malhar.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/HindustaniAlaps"
+  "page": "https://archive.org/details/HindustaniAlaps",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -24,14 +25,15 @@
   "artist": "Ajoy Chakrabarty",
   "type": "Classical",
   "mood": "Deep, meditative",
-  "season": "",
+  "season": "Shishir",
   "region": "National",
   "minutes": 5.5,
   "plays": 32255,
   "audio": "https://archive.org/download/GeetinandanPart-3/2-07%20-%20%20Ajoy%20Chakrabarty%20-%20Malkauns.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/GeetinandanPart-3"
+  "page": "https://archive.org/details/GeetinandanPart-3",
+  "added": "2026-12-26"
  },
  {
   "note": "Spring raag; sung at any hour in spring",
@@ -41,14 +43,15 @@
   "artist": "Ulhas Kashalkar",
   "type": "Classical",
   "mood": "Joyful",
-  "season": "Spring",
+  "season": "Vasant",
   "region": "National",
   "minutes": 11.4,
   "plays": 27904,
   "audio": "https://archive.org/download/RaagSawaniBahar/02%20-%20%20Ulhas%20Kashalkar%20-%20Raag%20Bahar.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/RaagSawaniBahar"
+  "page": "https://archive.org/details/RaagSawaniBahar",
+  "added": "2026-12-26"
  },
  {
   "note": "Spring raag; sung at any hour in spring",
@@ -58,14 +61,15 @@
   "artist": "Omkar Dadarkar",
   "type": "Classical",
   "mood": "Joyful",
-  "season": "Spring",
+  "season": "Vasant",
   "region": "National",
   "minutes": 27.8,
   "plays": 16744,
   "audio": "https://archive.org/download/RaagBaharGaudMalharYaman_201811/01%20-%20%20Omkar%20Dadarkar%20-%20Raag%20Bahar.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/RaagBaharGaudMalharYaman_201811"
+  "page": "https://archive.org/details/RaagBaharGaudMalharYaman_201811",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -82,7 +86,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SNA-18-ACD/SNA-18-ACD_TRACK_2.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SNA-18-ACD"
+  "page": "https://archive.org/details/dni.ncaa.SNA-18-ACD",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -99,7 +104,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SNA-16-ACD/SNA-16-ACD_TRACK_1.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SNA-16-ACD"
+  "page": "https://archive.org/details/dni.ncaa.SNA-16-ACD",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -116,7 +122,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SNA-16-ACD/SNA-16-ACD_TRACK_2.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SNA-16-ACD"
+  "page": "https://archive.org/details/dni.ncaa.SNA-16-ACD",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -126,14 +133,15 @@
   "artist": "Pandit Omkarnath Thakur",
   "type": "Classical",
   "mood": "Deep, meditative",
-  "season": "",
+  "season": "Shishir",
   "region": "National",
   "minutes": 46.5,
   "plays": 351,
   "audio": "https://archive.org/download/dni.ncaa.SPK-82-AC/SPK-82-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SPK-82-AC"
+  "page": "https://archive.org/details/dni.ncaa.SPK-82-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -143,14 +151,15 @@
   "artist": "Pandit Omkarnath Thakur",
   "type": "Classical",
   "mood": "Deep, meditative",
-  "season": "",
+  "season": "Shishir",
   "region": "National",
   "minutes": 43.4,
   "plays": 351,
   "audio": "https://archive.org/download/dni.ncaa.SPK-82-AC/SPK-82-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SPK-82-AC"
+  "page": "https://archive.org/details/dni.ncaa.SPK-82-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -160,14 +169,15 @@
   "artist": "Ustad Bade Ghulam Ali Khan, Pandit Omkarnath Thakur, Ustad Abdul Karim Khan, Vidushi Kesarbai Kerkar, Ustad Amir Khan, Dr. Prabha Atre, Pandit Dattatraya Vishnu Paluskar, Vidushi Gangubai Hangal, Pandit Bhimsen Joshi, Pandit Jasraj",
   "type": "Classical",
   "mood": "Deep, meditative",
-  "season": "",
+  "season": "Shishir",
   "region": "National",
   "minutes": 44.3,
   "plays": 297,
   "audio": "https://archive.org/download/dni.ncaa.SKSS-M138-AC/SKSS-M138-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-M138-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-M138-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -177,14 +187,15 @@
   "artist": "Ustad Bade Ghulam Ali Khan, Pandit Omkarnath Thakur, Ustad Abdul Karim Khan, Vidushi Kesarbai Kerkar, Ustad Amir Khan, Dr. Prabha Atre, Pandit Dattatraya Vishnu Paluskar, Vidushi Gangubai Hangal, Pandit Bhimsen Joshi, Pandit Jasraj",
   "type": "Classical",
   "mood": "Deep, meditative",
-  "season": "",
+  "season": "Shishir",
   "region": "National",
   "minutes": 44.0,
   "plays": 297,
   "audio": "https://archive.org/download/dni.ncaa.SKSS-M138-AC/SKSS-M138-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-M138-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-M138-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -201,7 +212,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SPK-54-AC/SPK-54-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SPK-54-AC"
+  "page": "https://archive.org/details/dni.ncaa.SPK-54-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -218,7 +230,8 @@
   "audio": "https://archive.org/download/Anaahata/10%20-%20%20Milind%20Malshe%20-%20Raag%20Sohani.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/Anaahata"
+  "page": "https://archive.org/details/Anaahata",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -235,7 +248,8 @@
   "audio": "https://archive.org/download/HindustaniAlaps/04%20-%20%20Kaustuv%20Kanti%20Ganguli%20-%20Raag%20Lalit.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/HindustaniAlaps"
+  "page": "https://archive.org/details/HindustaniAlaps",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -252,7 +266,8 @@
   "audio": "https://archive.org/download/RaagShreeLalitPanchamBhairaviThumri/02%20-%20%20Kaustuv%20Kanti%20Ganguli%20-%20Raag%20Lalit%20Pancham.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/RaagShreeLalitPanchamBhairaviThumri"
+  "page": "https://archive.org/details/RaagShreeLalitPanchamBhairaviThumri",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -269,7 +284,8 @@
   "audio": "https://archive.org/download/RaagBhatiyarBhairaviThumri/01%20-%20%20Kaustuv%20Kanti%20Ganguli%20-%20Raag%20Bhatiyar.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/RaagBhatiyarBhairaviThumri"
+  "page": "https://archive.org/details/RaagBhatiyarBhairaviThumri",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -286,7 +302,8 @@
   "audio": "https://archive.org/download/RaagLalitBibhas/01%20-%20%20Omkar%20Dadarkar%20-%20Raag%20Lalit.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/RaagLalitBibhas"
+  "page": "https://archive.org/details/RaagLalitBibhas",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -303,7 +320,8 @@
   "audio": "https://archive.org/download/RaagLalitBibhas/02%20-%20%20Omkar%20Dadarkar%20-%20Raag%20Bibhas.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/RaagLalitBibhas"
+  "page": "https://archive.org/details/RaagLalitBibhas",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -320,7 +338,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-C25-AC/SKSS-C25-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-C25-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-C25-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -337,7 +356,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-C25-AC/SKSS-C25-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-C25-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-C25-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -354,7 +374,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-L128-AC/SKSS-L128-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-L128-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-L128-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -371,7 +392,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-L128-AC/SKSS-L128-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-L128-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-L128-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -388,7 +410,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SNA-7-ACD/SNA-7-ACD_TRACK_3.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SNA-7-ACD"
+  "page": "https://archive.org/details/dni.ncaa.SNA-7-ACD",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -405,7 +428,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-D39-AC/SKSS-D39-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-D39-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-D39-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "Vedic chant, older than raags, so no raag is given. Early morning is our choice",
@@ -422,7 +446,8 @@
   "audio": "https://archive.org/download/samaveda-samhita-audio-pri/01%20AGNEYAM%20PRI.mp3",
   "source": "Internet Archive: P R Iyer",
   "licence": "CC BY-NC-ND 4.0",
-  "page": "https://archive.org/details/samaveda-samhita-audio-pri"
+  "page": "https://archive.org/details/samaveda-samhita-audio-pri",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -439,7 +464,8 @@
   "audio": "https://archive.org/download/Anaahata/14%20-%20%20Milind%20Malshe%20-%20Raag%20Jogiya.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/Anaahata"
+  "page": "https://archive.org/details/Anaahata",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -456,7 +482,8 @@
   "audio": "https://archive.org/download/GeetinandanPart-3/1-02%20-%20%20Ajoy%20Chakrabarty%20-%20Bairagi.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/GeetinandanPart-3"
+  "page": "https://archive.org/details/GeetinandanPart-3",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -473,7 +500,8 @@
   "audio": "https://archive.org/download/GeetinandanPart-3/1-04%20-%20%20Ajoy%20Chakrabarty%20-%20Nat%20Bhairon.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/GeetinandanPart-3"
+  "page": "https://archive.org/details/GeetinandanPart-3",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -490,7 +518,8 @@
   "audio": "https://archive.org/download/GeetinandanPart-3/1-05%20-%20%20Ajoy%20Chakrabarty%20-%20Aahir%20Bhairon.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/GeetinandanPart-3"
+  "page": "https://archive.org/details/GeetinandanPart-3",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -500,14 +529,15 @@
   "artist": "Kumar Gandharva",
   "type": "Classical",
   "mood": "Devotional, calm",
-  "season": "",
+  "season": "Sharad",
   "region": "National",
   "minutes": 24.3,
   "plays": 20526,
   "audio": "https://archive.org/download/RaagBhairavDhani/01%20-%20%20Kumar%20Gandharva%20-%20Raag%20Bhairav.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/RaagBhairavDhani"
+  "page": "https://archive.org/details/RaagBhairavDhani",
+  "added": "2026-12-26"
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -524,7 +554,8 @@
   "audio": "https://archive.org/download/RaagShreeLalitPanchamBhairaviThumri/03%20-%20%20Kaustuv%20Kanti%20Ganguli%20-%20Bhairavi%20Thumri.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/RaagShreeLalitPanchamBhairaviThumri"
+  "page": "https://archive.org/details/RaagShreeLalitPanchamBhairaviThumri",
+  "added": "2026-12-26"
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -541,7 +572,8 @@
   "audio": "https://archive.org/download/RaagBihagBhairaviDadra/02%20-%20%20Omkar%20Dadarkar%20-%20Bhairavi%20Dadra.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/RaagBihagBhairaviDadra"
+  "page": "https://archive.org/details/RaagBihagBhairaviDadra",
+  "added": "2026-12-26"
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -558,7 +590,8 @@
   "audio": "https://archive.org/download/RaagBhatiyarBhairaviThumri/02%20-%20%20Kaustuv%20Kanti%20Ganguli%20-%20Bhairavi%20Thumri.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/RaagBhatiyarBhairaviThumri"
+  "page": "https://archive.org/details/RaagBhatiyarBhairaviThumri",
+  "added": "2026-12-26"
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -575,7 +608,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SNA-11-ACD/SNA-11-ACD_TRACK_8.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SNA-11-ACD"
+  "page": "https://archive.org/details/dni.ncaa.SNA-11-ACD",
+  "added": "2026-12-26"
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -592,7 +626,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-Q178-AC/SKSS-Q178-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-Q178-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-Q178-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -609,7 +644,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-B20-AC/SKSS-B20-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-B20-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-B20-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -626,7 +662,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-B20-AC/SKSS-B20-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-B20-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-B20-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "Vedic chant, older than raags, so no raag is given. Early morning is our choice",
@@ -643,7 +680,8 @@
   "audio": "https://archive.org/download/samaveda-samhita-audio-pri/02.AINDRAM%20PRI.mp3",
   "source": "Internet Archive: P R Iyer",
   "licence": "CC BY-NC-ND 4.0",
-  "page": "https://archive.org/details/samaveda-samhita-audio-pri"
+  "page": "https://archive.org/details/samaveda-samhita-audio-pri",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -660,7 +698,8 @@
   "audio": "https://archive.org/download/HindustaniAlaps/03%20-%20%20Kaustuv%20Kanti%20Ganguli%20-%20Raag%20Bilaskhani%20Todi.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/HindustaniAlaps"
+  "page": "https://archive.org/details/HindustaniAlaps",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -677,7 +716,8 @@
   "audio": "https://archive.org/download/GeetinandanPart-3/1-03%20-%20%20Ajoy%20Chakrabarty%20-%20Bilaskhani%20Todi.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/GeetinandanPart-3"
+  "page": "https://archive.org/details/GeetinandanPart-3",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -694,7 +734,8 @@
   "audio": "https://archive.org/download/GeetinandanPart-3/1-06%20-%20%20Ajoy%20Chakrabarty%20-%20Todi.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/GeetinandanPart-3"
+  "page": "https://archive.org/details/GeetinandanPart-3",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -711,7 +752,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-K391-AC/SKSS-K391-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-K391-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-K391-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -728,7 +770,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-K391-AC/SKSS-K391-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-K391-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-K391-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "Late morning, before noon",
@@ -745,7 +788,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-J106-AC/SKSS-J106-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-J106-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-J106-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "Late morning, before noon",
@@ -762,7 +806,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-J106-AC/SKSS-J106-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-J106-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-J106-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -779,7 +824,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-T207-AC/SKSS-T207-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-T207-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-T207-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -796,7 +842,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-T207-AC/SKSS-T207-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-T207-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-T207-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -813,7 +860,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-N424-AC/SKSS-N424-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-N424-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-N424-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -830,7 +878,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-N424-AC/SKSS-N424-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-N424-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-N424-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -847,7 +896,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-L123-AC/SKSS-L123-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-L123-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-L123-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -857,14 +907,15 @@
   "artist": "Pandit Bhimsen Joshi, Pandit Ramakrishna Buwa Vaze, Vidushi Malini Rajurkar, Ustad Munawar Ali Khan",
   "type": "Classical",
   "mood": "Bright, relaxed",
-  "season": "",
+  "season": "Grishma",
   "region": "National",
   "minutes": 47.3,
   "plays": 294,
   "audio": "https://archive.org/download/dni.ncaa.SKSS-B293-AC/SKSS-B293-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-B293-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-B293-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -874,14 +925,15 @@
   "artist": "Pandit Kumar Gandharva, Pandit Bhimsen Joshi, Pandit Dattatreya Vishnu Paluskar, Vidushi Kishori Amonkar, Pandit Krishna Rao Shankar Pandit",
   "type": "Classical",
   "mood": "Bright, relaxed",
-  "season": "",
+  "season": "Grishma",
   "region": "National",
   "minutes": 47.3,
   "plays": 215,
   "audio": "https://archive.org/download/dni.ncaa.SKSS-D315-AC/SKSS-D315-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-D315-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-D315-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -891,14 +943,15 @@
   "artist": "Pandit Kumar Gandharva, Pandit Bhimsen Joshi, Pandit Dattatreya Vishnu Paluskar, Vidushi Kishori Amonkar, Pandit Krishna Rao Shankar Pandit",
   "type": "Classical",
   "mood": "Bright, relaxed",
-  "season": "",
+  "season": "Grishma",
   "region": "National",
   "minutes": 36.2,
   "plays": 215,
   "audio": "https://archive.org/download/dni.ncaa.SKSS-D315-AC/SKSS-D315-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-D315-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-D315-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -908,14 +961,15 @@
   "artist": "Pandit Jasraj, Pandit Kumar Gandharva, Vidushi Manjari Alegaonkar, Pandit Mallikarjun Mansur, Roshan Ara Begum, Pandit Satyasheel Deshpande, Pandit Vasav Rao Rajguru, Pandit R. B Jadav",
   "type": "Classical",
   "mood": "Bright, relaxed",
-  "season": "",
+  "season": "Grishma",
   "region": "National",
   "minutes": 47.2,
   "plays": 150,
   "audio": "https://archive.org/download/dni.ncaa.SKSS-S197-AC/SKSS-S197-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-S197-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-S197-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -925,14 +979,15 @@
   "artist": "Pandit Jasraj, Pandit Kumar Gandharva, Vidushi Manjari Alegaonkar, Pandit Mallikarjun Mansur, Roshan Ara Begum, Pandit Satyasheel Deshpande, Pandit Vasav Rao Rajguru, Pandit R. B Jadav",
   "type": "Classical",
   "mood": "Bright, relaxed",
-  "season": "",
+  "season": "Grishma",
   "region": "National",
   "minutes": 44.1,
   "plays": 150,
   "audio": "https://archive.org/download/dni.ncaa.SKSS-S197-AC/SKSS-S197-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-S197-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-S197-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -942,14 +997,15 @@
   "artist": "Pandit Narayanrao Vyas",
   "type": "Semi-classical",
   "mood": "Bright, relaxed",
-  "season": "",
+  "season": "Grishma",
   "region": "National",
   "minutes": 3.6,
   "plays": 87,
   "audio": "https://archive.org/download/dni.ncaa.VSV-15-78RPM/VSV-15-78RPM.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.VSV-15-78RPM"
+  "page": "https://archive.org/details/dni.ncaa.VSV-15-78RPM",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -966,7 +1022,8 @@
   "audio": "https://archive.org/download/GeetinandanPart-3/2-02%20-%20%20Ajoy%20Chakrabarty%20-%20Multani.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/GeetinandanPart-3"
+  "page": "https://archive.org/details/GeetinandanPart-3",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -983,7 +1040,8 @@
   "audio": "https://archive.org/download/RaagBhairavDhani/02%20-%20%20Kumar%20Gandharva%20-%20Raag%20Dhani.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/RaagBhairavDhani"
+  "page": "https://archive.org/details/RaagBhairavDhani",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -1000,7 +1058,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-V228-AC/SKSS-V228-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-V228-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-V228-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -1017,7 +1076,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-V228-AC/SKSS-V228-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-V228-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-V228-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -1034,7 +1094,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-L122-AC/SKSS-L122-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-L122-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-L122-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -1051,7 +1112,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-L122-AC/SKSS-L122-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-L122-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-L122-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "Light raag; often sung at any hour",
@@ -1068,7 +1130,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SNA-9-ACD/SNA-9-ACD_TRACK_6.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SNA-9-ACD"
+  "page": "https://archive.org/details/dni.ncaa.SNA-9-ACD",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -1085,7 +1148,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-M136-AC/SKSS-M136-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-M136-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-M136-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -1102,7 +1166,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-M136-AC/SKSS-M136-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-M136-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-M136-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "Light raag; often sung at any hour",
@@ -1119,7 +1184,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-D38-AC/SKSS-D38-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-D38-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-D38-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "Light raag; often sung at any hour",
@@ -1136,7 +1202,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SNA-6-ACD/SNA-6-ACD_TRACK_1.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SNA-6-ACD"
+  "page": "https://archive.org/details/dni.ncaa.SNA-6-ACD",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -1153,7 +1220,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-M135-AC/SKSS-M135-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-M135-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-M135-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -1170,7 +1238,8 @@
   "audio": "https://archive.org/download/HindustaniAlaps/01%20-%20%20Kaustuv%20Kanti%20Ganguli%20-%20Raag%20Puriya%20Dhanashree.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/HindustaniAlaps"
+  "page": "https://archive.org/details/HindustaniAlaps",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -1180,14 +1249,15 @@
   "artist": "Kaustuv Kanti Ganguli",
   "type": "Classical",
   "mood": "Prayerful, serious",
-  "season": "",
+  "season": "Grishma",
   "region": "National",
   "minutes": 6.5,
   "plays": 33668,
   "audio": "https://archive.org/download/HindustaniAlaps/06%20-%20%20Kaustuv%20Kanti%20Ganguli%20-%20Raag%20Marwa.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/HindustaniAlaps"
+  "page": "https://archive.org/details/HindustaniAlaps",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -1204,7 +1274,8 @@
   "audio": "https://archive.org/download/HindustaniAlaps/07%20-%20%20Kaustuv%20Kanti%20Ganguli%20-%20Raag%20Yaman.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/HindustaniAlaps"
+  "page": "https://archive.org/details/HindustaniAlaps",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -1214,14 +1285,15 @@
   "artist": "Kaustuv Kanti Ganguli",
   "type": "Classical",
   "mood": "Prayerful, serious",
-  "season": "",
+  "season": "Hemant",
   "region": "National",
   "minutes": 66.2,
   "plays": 18487,
   "audio": "https://archive.org/download/RaagShreeLalitPanchamBhairaviThumri/01%20-%20%20Kaustuv%20Kanti%20Ganguli%20-%20Raag%20Shree.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/RaagShreeLalitPanchamBhairaviThumri"
+  "page": "https://archive.org/details/RaagShreeLalitPanchamBhairaviThumri",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -1238,7 +1310,8 @@
   "audio": "https://archive.org/download/RaagBhoopaliGavti/01%20-%20%20Omkar%20Dadarkar%20-%20Raag%20Bhoopali.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/RaagBhoopaliGavti"
+  "page": "https://archive.org/details/RaagBhoopaliGavti",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -1255,7 +1328,8 @@
   "audio": "https://archive.org/download/RaagBaharGaudMalharYaman_201811/03%20-%20%20Omkar%20Dadarkar%20-%20Raag%20Yaman.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/RaagBaharGaudMalharYaman_201811"
+  "page": "https://archive.org/details/RaagBaharGaudMalharYaman_201811",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -1272,7 +1346,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SNA-20-ACD/SNA-20-ACD_TRACK_1.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SNA-20-ACD"
+  "page": "https://archive.org/details/dni.ncaa.SNA-20-ACD",
+  "added": "2026-12-26"
  },
  {
   "note": "Some traditions place it later in the evening",
@@ -1289,7 +1364,8 @@
   "audio": "https://archive.org/download/RaagKedarJog/01%20-%20%20Ajoy%20Chakrabarty%20-%20Raag%20Kedar.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/RaagKedarJog"
+  "page": "https://archive.org/details/RaagKedarJog",
+  "added": "2026-12-26"
  },
  {
   "note": "Some traditions place it later in the evening",
@@ -1306,7 +1382,8 @@
   "audio": "https://archive.org/download/RaagJogHameer/02%20-%20%20Brajeshwar%20Mukherjee%20-%20Raag%20Hameer.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/RaagJogHameer"
+  "page": "https://archive.org/details/RaagJogHameer",
+  "added": "2026-12-26"
  },
  {
   "note": "From Carnatic music; timing varies",
@@ -1323,7 +1400,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SNA-11-ACD/SNA-11-ACD_TRACK_1.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SNA-11-ACD"
+  "page": "https://archive.org/details/dni.ncaa.SNA-11-ACD",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -1340,7 +1418,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SNA-19-ACD/SNA-19-ACD_TRACK_1.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SNA-19-ACD"
+  "page": "https://archive.org/details/dni.ncaa.SNA-19-ACD",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -1357,7 +1436,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-M142-AC/SKSS-M142-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-M142-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-M142-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -1374,7 +1454,8 @@
   "audio": "https://archive.org/download/HindustaniAlaps/02%20-%20%20Kaustuv%20Kanti%20Ganguli%20-%20Raag%20Desh.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/HindustaniAlaps"
+  "page": "https://archive.org/details/HindustaniAlaps",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -1391,7 +1472,8 @@
   "audio": "https://archive.org/download/GeetinandanPart-3/2-04%20-%20%20Ajoy%20Chakrabarty%20-%20Maru%20Bihag.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/GeetinandanPart-3"
+  "page": "https://archive.org/details/GeetinandanPart-3",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -1408,7 +1490,8 @@
   "audio": "https://archive.org/download/RaagBihagBhairaviDadra/01%20-%20%20Omkar%20Dadarkar%20-%20Raag%20Bihag.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/RaagBihagBhairaviDadra"
+  "page": "https://archive.org/details/RaagBihagBhairaviDadra",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -1425,7 +1508,8 @@
   "audio": "https://archive.org/download/RaagKedarJog/02%20-%20%20Ajoy%20Chakrabarty%20-%20Raag%20Jog.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/RaagKedarJog"
+  "page": "https://archive.org/details/RaagKedarJog",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -1442,7 +1526,8 @@
   "audio": "https://archive.org/download/RaagBihag/01%20-%20%20Deborshee%20Bhattacharya%20-%20Raag%20Bihag.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/RaagBihag"
+  "page": "https://archive.org/details/RaagBihag",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -1459,7 +1544,8 @@
   "audio": "https://archive.org/download/RaagJogHameer/01%20-%20%20Brajeshwar%20Mukherjee%20-%20Raag%20Jog.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/RaagJogHameer"
+  "page": "https://archive.org/details/RaagJogHameer",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -1476,7 +1562,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SNA-11-ACD/SNA-11-ACD_TRACK_2.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SNA-11-ACD"
+  "page": "https://archive.org/details/dni.ncaa.SNA-11-ACD",
+  "added": "2026-12-26"
  },
  {
   "note": "Some sources place it at midnight or allow any hour",
@@ -1493,7 +1580,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SNA-19-ACD/SNA-19-ACD_TRACK_2.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SNA-19-ACD"
+  "page": "https://archive.org/details/dni.ncaa.SNA-19-ACD",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -1510,7 +1598,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-D49-AC/SKSS-D49-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-D49-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-D49-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -1527,7 +1616,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-T204-AC/SKSS-T204-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-T204-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-T204-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -1544,7 +1634,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-T204-AC/SKSS-T204-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-T204-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-T204-AC",
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -1561,7 +1652,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SNA-10-ACD/SNA-10-ACD_TRACK_2.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SNA-10-ACD"
+  "page": "https://archive.org/details/dni.ncaa.SNA-10-ACD",
+  "added": "2026-12-26"
  },
  {
   "slot": 0,
@@ -1575,7 +1667,9 @@
   "audio": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Rag_Adana_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Adana_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Adana_-_NCERT.ogg",
+  "minutes": 13.5,
+  "added": "2026-12-26"
  },
  {
   "slot": 6,
@@ -1589,7 +1683,9 @@
   "audio": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Rag_Ahir_Bhairav_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Ahir_Bhairav_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Ahir_Bhairav_-_NCERT.ogg",
+  "minutes": 11.5,
+  "added": "2026-12-26"
  },
  {
   "slot": 3,
@@ -1598,12 +1694,14 @@
   "artist": "NCERT recording",
   "type": "Classical",
   "mood": "Joyful",
-  "season": "Spring",
+  "season": "Vasant",
   "region": "National",
   "audio": "https://upload.wikimedia.org/wikipedia/commons/8/83/Rag_Basant_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Basant_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Basant_-_NCERT.ogg",
+  "minutes": 12.9,
+  "added": "2026-12-26"
  },
  {
   "slot": 15,
@@ -1617,7 +1715,9 @@
   "audio": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Rag_Bhimpalasi_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Bhimpalasi_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Bhimpalasi_-_NCERT.ogg",
+  "minutes": 15.2,
+  "added": "2026-12-26"
  },
  {
   "slot": 0,
@@ -1631,7 +1731,9 @@
   "audio": "https://upload.wikimedia.org/wikipedia/commons/a/af/Rag_Darbari_Kanhada_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Darbari_Kanhada_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Darbari_Kanhada_-_NCERT.ogg",
+  "minutes": 12.4,
+  "added": "2026-12-26"
  },
  {
   "slot": 9,
@@ -1645,7 +1747,9 @@
   "audio": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Rag_Desi_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Desi_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Desi_-_NCERT.ogg",
+  "minutes": 13.0,
+  "added": "2026-12-26"
  },
  {
   "slot": 21,
@@ -1659,7 +1763,9 @@
   "audio": "https://upload.wikimedia.org/wikipedia/commons/2/29/Rag_Durga_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Durga_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Durga_-_NCERT.ogg",
+  "minutes": 13.4,
+  "added": "2026-12-26"
  },
  {
   "slot": 12,
@@ -1668,12 +1774,14 @@
   "artist": "NCERT recording",
   "type": "Classical",
   "mood": "Rainy, joyful",
-  "season": "Monsoon",
+  "season": "Varsha",
   "region": "National",
   "audio": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Rag_Gaur_Malhar_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Gaur_Malhar_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Gaur_Malhar_-_NCERT.ogg",
+  "minutes": 10.0,
+  "added": "2026-12-26"
  },
  {
   "slot": 12,
@@ -1682,12 +1790,14 @@
   "artist": "NCERT recording",
   "type": "Classical",
   "mood": "Bright, relaxed",
-  "season": "",
+  "season": "Grishma",
   "region": "National",
   "audio": "https://upload.wikimedia.org/wikipedia/commons/8/85/Rag_Gaur_Sarang_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Gaur_Sarang_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Gaur_Sarang_-_NCERT.ogg",
+  "minutes": 12.7,
+  "added": "2026-12-26"
  },
  {
   "slot": 18,
@@ -1701,7 +1811,9 @@
   "audio": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Rag_Hamir_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Hamir_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Hamir_-_NCERT.ogg",
+  "minutes": 13.2,
+  "added": "2026-12-26"
  },
  {
   "slot": 18,
@@ -1715,7 +1827,9 @@
   "audio": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Rag_Hans_Dhwani_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Hans_Dhwani_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Hans_Dhwani_-_NCERT.ogg",
+  "minutes": 14.2,
+  "added": "2026-12-26"
  },
  {
   "slot": 6,
@@ -1724,12 +1838,14 @@
   "artist": "NCERT recording",
   "type": "Classical",
   "mood": "Heroic",
-  "season": "Spring",
+  "season": "Vasant",
   "region": "National",
   "audio": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Rag_Hindol_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Hindol_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Hindol_-_NCERT.ogg",
+  "minutes": 12.8,
+  "added": "2026-12-26"
  },
  {
   "slot": 21,
@@ -1743,7 +1859,9 @@
   "audio": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Rag_Jai_Jai_Wanti_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Jai_Jai_Wanti_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Jai_Jai_Wanti_-_NCERT.ogg",
+  "minutes": 7.4,
+  "added": "2026-12-26"
  },
  {
   "slot": 3,
@@ -1757,7 +1875,9 @@
   "audio": "https://upload.wikimedia.org/wikipedia/commons/9/96/Rag_Kalingra_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Kalingra_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Kalingra_-_NCERT.ogg",
+  "minutes": 15.1,
+  "added": "2026-12-26"
  },
  {
   "slot": 18,
@@ -1771,7 +1891,9 @@
   "audio": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Rag_Kedar_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Kedar_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Kedar_-_NCERT.ogg",
+  "minutes": 7.7,
+  "added": "2026-12-26"
  },
  {
   "slot": 21,
@@ -1785,7 +1907,9 @@
   "audio": "https://upload.wikimedia.org/wikipedia/commons/3/30/Rag_Khamaj_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Khamaj_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Khamaj_-_NCERT.ogg",
+  "minutes": 7.8,
+  "added": "2026-12-26"
  },
  {
   "slot": 3,
@@ -1799,7 +1923,9 @@
   "audio": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Rag_Lalit_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Lalit_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Lalit_-_NCERT.ogg",
+  "minutes": 3.9,
+  "added": "2026-12-26"
  },
  {
   "slot": 0,
@@ -1808,12 +1934,14 @@
   "artist": "NCERT recording",
   "type": "Classical",
   "mood": "Deep, meditative",
-  "season": "",
+  "season": "Shishir",
   "region": "National",
   "audio": "https://upload.wikimedia.org/wikipedia/commons/5/51/Rag_Malkauns_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Malkauns_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Malkauns_-_NCERT.ogg",
+  "minutes": 9.3,
+  "added": "2026-12-26"
  },
  {
   "slot": 0,
@@ -1822,12 +1950,14 @@
   "artist": "NCERT recording",
   "type": "Classical",
   "mood": "Rainy",
-  "season": "Monsoon",
+  "season": "Varsha",
   "region": "National",
   "audio": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Rag_Megh_Malhar_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Megh_Malhar_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Megh_Malhar_-_NCERT.ogg",
+  "minutes": 12.8,
+  "added": "2026-12-26"
  },
  {
   "slot": 3,
@@ -1841,7 +1971,9 @@
   "audio": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Rag_Paraj_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Paraj_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Paraj_-_NCERT.ogg",
+  "minutes": 14.1,
+  "added": "2026-12-26"
  },
  {
   "slot": 15,
@@ -1855,7 +1987,9 @@
   "audio": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Rag_Peelu_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Peelu_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Peelu_-_NCERT.ogg",
+  "minutes": 9.1,
+  "added": "2026-12-26"
  },
  {
   "slot": 18,
@@ -1869,7 +2003,9 @@
   "audio": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Rag_Poorwi_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Poorwi_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Poorwi_-_NCERT.ogg",
+  "minutes": 8.8,
+  "added": "2026-12-26"
  },
  {
   "slot": 21,
@@ -1883,7 +2019,9 @@
   "audio": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Rag_Rageshwari_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Rageshwari_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Rageshwari_-_NCERT.ogg",
+  "minutes": 12.8,
+  "added": "2026-12-26"
  },
  {
   "slot": 21,
@@ -1897,7 +2035,9 @@
   "audio": "https://upload.wikimedia.org/wikipedia/commons/0/04/Rag_Shankara_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Shankara_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Shankara_-_NCERT.ogg",
+  "minutes": 13.2,
+  "added": "2026-12-26"
  },
  {
   "slot": 18,
@@ -1906,12 +2046,14 @@
   "artist": "NCERT recording",
   "type": "Classical",
   "mood": "Prayerful, serious",
-  "season": "",
+  "season": "Hemant",
   "region": "National",
   "audio": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Rag_Shree_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Shree_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Shree_-_NCERT.ogg",
+  "minutes": 13.8,
+  "added": "2026-12-26"
  },
  {
   "slot": 3,
@@ -1925,7 +2067,9 @@
   "audio": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Rag_Sohni_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Sohni_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Sohni_-_NCERT.ogg",
+  "minutes": 14.3,
+  "added": "2026-12-26"
  },
  {
   "slot": 9,
@@ -1939,7 +2083,9 @@
   "audio": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Rag_Sughraai_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Sughraai_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Sughraai_-_NCERT.ogg",
+  "minutes": 14.1,
+  "added": "2026-12-26"
  },
  {
   "slot": 21,
@@ -1953,7 +2099,9 @@
   "audio": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Rag_Tilak_Kamod_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Tilak_Kamod_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Tilak_Kamod_-_NCERT.ogg",
+  "minutes": 8.9,
+  "added": "2026-12-26"
  },
  {
   "slot": 21,
@@ -1967,7 +2115,9 @@
   "audio": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Rag_Tilang_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Tilang_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Tilang_-_NCERT.ogg",
+  "minutes": 13.6,
+  "added": "2026-12-26"
  },
  {
   "slot": 3,
@@ -1981,7 +2131,9 @@
   "audio": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Rag_Vibhas_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Vibhas_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Vibhas_-_NCERT.ogg",
+  "minutes": 8.3,
+  "added": "2026-12-26"
  },
  {
   "slot": 12,
@@ -1990,12 +2142,14 @@
   "artist": "NCERT recording",
   "type": "Classical",
   "mood": "Bright, relaxed",
-  "season": "",
+  "season": "Grishma",
   "region": "National",
   "audio": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Rag_Vrindawani_Sarang_-_NCERT.ogg",
   "source": "Wikimedia Commons",
   "licence": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rag_Vrindawani_Sarang_-_NCERT.ogg"
+  "page": "https://commons.wikimedia.org/wiki/File:Rag_Vrindawani_Sarang_-_NCERT.ogg",
+  "minutes": 7.3,
+  "added": "2026-12-26"
  },
  {
   "note": "",
@@ -2012,7 +2166,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-D45-AC/SKSS-D45-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-D45-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-D45-AC",
+  "added": "2026-12-27"
  },
  {
   "note": "",
@@ -2029,7 +2184,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-D46-AC/SKSS-D46-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-D46-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-D46-AC",
+  "added": "2026-12-27"
  },
  {
   "note": "",
@@ -2039,14 +2195,15 @@
   "artist": "Pandit Narayanrao Vyas",
   "type": "Classical",
   "mood": "Deep, meditative",
-  "season": "",
+  "season": "Shishir",
   "region": "National",
   "minutes": 3.3,
   "plays": 142,
   "audio": "https://archive.org/download/dni.ncaa.VSV-10-78RPM/VSV-10-78RPM.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.VSV-10-78RPM"
+  "page": "https://archive.org/details/dni.ncaa.VSV-10-78RPM",
+  "added": "2026-12-27"
  },
  {
   "note": "",
@@ -2063,7 +2220,8 @@
   "audio": "https://archive.org/download/RaagKedarSohani/02%20-%20%20Sameehan%20Kashalkar%20-%20Raag%20Sohani.mp3",
   "source": "Internet Archive: Saraga (CompMusic)",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/RaagKedarSohani"
+  "page": "https://archive.org/details/RaagKedarSohani",
+  "added": "2026-12-27"
  },
  {
   "note": "Vedic chant, older than raags, so no raag is given. Time of day is our choice",
@@ -2080,7 +2238,8 @@
   "audio": "https://archive.org/download/samaveda-samhita-audio-pri/05%20MAHANAMNI%20PRI.mp3",
   "source": "Internet Archive: P R Iyer",
   "licence": "CC BY-NC-ND 4.0",
-  "page": "https://archive.org/details/samaveda-samhita-audio-pri"
+  "page": "https://archive.org/details/samaveda-samhita-audio-pri",
+  "added": "2026-12-27"
  },
  {
   "note": "",
@@ -2090,14 +2249,15 @@
   "artist": "Pandit Narayanrao Vyas",
   "type": "Classical",
   "mood": "Devotional, calm",
-  "season": "",
+  "season": "Sharad",
   "region": "National",
   "minutes": 3.7,
   "plays": 190,
   "audio": "https://archive.org/download/dni.ncaa.VSV-1-78RPM/VSV-1-78RPM.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.VSV-1-78RPM"
+  "page": "https://archive.org/details/dni.ncaa.VSV-1-78RPM",
+  "added": "2026-12-27"
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -2114,7 +2274,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SNA-8-ACD/SNA-8-ACD_TRACK_2.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SNA-8-ACD"
+  "page": "https://archive.org/details/dni.ncaa.SNA-8-ACD",
+  "added": "2026-12-27"
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -2131,7 +2292,8 @@
   "audio": "https://archive.org/download/dni.ncaa.VSV-14-78RPM/VSV-14-78RPM.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.VSV-14-78RPM"
+  "page": "https://archive.org/details/dni.ncaa.VSV-14-78RPM",
+  "added": "2026-12-27"
  },
  {
   "note": "Vedic chant, older than raags, so no raag is given. Time of day is our choice",
@@ -2148,7 +2310,8 @@
   "audio": "https://archive.org/download/samaveda-samhita-audio-pri/06%20UTHTHARARCHIKA%20A.01%20PRI.mp3",
   "source": "Internet Archive: P R Iyer",
   "licence": "CC BY-NC-ND 4.0",
-  "page": "https://archive.org/details/samaveda-samhita-audio-pri"
+  "page": "https://archive.org/details/samaveda-samhita-audio-pri",
+  "added": "2026-12-27"
  },
  {
   "note": "",
@@ -2165,7 +2328,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-V229-AC/SKSS-V229-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-V229-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-V229-AC",
+  "added": "2026-12-27"
  },
  {
   "note": "",
@@ -2182,7 +2346,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-D43-AC/SKSS-D43-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-D43-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-D43-AC",
+  "added": "2026-12-27"
  },
  {
   "note": "",
@@ -2199,7 +2364,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-D41-AC/SKSS-D41-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-D41-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-D41-AC",
+  "added": "2026-12-27"
  },
  {
   "note": "Vedic chant, older than raags, so no raag is given. Time of day is our choice",
@@ -2216,7 +2382,8 @@
   "audio": "https://archive.org/download/samaveda-samhita-audio-pri/07%20UTHTHARARCHIKA%20A.02%20PRI.mp3",
   "source": "Internet Archive: P R Iyer",
   "licence": "CC BY-NC-ND 4.0",
-  "page": "https://archive.org/details/samaveda-samhita-audio-pri"
+  "page": "https://archive.org/details/samaveda-samhita-audio-pri",
+  "added": "2026-12-27"
  },
  {
   "note": "",
@@ -2233,7 +2400,8 @@
   "audio": "https://archive.org/download/dni.ncaa.VSV-8-78RPM/VSV-8-78RPM.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.VSV-8-78RPM"
+  "page": "https://archive.org/details/dni.ncaa.VSV-8-78RPM",
+  "added": "2026-12-27"
  },
  {
   "note": "",
@@ -2250,7 +2418,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-M135-AC/SKSS-M135-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-M135-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-M135-AC",
+  "added": "2026-12-27"
  },
  {
   "note": "",
@@ -2267,7 +2436,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-M142-AC/SKSS-M142-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-M142-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-M142-AC",
+  "added": "2026-12-27"
  },
  {
   "note": "",
@@ -2284,7 +2454,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-P166-AC/SKSS-P166-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-P166-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-P166-AC",
+  "added": "2026-12-27"
  },
  {
   "note": "",
@@ -2301,7 +2472,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-S200-AC/SKSS-S200-AC_SIDE_B.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-S200-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-S200-AC",
+  "added": "2026-12-27"
  },
  {
   "note": "Vedic chant, older than raags, so no raag is given. Time of day is our choice",
@@ -2318,7 +2490,8 @@
   "audio": "https://archive.org/download/samaveda-samhita-audio-pri/04%20ARANYAKAM%20PRI.mp3",
   "source": "Internet Archive: P R Iyer",
   "licence": "CC BY-NC-ND 4.0",
-  "page": "https://archive.org/details/samaveda-samhita-audio-pri"
+  "page": "https://archive.org/details/samaveda-samhita-audio-pri",
+  "added": "2026-12-27"
  },
  {
   "note": "",
@@ -2335,7 +2508,8 @@
   "audio": "https://archive.org/download/dni.ncaa.SNA-10-ACD/SNA-10-ACD_TRACK_3.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SNA-10-ACD"
+  "page": "https://archive.org/details/dni.ncaa.SNA-10-ACD",
+  "added": "2026-12-27"
  },
  {
   "note": "Some sources place it at midnight or allow any hour",
@@ -2352,7 +2526,8 @@
   "audio": "https://archive.org/download/dni.ncaa.VSV-18-78RPM/VSV-18-78RPM.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.VSV-18-78RPM"
+  "page": "https://archive.org/details/dni.ncaa.VSV-18-78RPM",
+  "added": "2026-12-27"
  },
  {
   "note": "",
@@ -2369,6 +2544,7 @@
   "audio": "https://archive.org/download/dni.ncaa.SKSS-A12-AC/SKSS-A12-AC_SIDE_A.mp3",
   "source": "Internet Archive: National Cultural Audiovisual Archives",
   "licence": "CC BY-NC 4.0",
-  "page": "https://archive.org/details/dni.ncaa.SKSS-A12-AC"
+  "page": "https://archive.org/details/dni.ncaa.SKSS-A12-AC",
+  "added": "2026-12-27"
  }
 ]
