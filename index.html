@@ -369,8 +369,8 @@ function pool(){
     if(!songs.length&&!time){songs=match;offSlot=match.length>0}
   }
   const {wants,missing}=moment(songs), order=GIVE_WAY.filter(k=>wants[k]);
-  // How many choices must give way before this song fits.
-  const rank=new Map(songs.map(t=>{let n=order.length;while(n&&wants[order[n-1]].test(t))n--;return [t.id,n]}));
+  // How many choices must give way before this song fits. After the sargam songs, instrumental ones come before the rest.
+  const rank=new Map(songs.map(t=>{let n=order.length;while(n&&wants[order[n-1]].test(t))n--;return [t.id,n&&n===order.length&&wants.kind?.text==="Sargam"&&t.kind.includes("Instrumental")?n-.5:n]}));
   const count=n=>songs.filter(t=>rank.get(t.id)<=n).length;
   let give=0; while(give<order.length&&count(give)<ENOUGH)give++;
   // A search or an artist picked by hand shows everything found, and the choices only set the order.
