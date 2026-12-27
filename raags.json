@@ -673,5 +673,28 @@
    "http://www.carnaticcorner.com/articles/vedicrecitation.txt",
    "https://sreenivasaraos.com/2012/09/15/music-in-sama-veda/"
   ]
+ },
+ "Bhupali Todi": {
+  "origin": "A Todi-family raag, also called Bhupal Todi. It shares its scale with Bhupalam in Carnatic music, and the two may have a common history.",
+  "structure": "Goes up S r g P d S and comes down S d P g r S. Flat Re, Ga and Dha, with no Ma or Ni. It is Bhoopali with those three notes made flat.",
+  "texture": "Only five notes, with wide gaps between some of them. It moves mostly in the lower half of the scale and borrows turns from Todi and Bilaskhani Todi.",
+  "tradition": "A morning raag, linked with spiritual purity.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/bhupali-todi/",
+   "https://en.wikipedia.org/wiki/Bhupal_Todi"
+  ]
+ },
+ "Ramdasi Malhar": {
+  "origin": "Usually credited to Baba Ramdas, a musician at Akbar's court in the 16th century. Another account credits the Sikh Guru Ram Das.",
+  "structure": "Goes up S R G m P D N S and comes down S n P m P, g m R S. Natural Ga and Ni on the way up, flat Ga and Ni on the way down.",
+  "texture": "A mixed raag, close to Miyan Malhar but with natural Ga as well. Phrases often close with P g m R S. Some schools leave out natural Ga.",
+  "tradition": "A raag of the rains, sung at any hour in the monsoon. Described as soothing and heavy.",
+  "tested": "",
+  "sources": [
+   "https://darbar.org/raga/raamdaasi-malhaar/",
+   "https://tanarang.com/?p=1091",
+   "https://ragajunglism.org/ragas/ramdasi-malhar/"
+  ]
  }
 }
