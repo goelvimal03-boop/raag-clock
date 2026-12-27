@@ -78,6 +78,7 @@ a{color:inherit}
   <div id="picks">
     <label>Search<input id="search" type="search" placeholder="Song, artist or raag" autocomplete="off"></label>
     <label>Time of day<select id="time"></select></label>
+    <label>Chandogya part of day<select id="part"></select></label>
     <label>Raag<select id="raag"></select></label>
     <label>Mood<select id="mood"></select></label>
     <label>Ritu (season)<select id="season"></select></label>
@@ -87,6 +88,7 @@ a{color:inherit}
     <label>Added<select id="added"></select></label>
   </div>
   <div class="row"><button class="small" id="clear">Clear filters</button></div>
+  <p class="fine" style="margin-top:14px"><a href="https://www.sacred-texts.com/hin/sbe01/sbe01043.htm">Chandogya Upanishad 2.9</a> matches seven parts of a chant to the sun’s path. It names no raags, so tying songs to the parts by their raag’s time is this library’s own fit. Noon and after midday share the 12 to 3 pm raags. The passage has no part for the night.</p>
   <ul id="list"></ul>
 </section>
 </main>
@@ -128,7 +130,11 @@ const inSeason=t=>!!t.season&&t.season===ritu();
 const suits=(t,slot)=>t.slot===slot||(inSeason(t)&&/\b(Basant|Bahar|Malhar|Megh)\b/.test(t.raag));
 const PLACES=[["28.61,77.21","New Delhi"],["19.08,72.88","Mumbai"],["22.57,88.36","Kolkata"],["13.08,80.27","Chennai"],["12.97,77.59","Bengaluru"],
               ["17.39,78.49","Hyderabad"],["23.02,72.57","Ahmedabad"],["18.52,73.86","Pune"],["26.91,75.79","Jaipur"],["26.85,80.95","Lucknow"],["25.32,82.97","Varanasi"],["23.26,77.41","Bhopal"]];
-const FILTERS=["time","raag","mood","season","kind","origin","length","added"], PICKS=[...FILTERS,"tone","slots","chant","place"];
+// The seven parts of a Sama Veda chant, matched to the sun in Chandogya Upanishad 2.9. The passage names no raags and
+// has no part for the night. Tying the parts to these slots is our own fit; noon and after midday share one slot.
+const PARTS=[["Himkara","before sunrise",3],["Prastava","sunrise",6],["Adi","morning",9],["Udgitha","noon",12],["Pratihara","after midday",12],["Upadrava","late afternoon",15],["Nidhana","sunset",18]];
+const partsOf=slot=>PARTS.filter(p=>p[2]===slot).map(p=>p[0]);
+const FILTERS=["time","part","raag","mood","season","kind","origin","length","added"], PICKS=[...FILTERS,"tone","slots","chant","place"];
 
 const SONGS=/*SONGS*/[];
 let tracks=[], current=null, wanted=false, bag=[], fails=0, slot=0, chanting=false, lastCheck=Date.now(), fading=false, began=0;
@@ -147,6 +153,7 @@ const list=k=>()=>[...new Set(tracks.flatMap(t=>t[k]).filter(Boolean))].sort().m
 const has=k=>(t,v)=>[t[k]].flat().includes(v);
 const FACETS={
   time:{first:"Now, by the clock",test:(t,v)=>v==="all"||suits(t,+v),choices:()=>[["all","All times"],...SKY.map((_,i)=>[String(i*3),slotName(i*3)])]},
+  part:{first:"Any part",test:has("part"),choices:()=>PARTS.map(([p,sun])=>[p,`${p}, ${sun}`])},
   raag:{first:"All raags",test:has("raag"),choices:list("raag")},
   mood:{first:"Any mood",test:has("mood"),choices:list("mood")},
   kind:{first:"All kinds",test:has("kind"),choices:list("kind")},
@@ -174,11 +181,13 @@ options("chant",[["","Dawn, noon, sunset"],["off","Off"]]);
 options("place",PLACES); if(!$("place").value)$("place").value=PLACES[0][0];
 options("tone",TONES);
 
-const activeSlot=()=>/^\d+$/.test($("time").value)?+$("time").value:clockSlot();
+// A part of the day picked by hand sets the time too, unless a time slot is picked as well.
+const chosenSlot=()=>/^\d+$/.test($("time").value)?+$("time").value:PARTS.find(p=>p[0]===$("part").value)?.[2];
+const activeSlot=()=>chosenSlot()??clockSlot();
 // What the library shows and Play shuffles. A time slot plays its raags of the chosen ritu, and its other raags fill in.
 // By the clock, if nothing suits this slot, the other filters win over the time.
 function pool(){
-  const match=matching("time"), time=$("time").value;
+  const match=matching("time"), time=$("time").value||($("part").value?"all":"");
   let songs=match, offSlot=false;
   if(time==="all"){if(RITUS.some(r=>r[0]===$("season").value))songs=match.filter(inSeason)}
   else{
@@ -270,7 +279,7 @@ function draw(){
       `<text x="${m[0]}" y="${m[1]}" fill="${i}">${hour(h).replace(" ","\u00a0")}</text>`}).join("")+
     `<circle cx="${hx}" cy="${hy}" r="8" fill="${accent}"/>`;
   $("play").textContent=wanted?"Pause":"Play";
-  $("slot").textContent=(chanting?"Sama Veda chant, then ":"")+slotName(slot)+(/^\d/.test($("time").value)?", chosen by you":$("slots").value==="sun"?", by the sun":", by your clock");
+  $("slot").textContent=(chanting?"Sama Veda chant, then ":"")+[slotName(slot),$("part").value||partsOf(slot).join(" and ")].filter(Boolean).join(", ")+(chosenSlot()!==undefined?", chosen by you":$("slots").value==="sun"?", by the sun":", by your clock");
   const clock=t=>new Date(t).toLocaleTimeString([],{hour:"numeric",minute:"2-digit"}), [rise,set]=sunTimes(now);
   $("sun").textContent=`Sunrise ${clock(rise)}, sunset ${clock(set)}.`+($("slots").value==="sun"?" Each slot is a quarter of the day or night, so its real times shift from the hours on the dial.":"");
   const {songs,offSlot,seasonal}=pool(), r6=ritu();
@@ -282,7 +291,7 @@ function draw(){
     if(/^https:\/\//.test(current.page||"")){const a=document.createElement("a");a.href=current.page;a.textContent=text;$("credit").append(a)}
     else $("credit").textContent=text;
   }
-  $("listHead").textContent=`${songs.length} of ${tracks.length} songs`+(!songs.length?". Clear the filters to see more.":offSlot?". None suit this time slot, so these are from other times.":r6&&$("time").value!=="all"&&songs.length>seasonal?`. ${seasonal||"None"} of ${r6} ritu, and this slot's other raags fill in.`:". Play shuffles the songs shown here.");
+  $("listHead").textContent=`${songs.length} of ${tracks.length} songs`+(!songs.length?". Clear the filters to see more.":offSlot?". None suit this time slot, so these are from other times.":r6&&$("time").value!=="all"&&!$("part").value&&songs.length>seasonal?`. ${seasonal||"None"} of ${r6} ritu, and this slot's other raags fill in.`:". Play shuffles the songs shown here.");
   $("clear").hidden=!$("search").value&&FILTERS.every(k=>!$(k).value);
   drawList(songs);
 }
@@ -295,7 +304,7 @@ function drawList(songs){
     const li=document.createElement("li"),b=document.createElement("button");
     const cell=(name,text)=>{const s=document.createElement("span");s.className=name;s.textContent=text;return s};
     const song=cell("song",""),title=document.createElement("b"); title.textContent=t.title; song.append(title);
-    b.append(song,cell("raag",raagName(t)),cell("time",slotName(t.slot)),cell("mood",[t.season&&t.season+" ritu",t.mood.join(", ")].filter(Boolean).join(" · ")),cell("length",t.minutes?Math.max(1,Math.round(t.minutes))+" min":""));
+    b.append(song,cell("raag",raagName(t)),cell("time",[slotName(t.slot),t.part.join(" / ")].filter(Boolean).join(" · ")),cell("mood",[t.season&&t.season+" ritu",t.mood.join(", ")].filter(Boolean).join(" · ")),cell("length",t.minutes?Math.max(1,Math.round(t.minutes))+" min":""));
     song.append(cell("artist",t.artist||""));
     if(current?.id===t.id)b.setAttribute("aria-current","true");
     b.onclick=()=>{$("msg").textContent="";start(t);tone()};
@@ -332,10 +341,10 @@ document.addEventListener("visibilitychange",checkSlot);
 function useSongs(songs){
   tracks=songs.filter(t=>/^https:\/\/(archive\.org|upload\.wikimedia\.org)\//.test(t.audio)
     &&(!/\.(ogg|opus)$/.test(t.audio)||audio.canPlayType('audio/ogg; codecs="vorbis"')))
-    .map(t=>({...t,id:t.audio,src:t.audio,slot:+t.slot,
+    .map(t=>({...t,id:t.audio,src:t.audio,slot:+t.slot,part:partsOf(+t.slot),
       mood:(t.mood||"").split(",").map(m=>m.trim()).filter(Boolean).map(m=>m[0].toUpperCase()+m.slice(1)),
       kind:[t.type,t.type==="Vedic chant"&&"Devotional"].filter(Boolean), region:t.region||"National"}))
-    .map(t=>({...t,words:plain([t.title,t.artist,t.raag,t.type,t.season,...t.mood].join(" "))}));
+    .map(t=>({...t,words:plain([t.title,t.artist,t.raag,t.type,t.season,...t.part,...t.mood].join(" "))}));
   fillPicks(); slot=activeSlot(); draw();
 }
 // On the web, songs.json is the song list. It is read again every hour, so new songs join without a reload.
