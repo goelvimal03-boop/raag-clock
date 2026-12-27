@@ -4,6 +4,7 @@ An audio-only player that shuffles raags suited to this part of the day and move
 
 - `index.html` is the player.
 - `songs.json` is the song list. The page reads it when it opens and every hour.
+- `intro.json` is the spoken welcome: `title`, `audio` (an MP3 file in this folder, or empty) and `lines`, each with `text` and, if wanted, `at`, the second when it is spoken. It shows once per visitor, and again when `version` changes. With no lines there is no welcome.
 - `python3 add_songs.py batch.json --links audio-links.json` adds songs. The page lists every song but plays only those with `clearance` set to `cleared`. This repository is public, so `songs.json` has no `audio` link for the others, only an `id`. Their links go in `audio-links.json`, which must stay outside the repository.
 - The clock is `PARTS` in `index.html`: the seven parts of the day in Chandogya Upanishad 2.9, following the sun, and two night watches the passage does not name. Each part plays the raags of one `slot`, so songs need no extra field. The passage names no raags and no lengths; both are this project's own step, and the page says so.
 - When the page opens, ritu, time, raag, mood, chakra and kind are set for the moment by `moment()`. If fewer than `ENOUGH` songs fit, the choices in `GIVE_WAY` open up in that order.
@@ -23,8 +24,9 @@ The settings are in `SITE`, near the top of the script in `index.html`. To chang
 2. For a visitor count, make a free account at goatcounter.com, turn on "Allow adding visitor counts on your website" there, and put its code in `counter`.
 3. Check the owner, email and Beta label.
 4. Check the name. An "Adi Naad Academy" (adinaadgong.org) has taught gong and sound healing since 2012.
-5. Turn on GitHub Pages: Settings, Pages, branch `main`, folder `/ (root)`, Save.
-6. If the address changes, update the links that start with `https://goelvimal03-boop.github.io` in the head of `index.html`.
-7. Before adding adverts or charging, remove every song where `nonCommercial` is `true` or the licence contains `NC`.
+5. Older versions in this repository's history still hold the audio links of uncleared songs. Starting the public site in a new repository leaves them behind.
+6. Turn on GitHub Pages: Settings, Pages, branch `main`, folder `/ (root)`, Save.
+7. If the address changes, update the links that start with `https://goelvimal03-boop.github.io` in the head of `index.html`.
+8. Before adding adverts or charging, remove every song where `nonCommercial` is `true` or the licence contains `NC`.
 
 The recordings stream from the Internet Archive and Wikimedia Commons. Each belongs to its rights holders, and its licence is listed in `songs.json` and shown in the player. Many are licensed for non-commercial use only (CC BY-NC).

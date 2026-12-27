@@ -99,6 +99,16 @@ tbody b{display:block;padding-top:4px;line-height:1.35}
 th small{display:block;font-weight:400;font-size:13px;padding-bottom:4px}
 tbody tr.listed{cursor:default}
 .fold>summary,.close,#mini{display:none}
+#welcome{width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:24px;border:0;background:var(--ink);color:var(--bg);overflow:auto}
+#welcome[open]{display:grid;place-items:center}
+#welcome>div{width:min(100%,620px);display:grid;gap:18px}
+#welcome h2{font-size:clamp(34px,9vw,52px)}
+#welcomeWords{display:grid;gap:10px;font-size:19px}
+#welcome.speaking p{opacity:.6}
+#welcome.speaking p.now{opacity:1}
+#welcome button{min-height:52px;padding:0 26px;border:2px solid var(--bg);border-radius:26px;font:600 18px Mukta,system-ui,sans-serif;cursor:pointer}
+#welcomeStart{background:var(--bg);color:var(--ink)}
+#welcome :focus-visible{outline-color:var(--bg)}
 /* Phones: Play first, everything else folded away, definitions as a sheet from the bottom, and Play and Next in reach of the thumb. */
 @media(max-width:700px){
   main{gap:20px;padding-top:14px}
@@ -203,6 +213,7 @@ tbody tr.listed{cursor:default}
     <p><span class="siteName">Adi Naad</span> plays Hindustani raags at the hour tradition gives them. Press play once. It shuffles the raags of this part of the day and moves to the next part by itself. The seven parts come from the Sama Veda and follow the sun.</p>
     <p>Rest the cursor on the raag's name, or tap it, to read where it comes from, how it is built, how it feels and what it is said to do. Raag times follow tradition. They are not medical advice, and no completed test shows that a raag works better at its own hour.</p>
     <p>This is a beta version, so expect changes.</p>
+    <p><button class="small" id="welcomeAgain" hidden>Play the introduction again</button></p>
   </details>
   <details><summary>Credits and copyright</summary>
     <p>The recordings are not ours. Each belongs to its own rights holder. They stream from the <a href="https://archive.org">Internet Archive</a> and <a href="https://commons.wikimedia.org">Wikimedia Commons</a>, and every song shows its source, rights holder and licence where the source gives them.</p>
@@ -221,6 +232,13 @@ tbody tr.listed{cursor:default}
   <p><span id="copyright"></span> <span id="visitors"></span></p>
 </footer>
 <div id="mini" hidden><span id="miniTitle"></span><button id="miniPlay">Play</button><button id="miniNext">Next</button></div>
+<dialog id="welcome" aria-labelledby="welcomeTitle">
+  <div>
+    <h2 id="welcomeTitle"></h2>
+    <div id="welcomeWords"></div>
+    <div class="row"><button id="welcomeStart">Start</button><button id="welcomeSkip" class="small">Skip to the music</button></div>
+  </div>
+</dialog>
 <audio id="audio" preload="auto"></audio>
 <script>
 {
@@ -282,7 +300,7 @@ const partsOf=slot=>PARTS.filter(p=>p.slot===slot&&!p.night).map(p=>p.name);
 const FILTERS=["time","season","raag","mood","chakra","kind","origin","length","added","artist"], PICKS=[...FILTERS,"slots","chant","place"];
 
 const SONGS=/*SONGS*/[];
-let raags=/*RAAGS*/{}, frequencies=/*FREQUENCIES*/[], chakraMap=/*CHAKRAS*/{}; // definitions, the frequency library, and raags matched to chakras
+let raags=/*RAAGS*/{}, frequencies=/*FREQUENCIES*/[], chakraMap=/*CHAKRAS*/{}, intro=/*INTRO*/{}; // definitions, the frequency library, raags matched to chakras, and the welcome
 let tracks=[], current=null, wanted=false, bag=[], fails=0, part=PARTS[0], chanting=false, lastCheck=Date.now(), fading=false, began=0;
 let saved={}; try{saved=JSON.parse(localStorage.getItem("raagclock")||"{}")}catch{}
 
@@ -448,8 +466,9 @@ function start(track){
   if("mediaSession" in navigator)navigator.mediaSession.metadata=new MediaMetadata({title:track.title,artist:track.artist||"",album:raagName(track)});
   draw();
 }
-function next(){say("");start(pickNext())}
+function next(){if(introducing)return endWelcome();say("");start(pickNext())}
 function toggle(){
+  if(introducing)return audio.paused?audio.play():audio.pause();
   say("");
   if(wanted&&!heard)sound(); // still loading its first song, so this tap means play, not pause
   else if(wanted){wanted=false;audio.pause()}
@@ -460,6 +479,7 @@ function toggle(){
 
 // Runs on a timer and on playback progress, because timers slow down when the phone is locked.
 function checkSlot(){
+  if(introducing)return;
   const now=Date.now(), s=activePart(), changed=s.name!==part.name;
   part=s; if(changed){bag=[];fillPicks()}
   if(wanted&&!current?.hz&&chantDue(now)){const c=tracks.filter(t=>t.raag==="Sama Veda"&&plays(t));fadeTo(()=>{start(c[Math.floor(Math.random()*c.length)]);chanting=true;draw()})}
@@ -659,8 +679,9 @@ function drawSlider(){
 $("side2side").oninput=()=>{wide.scrollLeft=$("side2side").value};
 wide.onscroll=drawSlider; new ResizeObserver(drawSlider).observe(wide);
 
-audio.onended=()=>{fails=0;current?.hz?start(current):next()}; // a frequency repeats until another is chosen
+audio.onended=()=>{if(introducing)return endWelcome();fails=0;current?.hz?start(current):next()}; // a frequency repeats until another is chosen
 audio.ontimeupdate=()=>{
+  if(introducing)return followWords();
   if(audio.currentTime>1&&current){
     fails=0; trouble[site(current)]=0;
     if(!heard){heard=true;draw();say("Playing now. If you hear nothing, turn up the volume and check that this tab is not muted.");setTimeout(()=>{if(/^Playing now/.test($("msg").textContent))say("")},15000)}
@@ -668,8 +689,38 @@ audio.ontimeupdate=()=>{
   }
   drawBar(); checkSlot();
 };
+// The welcome: a spoken introduction with its words on screen, from intro.json, once per visitor. It is off while the file has
+// no words. It plays in the same audio element as the music, because a phone lets only a tapped element go on by itself.
+let introducing=false;
+const heardWelcome=()=>{try{return localStorage.getItem("adinaad-welcome")===intro.version}catch{return false}};
+function openWelcome(){
+  if(wanted)toggle();
+  $("welcomeTitle").textContent=intro.title;
+  $("welcomeWords").replaceChildren(...intro.lines.map(l=>el("p",l.text)));
+  $("welcomeStart").textContent=intro.audio?"Listen":"Start the music"; $("welcomeStart").hidden=false;
+  $("welcomeSkip").hidden=!intro.audio; $("welcome").classList.remove("speaking");
+  $("welcome").showModal();
+}
+function speak(){
+  if(!intro.audio)return endWelcome();
+  introducing=true; current=null; audio.volume=1; audio.src=intro.audio;
+  $("welcomeStart").hidden=true; $("welcomeSkip").focus(); $("welcome").classList.add("speaking"); followWords();
+  audio.play().catch(e=>{if(e.name==="NotAllowedError"){introducing=false;$("welcomeStart").hidden=false}});
+}
+// Each line may have "at", the second when it is spoken. Without it, all the words stay bright.
+function followWords(){
+  const timed=intro.lines.some(l=>l.at), at=intro.lines.findLastIndex(l=>(l.at||0)<=audio.currentTime);
+  [...$("welcomeWords").children].forEach((p,i)=>p.classList.toggle("now",!timed||i===at));
+}
+function endWelcome(){
+  introducing=false; try{localStorage.setItem("adinaad-welcome",intro.version)}catch{}
+  audio.pause(); $("welcome").close(); next();
+}
+$("welcomeStart").onclick=speak; $("welcomeSkip").onclick=endWelcome; $("welcomeAgain").onclick=openWelcome;
+$("welcome").oncancel=e=>{e.preventDefault();endWelcome()};
 // Moves on to another song, and after five in a row stops and says why.
 function failed(){
+  if(introducing)return endWelcome();
   if(!audio.getAttribute("src")||!current)return;
   if(current.hz)return stop("Your browser could not play this sound. Try Chrome, Edge, Firefox or Safari.");
   const from=site(current), title=current.title;
@@ -751,8 +802,8 @@ const online=location.protocol.startsWith("http");
 async function refresh(){
   try{
     const read=async name=>{const r=await fetch(name,{cache:"no-cache"});if(!r.ok)throw new Error(r.status);return r.json()};
-    const [songs,...rest]=await Promise.all(["songs.json","raags.json","frequencies.json","chakras.json"].map(read));
-    [raags,frequencies,chakraMap]=rest;
+    const [songs,...rest]=await Promise.all(["songs.json","raags.json","frequencies.json","chakras.json","intro.json"].map(read));
+    [raags,frequencies,chakraMap,intro]=rest;
     useSongs(songs);
   }catch{if(!tracks.length)say("The song list did not load. Check your connection and reload the page.")}
 }
@@ -774,6 +825,8 @@ async function boot(){
   dressPage();
   say(""); useSongs(SONGS);
   if(online){await refresh();setInterval(refresh,36e5)}
+  $("welcomeAgain").hidden=!intro.lines?.length;
+  if(intro.lines?.length&&!heardWelcome())return openWelcome();
   if(tracks.length&&!current)next(); // starts by itself where the browser allows sound; otherwise Play is one tap
 }
 boot();

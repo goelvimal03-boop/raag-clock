@@ -18,6 +18,10 @@ if len(sys.argv) > 2:
     assert page.count("clearedOnly:true") == 1
     page = page.replace("clearedOnly:true", "clearedOnly:false")
 data = {"/*SONGS*/[]": json.dumps(songs, ensure_ascii=False)}
+intro = json.loads((here / "intro.json").read_text())
+if intro["audio"]:
+    intro["audio"] = "data:audio/mpeg;base64," + base64.b64encode((here / intro["audio"]).read_bytes()).decode()
+data["/*INTRO*/{}"] = json.dumps(intro, ensure_ascii=False)
 for mark, name in (("/*RAAGS*/{}", "raags.json"), ("/*FREQUENCIES*/[]", "frequencies.json"), ("/*CHAKRAS*/{}", "chakras.json")):
     data[mark] = (here / name).read_text().strip()
 for mark, text in data.items():
