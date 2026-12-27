@@ -1,0 +1,467 @@
+{
+ "labels": {
+  "filter": "Our own match: the raag's main note (vadi), read off a modern note-to-chakra chart. Not from an old text.",
+  "hour": "The Garuda Purana shares a day's 21,600 breaths among the chakras. Turning them into clock hours from sunrise is our own step.",
+  "crown": "No raag here has Ni as its main note, so the crown has no raags."
+ },
+ "chakras": [
+  {
+   "name": "Muladhara",
+   "plain": "root",
+   "place": "base of the spine",
+   "petals": 4,
+   "element": "earth",
+   "seed": "Lam",
+   "swaraModern": "Sa",
+   "breaths": 600,
+   "minutesAfterSunrise": [
+    0.0,
+    40.0
+   ],
+   "musicInSangitaRatnakara": "Its states are not ones a musician should cultivate.",
+   "sources": [
+    "https://archive.org/stream/x-the-serpent-power/x%20%20The%20serpent%20power_djvu.txt",
+    "https://sacred-texts.com/hin/gpu/gpu17.htm",
+    "https://hareesh.org/blog/2015/6/14/10-cakra-system-for-musicians"
+   ]
+  },
+  {
+   "name": "Svadhisthana",
+   "plain": "lower belly",
+   "place": "above the root",
+   "petals": 6,
+   "element": "water",
+   "seed": "Vam",
+   "swaraModern": "Re",
+   "breaths": 6000,
+   "minutesAfterSunrise": [
+    40.0,
+    440.0
+   ],
+   "musicInSangitaRatnakara": "Its states are not ones a musician should cultivate.",
+   "sources": [
+    "https://archive.org/stream/x-the-serpent-power/x%20%20The%20serpent%20power_djvu.txt",
+    "https://sacred-texts.com/hin/gpu/gpu17.htm",
+    "https://hareesh.org/blog/2015/6/14/10-cakra-system-for-musicians"
+   ]
+  },
+  {
+   "name": "Manipura",
+   "plain": "navel",
+   "place": "navel",
+   "petals": 10,
+   "element": "fire",
+   "seed": "Ram",
+   "swaraModern": "Ga",
+   "breaths": 6000,
+   "minutesAfterSunrise": [
+    440.0,
+    840.0
+   ],
+   "musicInSangitaRatnakara": "Its states are not ones a musician should cultivate.",
+   "sources": [
+    "https://archive.org/stream/x-the-serpent-power/x%20%20The%20serpent%20power_djvu.txt",
+    "https://sacred-texts.com/hin/gpu/gpu17.htm",
+    "https://hareesh.org/blog/2015/6/14/10-cakra-system-for-musicians"
+   ]
+  },
+  {
+   "name": "Anahata",
+   "plain": "heart",
+   "place": "heart",
+   "petals": 12,
+   "element": "air",
+   "seed": "Yam",
+   "swaraModern": "Ma",
+   "breaths": 6000,
+   "minutesAfterSunrise": [
+    840.0,
+    1240.0
+   ],
+   "musicInSangitaRatnakara": "Petals 1, 8, 11 and 12 help a musician; petals 4, 6 and 10 spoil the gift.",
+   "sources": [
+    "https://archive.org/stream/x-the-serpent-power/x%20%20The%20serpent%20power_djvu.txt",
+    "https://sacred-texts.com/hin/gpu/gpu17.htm",
+    "https://hareesh.org/blog/2015/6/14/10-cakra-system-for-musicians"
+   ]
+  },
+  {
+   "name": "Vishuddha",
+   "plain": "throat",
+   "place": "throat",
+   "petals": 16,
+   "element": "space",
+   "seed": "Ham",
+   "swaraModern": "Pa",
+   "breaths": 1000,
+   "minutesAfterSunrise": [
+    1240.0,
+    1306.7
+   ],
+   "musicInSangitaRatnakara": "Holds all seven swaras. Petals 8 to 15 help a musician.",
+   "sources": [
+    "https://archive.org/stream/x-the-serpent-power/x%20%20The%20serpent%20power_djvu.txt",
+    "https://sacred-texts.com/hin/gpu/gpu17.htm",
+    "https://hareesh.org/blog/2015/6/14/10-cakra-system-for-musicians"
+   ]
+  },
+  {
+   "name": "Ajna",
+   "plain": "brow",
+   "place": "between the eyebrows",
+   "petals": 2,
+   "element": "mind",
+   "seed": "",
+   "swaraModern": "Dha",
+   "breaths": 1000,
+   "minutesAfterSunrise": [
+    1306.7,
+    1373.3
+   ],
+   "musicInSangitaRatnakara": "Given three petals here, with no word on music.",
+   "sources": [
+    "https://archive.org/stream/x-the-serpent-power/x%20%20The%20serpent%20power_djvu.txt",
+    "https://sacred-texts.com/hin/gpu/gpu17.htm",
+    "https://hareesh.org/blog/2015/6/16/the-10-cakra-system-from-jewel-mine-of-music-part-2-of-2"
+   ]
+  },
+  {
+   "name": "Sahasrara",
+   "plain": "crown",
+   "place": "top of the head",
+   "petals": 1000,
+   "element": "",
+   "seed": "",
+   "swaraModern": "Ni",
+   "breaths": 1000,
+   "minutesAfterSunrise": [
+    1373.3,
+    1440.0
+   ],
+   "musicInSangitaRatnakara": "A soul resting here can excel in music.",
+   "sources": [
+    "https://archive.org/stream/x-the-serpent-power/x%20%20The%20serpent%20power_djvu.txt",
+    "https://sacred-texts.com/hin/gpu/gpu17.htm",
+    "https://hareesh.org/blog/2015/6/16/the-10-cakra-system-from-jewel-mine-of-music-part-2-of-2"
+   ]
+  }
+ ],
+ "raags": {
+  "Adana": {
+   "vadi": "Sa",
+   "chakra": "Muladhara",
+   "source": "https://en.wikipedia.org/wiki/Adana_(raga)"
+  },
+  "Ahir Bhairav": {
+   "vadi": "Ma",
+   "chakra": "Anahata",
+   "source": "https://en.wikipedia.org/wiki/Ahir_Bhairav",
+   "unsure": "The source gives Ma in one place and Dha in another."
+  },
+  "Asavari": {
+   "vadi": "Dha",
+   "chakra": "Ajna",
+   "source": "https://en.wikipedia.org/wiki/Asavari"
+  },
+  "Bahar": {
+   "vadi": "Ma",
+   "chakra": "Anahata",
+   "source": "https://en.wikipedia.org/wiki/Bahar_(raga)"
+  },
+  "Basant": {
+   "vadi": "Sa",
+   "chakra": "Muladhara",
+   "source": "https://en.wikipedia.org/wiki/Basant_(raga)"
+  },
+  "Bhairav": {
+   "vadi": "Dha",
+   "chakra": "Ajna",
+   "source": "https://en.wikipedia.org/wiki/Bhairav_(raga)"
+  },
+  "Bhairavi": {
+   "vadi": "Ma",
+   "chakra": "Anahata",
+   "source": "https://en.wikipedia.org/wiki/Bhairavi_(raga)",
+   "unsure": "The source gives Ma or Pa."
+  },
+  "Bhatiyar": {
+   "vadi": "Ma",
+   "chakra": "Anahata",
+   "source": "raags.json (main note given in the player's own definition)"
+  },
+  "Bhimpalasi": {
+   "vadi": "Ma",
+   "chakra": "Anahata",
+   "source": "https://en.wikipedia.org/wiki/Bhimpalasi"
+  },
+  "Bhoopali": {
+   "vadi": "Ga",
+   "chakra": "Manipura",
+   "source": "raags.json (main note given in the player's own definition)"
+  },
+  "Bibhas": {
+   "vadi": "Dha",
+   "chakra": "Ajna",
+   "source": "https://en.wikipedia.org/wiki/Bibhas"
+  },
+  "Bihag": {
+   "vadi": "Ga",
+   "chakra": "Manipura",
+   "source": "https://en.wikipedia.org/wiki/Bihag"
+  },
+  "Bilaskhani Todi": {
+   "vadi": "Dha",
+   "chakra": "Ajna",
+   "source": "https://en.wikipedia.org/wiki/Bilaskhani_Todi"
+  },
+  "Brindabani Sarang": {
+   "vadi": "Re",
+   "chakra": "Svadhisthana",
+   "source": "raags.json (main note given in the player's own definition)"
+  },
+  "Chhayanat": {
+   "vadi": "Pa",
+   "chakra": "Vishuddha",
+   "source": "https://en.wikipedia.org/wiki/Chhayanat_(raga)"
+  },
+  "Darbari Kanada": {
+   "vadi": "Re",
+   "chakra": "Svadhisthana",
+   "source": "https://en.wikipedia.org/wiki/Darbari_Kanada"
+  },
+  "Desh": {
+   "vadi": "Re",
+   "chakra": "Svadhisthana",
+   "source": "raags.json (main note given in the player's own definition)"
+  },
+  "Deshkar": {
+   "vadi": "Dha",
+   "chakra": "Ajna",
+   "source": "raags.json (main note given in the player's own definition)"
+  },
+  "Desi": {
+   "vadi": "Re",
+   "chakra": "Svadhisthana",
+   "source": "raags.json (main note given in the player's own definition)",
+   "unsure": "Re and Pa share the weight."
+  },
+  "Dhani": {
+   "vadi": "Ga",
+   "chakra": "Manipura",
+   "source": "raags.json (main note given in the player's own definition)"
+  },
+  "Durga": {
+   "vadi": "Ma",
+   "chakra": "Anahata",
+   "source": "https://en.wikipedia.org/wiki/Durga_(raga)"
+  },
+  "Gaud Malhar": {
+   "vadi": "Ma",
+   "chakra": "Anahata",
+   "source": "https://en.wikipedia.org/wiki/Gaud_Malhar"
+  },
+  "Gaud Sarang": {
+   "vadi": "Ga",
+   "chakra": "Manipura",
+   "source": "https://en.wikipedia.org/wiki/Gaud_Sarang"
+  },
+  "Hameer": {
+   "vadi": "Dha",
+   "chakra": "Ajna",
+   "source": "raags.json (main note given in the player's own definition)"
+  },
+  "Hamsadhwani": {
+   "vadi": "Re",
+   "chakra": "Svadhisthana",
+   "source": "https://en.wikipedia.org/wiki/Hamsadhvani",
+   "unsure": "Another list gives Pa."
+  },
+  "Hindol": {
+   "vadi": "Dha",
+   "chakra": "Ajna",
+   "source": "https://en.wikipedia.org/wiki/Hindol"
+  },
+  "Jaijaiwanti": {
+   "vadi": "Re",
+   "chakra": "Svadhisthana",
+   "source": "https://en.wikipedia.org/wiki/Jaijaivanti"
+  },
+  "Jaunpuri": {
+   "vadi": "Dha",
+   "chakra": "Ajna",
+   "source": "https://en.wikipedia.org/wiki/Jaunpuri_(raga)"
+  },
+  "Jhinjhoti": {
+   "vadi": "Ga",
+   "chakra": "Manipura",
+   "source": "https://en.wikipedia.org/wiki/Jhinjhoti"
+  },
+  "Jog": {
+   "vadi": "Ga",
+   "chakra": "Manipura",
+   "source": "https://ragajunglism.org/ragas/jog/",
+   "unsure": "Other sources list Pa or Ma."
+  },
+  "Jogiya": {
+   "vadi": "Ma",
+   "chakra": "Anahata",
+   "source": "raags.json (main note given in the player's own definition)"
+  },
+  "Kafi": {
+   "vadi": "Pa",
+   "chakra": "Vishuddha",
+   "source": "https://en.wikipedia.org/wiki/Kafi_(raga)"
+  },
+  "Kaunsi Kanada": {
+   "vadi": "Ma",
+   "chakra": "Anahata",
+   "source": "raags.json (main note given in the player's own definition)"
+  },
+  "Kedar": {
+   "vadi": "Ma",
+   "chakra": "Anahata",
+   "source": "https://amitray.com/the-84-ragas-of-indian-classical-music-a-complete-guide/"
+  },
+  "Khamaj": {
+   "vadi": "Ga",
+   "chakra": "Manipura",
+   "source": "https://spardhaschoolofmusic.com/blog/raga-the-time-theory"
+  },
+  "Lalit": {
+   "vadi": "Ma",
+   "chakra": "Anahata",
+   "source": "raags.json (main note given in the player's own definition)"
+  },
+  "Madhuvanti": {
+   "vadi": "Ma",
+   "chakra": "Anahata",
+   "source": "https://ragajunglism.org/ragas/madhuvanti/",
+   "unsure": "Sharp Ma, the vadi in older performances."
+  },
+  "Malkauns": {
+   "vadi": "Ma",
+   "chakra": "Anahata",
+   "source": "https://en.wikipedia.org/wiki/Malkauns"
+  },
+  "Maru Bihag": {
+   "vadi": "Pa",
+   "chakra": "Vishuddha",
+   "source": "raags.json (main note given in the player's own definition)"
+  },
+  "Marwa": {
+   "vadi": "Dha",
+   "chakra": "Ajna",
+   "source": "raags.json (main note given in the player's own definition)"
+  },
+  "Megh Malhar": {
+   "vadi": "Sa",
+   "chakra": "Muladhara",
+   "source": "https://en.wikipedia.org/wiki/Megh_(raga)"
+  },
+  "Miyan Malhar": {
+   "vadi": "Ma",
+   "chakra": "Anahata",
+   "source": "https://en.wikipedia.org/wiki/Miyan_ki_Malhar",
+   "unsure": "The source gives Ma in one place and Pa in another."
+  },
+  "Multani": {
+   "vadi": "Pa",
+   "chakra": "Vishuddha",
+   "source": "https://en.wikipedia.org/wiki/Multani_(raga)"
+  },
+  "Nat Bhairav": {
+   "vadi": "Ma",
+   "chakra": "Anahata",
+   "source": "https://en.wikipedia.org/wiki/Nat_Bhairav"
+  },
+  "Patdeep": {
+   "vadi": "Pa",
+   "chakra": "Vishuddha",
+   "source": "https://en.wikipedia.org/wiki/Patdeep"
+  },
+  "Pilu": {
+   "vadi": "Ga",
+   "chakra": "Manipura",
+   "source": "https://en.wikipedia.org/wiki/Pilu_(raga)"
+  },
+  "Puriya Dhanashri": {
+   "vadi": "Pa",
+   "chakra": "Vishuddha",
+   "source": "https://en.wikipedia.org/wiki/Puriya_Dhanashree"
+  },
+  "Purvi": {
+   "vadi": "Ga",
+   "chakra": "Manipura",
+   "source": "raags.json (main note given in the player's own definition)"
+  },
+  "Rageshri": {
+   "vadi": "Ma",
+   "chakra": "Anahata",
+   "source": "https://ragajunglism.org/ragas/rageshri/",
+   "unsure": "Named as the focal note, not as the vadi."
+  },
+  "Shankara": {
+   "vadi": "Ga",
+   "chakra": "Manipura",
+   "source": "https://en.wikipedia.org/wiki/Shankara_(raga)"
+  },
+  "Shree": {
+   "vadi": "Re",
+   "chakra": "Svadhisthana",
+   "source": "raags.json (main note given in the player's own definition)"
+  },
+  "Shuddh Kalyan": {
+   "vadi": "Ga",
+   "chakra": "Manipura",
+   "source": "https://amitray.com/the-84-ragas-of-indian-classical-music-a-complete-guide/"
+  },
+  "Shuddh Sarang": {
+   "vadi": "Re",
+   "chakra": "Svadhisthana",
+   "source": "raags.json (main note given in the player's own definition)"
+  },
+  "Sohni": {
+   "vadi": "Dha",
+   "chakra": "Ajna",
+   "source": "https://en.wikipedia.org/wiki/Sohni"
+  },
+  "Sughrai": {
+   "vadi": "Pa",
+   "chakra": "Vishuddha",
+   "source": "https://ragajunglism.org/ragas/sughrai/",
+   "unsure": "Named as the main resting note, not as the vadi."
+  },
+  "Tilak Kamod": {
+   "vadi": "Re",
+   "chakra": "Svadhisthana",
+   "source": "https://en.wikipedia.org/wiki/Tilak_Kamod"
+  },
+  "Tilang": {
+   "vadi": "Ga",
+   "chakra": "Manipura",
+   "source": "https://en.wikipedia.org/wiki/Tilang"
+  },
+  "Todi": {
+   "vadi": "Dha",
+   "chakra": "Ajna",
+   "source": "https://amitray.com/the-84-ragas-of-indian-classical-music-a-complete-guide/"
+  },
+  "Yaman": {
+   "vadi": "Ga",
+   "chakra": "Manipura",
+   "source": "raags.json (main note given in the player's own definition)"
+  },
+  "Yaman Kalyan": {
+   "vadi": "Ga",
+   "chakra": "Manipura",
+   "source": "https://amitray.com/the-84-ragas-of-indian-classical-music-a-complete-guide/"
+  }
+ },
+ "noVadiFound": [
+  "Bairagi",
+  "Kalingada",
+  "Lalit Pancham",
+  "Paraj",
+  "Puriya Kalyan"
+ ]
+}

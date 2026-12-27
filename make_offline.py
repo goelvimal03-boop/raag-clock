@@ -3,7 +3,7 @@ import base64, pathlib, re, sys
 
 here = pathlib.Path(__file__).resolve().parent
 page = (here / "index.html").read_text()
-for mark, name in (("/*SONGS*/[]", "songs.json"), ("/*RAAGS*/{}", "raags.json"), ("/*FREQUENCIES*/[]", "frequencies.json")):
+for mark, name in (("/*SONGS*/[]", "songs.json"), ("/*RAAGS*/{}", "raags.json"), ("/*FREQUENCIES*/[]", "frequencies.json"), ("/*CHAKRAS*/{}", "chakras.json")):
     assert page.count(mark) == 1, mark
     page = page.replace(mark, (here / name).read_text().strip().replace("<", "\\u003c"))
 

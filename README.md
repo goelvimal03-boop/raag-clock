@@ -7,9 +7,9 @@ An audio-only player that shuffles raags suited to the current three-hour slot a
 - `python3 add_songs.py batch.json` adds songs.
 - The seven Chandogya Upanishad 2.9 parts of the day are worked out in `index.html` from each song's `slot`, so songs need no extra field. The match to raags is this project's own.
 - `ritu.py` says which raags belong to which of the six ritus, with sources.
-
 - `raags.json` holds the definition shown for each raag: `origin`, `structure`, `texture`, `tradition` (what it is said to do), `tested` (what a listening study found, or empty) and `sources` (links). Write it in your own words and keep "tradition" apart from "tested". Small letters are flat notes, `m` is natural Ma and `M` is sharp Ma.
 - `frequencies.json` is the frequency library. The browser makes each sound from `hz`, the left and right pitch. A pitch must make whole turns in 20 seconds, so use steps of 0.05 Hz.
+- `chakras.json` ties each raag to a chakra by its main note (`raags`: `vadi`, `chakra`, `source`, and `unsure` for a caution) and holds the chakra details and the hours after sunrise. Both the match and the hours are this project's own, and the page says so. A raag with no sourced main note stays out. Make no healing claims here.
 - `python3 make_offline.py "Raag Clock.html"` builds the player as one file that opens without a server.
 
 Optional song fields: `year` (of the recording), `form`, `taal` (list of names), `tempo`, `rights` (holder named by the source), `with` (accompanists), `clearance` (`cleared`, `doubtful` or `not allowed`), `clearanceNote` and `nonCommercial` (`true` or `false`). Leave out what the source does not give.
