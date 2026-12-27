@@ -696,5 +696,29 @@
    "https://tanarang.com/?p=1091",
    "https://ragajunglism.org/ragas/ramdasi-malhar/"
   ]
+ },
+ "Bageshri": {
+  "origin": "Several centuries old, and named in a treatise of 1666 as a blend of Dhanashri and Kanada. Tradition links it to the goddess Saraswati, and its older name was Vagishvari.",
+  "structure": "Goes up S g m D n S and comes down S n D m P D m g R S. Flat Ga and Ni. Re is mostly left out on the way up, and Pa is touched lightly, in the phrase m P D m g.",
+  "texture": "Slow slides around a strong Ma, with a swaying flat Ga. It moves closely in some places and leaps in others.",
+  "tradition": "A late-night raag of waiting for one's beloved: melancholy, but sweet.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/bageshri/",
+   "https://darbar.org/raga/bageshree/",
+   "https://en.wikipedia.org/wiki/Bageshri"
+  ]
+ },
+ "Kirwani": {
+  "origin": "Came into Hindustani music from the Carnatic raga Keeravani. Ravi Shankar helped to make it popular in the north.",
+  "structure": "Goes up S R g m P d N S and comes down S N d P m g R S. Flat Ga and Dha with natural Ni, the same notes as the Western harmonic minor scale.",
+  "texture": "All seven notes move freely up and down. The wide step between flat Dha and natural Ni gives it its colour. Often heard on instruments.",
+  "tradition": "A night raag. In the north it is called playful, with songs of longing and of Krishna. In the south it is linked with compassion, valour and devotion.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/kirwani/",
+   "https://tanarang.com/?p=965",
+   "https://darbar.org/raga/keeravani/"
+  ]
  }
 }
