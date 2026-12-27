@@ -27,6 +27,7 @@ button.small{min-height:44px;padding:0 20px;border:2px solid var(--ink);border-r
 #picks,#settings{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
 label{display:grid;gap:4px;font-weight:600;font-size:15px}
 select,input{width:100%;min-height:44px;font:16px Mukta,system-ui,sans-serif;padding:0 10px;border:2px solid var(--ink);border-radius:8px;background:var(--bg);color:var(--ink)}
+#msg:not(:empty){padding:10px 12px;border:2px solid var(--ink);border-radius:8px;font-weight:600}
 progress{width:100%;height:6px;accent-color:var(--accent)}
 ul{list-style:none;margin:0;padding:0}
 li button{width:100%;min-height:48px;padding:8px 0;border:0;border-top:1px solid var(--ink);background:none;color:inherit;font:inherit;text-align:start;cursor:pointer}
@@ -57,7 +58,7 @@ a{color:inherit}
   <p id="who"></p>
   <p id="credit" class="fine"></p>
   <progress id="bar" max="1" value="0" aria-label="Song progress"></progress>
-  <p id="msg"></p>
+  <p id="msg" role="status">This preview cannot run the player. Download the file, then open it from your Downloads folder in Chrome, Edge, Firefox or Safari.</p>
   <div class="row"><button class="small" id="next">Next song</button></div>
 </section>
 <section style="margin-top:28px">
@@ -206,23 +207,47 @@ function pickNext(){
     bag=songs.map(t=>[!inSeason(t)?Math.random():picked?Math.random()-1:Math.random()/2,t]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
     if(bag.length>1&&current&&bag[0].id===current.id)bag.push(bag.shift());
   }
-  return bag.shift();
+  // After two failures in a row from one website, songs from the other website go first.
+  const i=bag.findIndex(t=>!(trouble[site(t)]>1));
+  return bag.splice(Math.max(i,0),1)[0];
 }
 
+// Says on screen what is going on when there is no sound.
+const say=text=>{$("msg").textContent=text};
+const PREVIEW="This preview blocks music from other websites, so nothing can play here. Download the file, then open it from your Downloads folder in Chrome, Edge, Firefox or Safari.";
+const site=t=>new URL(t.src).hostname;
+let heard=false, blocked=false;
+const trouble={}; // songs in a row that failed, per website
+document.addEventListener("securitypolicyviolation",e=>{
+  if(!/^(media|default)-src/.test(e.effectiveDirective)||!/archive\.org|wikimedia/.test(e.blockedURI))return;
+  blocked=true; stop(PREVIEW);
+});
+function stop(text){wanted=false;fails=0;audio.pause();audio.removeAttribute("src");current=null;tone();draw();say(text)}
+
 const raagName=t=>t.raag==="Sama Veda"?"Sama Veda chant":"Raag "+t.raag;
+// Only a refusal by the browser stops the player. A song that will not load is left to failed(), which tries another.
+function sound(){
+  audio.play().catch(e=>{
+    if(e.name!=="NotAllowedError")return;
+    wanted=false; draw();
+    if(navigator.userActivation?.hasBeenActive)say("Your browser held the sound back. Tap Play once more.");
+  });
+}
 function start(track){
+  if(blocked)return stop(PREVIEW);
   if(!track){wanted=false;audio.pause();current=null;draw();return}
   current=track; wanted=true; fading=false; chanting=false; began=Date.now();
   audio.volume=1; audio.src=track.src;
-  audio.play().catch(e=>{if(e.name==="NotAllowedError"){wanted=false;draw()}});
+  sound();
   if("mediaSession" in navigator)navigator.mediaSession.metadata=new MediaMetadata({title:track.title,artist:track.artist||"",album:raagName(track)});
   draw();
 }
-function next(){$("msg").textContent="";start(pickNext())}
+function next(){say("");start(pickNext())}
 function toggle(){
-  $("msg").textContent="";
-  if(wanted){wanted=false;audio.pause()}
-  else if(current&&audio.src){wanted=true;audio.play().catch(()=>{wanted=false;draw()})}
+  say("");
+  if(wanted&&!heard)sound(); // still loading its first song, so this tap means play, not pause
+  else if(wanted){wanted=false;audio.pause()}
+  else if(current&&audio.src){wanted=true;began=Date.now();sound()}
   else next();
   tone(); draw();
 }
@@ -278,7 +303,7 @@ function draw(){
     return `<path d="M${a}A${R} ${R} 0 0 1 ${b}L${c1}A92 92 0 0 0 ${d}Z" fill="${c}"${on?` style="stroke:${ink}"`:""}/>`+
       `<text x="${m[0]}" y="${m[1]}" fill="${i}">${hour(h).replace(" ","\u00a0")}</text>`}).join("")+
     `<circle cx="${hx}" cy="${hy}" r="8" fill="${accent}"/>`;
-  $("play").textContent=wanted?"Pause":"Play";
+  $("play").textContent=!wanted?"Play":heard||audio.currentTime?"Pause":"Loading";
   $("slot").textContent=(chanting?"Sama Veda chant, then ":"")+[slotName(slot),$("part").value||partsOf(slot).join(" and ")].filter(Boolean).join(", ")+(chosenSlot()!==undefined?", chosen by you":$("slots").value==="sun"?", by the sun":", by your clock");
   const clock=t=>new Date(t).toLocaleTimeString([],{hour:"numeric",minute:"2-digit"}), [rise,set]=sunTimes(now);
   $("sun").textContent=`Sunrise ${clock(rise)}, sunset ${clock(set)}.`+($("slots").value==="sun"?" Each slot is a quarter of the day or night, so its real times shift from the hours on the dial.":"");
@@ -307,17 +332,28 @@ function drawList(songs){
     b.append(song,cell("raag",raagName(t)),cell("time",[slotName(t.slot),t.part.join(" / ")].filter(Boolean).join(" · ")),cell("mood",[t.season&&t.season+" ritu",t.mood.join(", ")].filter(Boolean).join(" · ")),cell("length",t.minutes?Math.max(1,Math.round(t.minutes))+" min":""));
     song.append(cell("artist",t.artist||""));
     if(current?.id===t.id)b.setAttribute("aria-current","true");
-    b.onclick=()=>{$("msg").textContent="";start(t);tone()};
+    b.onclick=()=>{say("");start(t);tone()};
     li.append(b); return li;
   }));
 }
 
 audio.onended=()=>{fails=0;next()};
-audio.ontimeupdate=()=>{if(audio.currentTime>1)fails=0;$("bar").value=audio.duration?audio.currentTime/audio.duration:0;checkSlot()};
+audio.ontimeupdate=()=>{
+  if(audio.currentTime>1&&current){
+    fails=0; trouble[site(current)]=0;
+    if(!heard){heard=true;draw();say("Playing now. If you hear nothing, turn up the volume and check that this tab is not muted.");setTimeout(()=>{if(/^Playing now/.test($("msg").textContent))say("")},15000)}
+    else if(/^Waiting|would not load/.test($("msg").textContent))say("");
+  }
+  $("bar").value=audio.duration?audio.currentTime/audio.duration:0; checkSlot();
+};
+// Moves on to another song, and after five in a row stops and says why.
 function failed(){
-  if(!audio.getAttribute("src"))return;
-  if(++fails<Math.min(5,pool().songs.length))next();
-  else{wanted=false;tone();draw();$("msg").textContent="These songs would not load. Check your connection and tap play."; current=null; fails=0}
+  if(!audio.getAttribute("src")||!current)return;
+  const from=site(current), title=current.title;
+  trouble[from]=(trouble[from]||0)+1;
+  if(!navigator.onLine)return stop("You are offline. Connect to the internet and tap Play.");
+  if(++fails<Math.min(5,pool().songs.length)){next();say(`"${title}" would not load from ${from}. Trying another song.`)}
+  else stop(`No sound, because ${Object.keys(trouble).filter(s=>trouble[s]).join(" and ")} did not send the songs. Turn off any VPN or ad blocker, or try another network such as your phone's hotspot, then tap Play.`);
 }
 audio.onerror=failed;
 $("play").onclick=toggle; $("next").onclick=()=>{next();tone()};
@@ -334,8 +370,13 @@ $("clear").onclick=()=>{$("search").value="";for(const k of FILTERS)$(k).value="
 if("mediaSession" in navigator)for(const [a,f] of [["play",toggle],["pause",toggle],["nexttrack",next]])navigator.mediaSession.setActionHandler(a,f);
 setInterval(()=>{
   checkSlot(); draw();
-  if(wanted&&!audio.currentTime&&Date.now()-began>25000)failed(); // the library is not answering
 },10000);
+// A song that has not started after 25 seconds counts as failed.
+setInterval(()=>{
+  if(!wanted||audio.currentTime||!current)return;
+  if(Date.now()-began>25000)failed();
+  else if(Date.now()-began>4000&&!$("msg").textContent)say(`Waiting for ${site(current)} to send the song. This can take up to 25 seconds.`);
+},1000);
 document.addEventListener("visibilitychange",checkSlot);
 
 function useSongs(songs){
@@ -354,10 +395,10 @@ async function refresh(){
     const r=await fetch("songs.json",{cache:"no-cache"});
     if(!r.ok)throw new Error(r.status);
     useSongs(await r.json());
-  }catch{if(!tracks.length)$("msg").textContent="The song list did not load. Check your connection and reload the page."}
+  }catch{if(!tracks.length)say("The song list did not load. Check your connection and reload the page.")}
 }
 async function boot(){
-  useSongs(SONGS);
+  say(""); useSongs(SONGS);
   if(online){await refresh();setInterval(refresh,36e5)}
   if(tracks.length&&!current)next(); // starts by itself where the browser allows sound; otherwise Play is one tap
 }
