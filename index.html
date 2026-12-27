@@ -45,17 +45,35 @@ button.small{min-height:44px;padding:0 20px;border:2px solid var(--ink);border-r
 label{display:grid;gap:4px;font-weight:600;font-size:15px}
 select,input{width:100%;min-height:44px;font:16px Mukta,system-ui,sans-serif;padding:0 10px;border:2px solid var(--ink);border-radius:8px;background:var(--bg);color:var(--ink)}
 #msg:not(:empty){padding:10px 12px;border:2px solid var(--ink);border-radius:8px;font-weight:600}
-progress{width:100%;height:6px;accent-color:var(--accent)}
-ul{list-style:none;margin:0;padding:0}
-li button{width:100%;min-height:48px;padding:8px 0;border:0;border-top:1px solid var(--ink);background:none;color:inherit;font:inherit;text-align:start;cursor:pointer}
-li button{display:grid;grid-template-columns:3fr 2fr 1.2fr 2fr 70px;gap:4px 16px;align-items:baseline}
-li b{display:block;font-weight:600}
-li button[aria-current=true]{background:var(--ink);color:var(--bg);padding-inline:10px;border-radius:8px}
-li button[aria-current=true] b::before{content:"Playing: "}
-#list{margin-top:18px}
+input[type=range]{appearance:none;-webkit-appearance:none;min-height:0;height:44px;padding:0;border:0;border-radius:0;background:none;cursor:pointer;touch-action:pan-y}
+input[type=range]::-webkit-slider-runnable-track{height:8px;border:2px solid var(--ink);border-radius:6px;background:linear-gradient(90deg,var(--ink) var(--done,0%),transparent var(--done,0%))}
+input[type=range]::-moz-range-track{height:4px;border:2px solid var(--ink);border-radius:6px;background:linear-gradient(90deg,var(--ink) var(--done,0%),transparent var(--done,0%))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;margin-top:-9px;border-radius:50%;background:var(--accent);border:2px solid var(--ink)}
+input[type=range]::-moz-range-thumb{box-sizing:border-box;width:22px;height:22px;border-radius:50%;background:var(--accent);border:2px solid var(--ink)}
+input[type=range]:disabled{opacity:.5;cursor:default}
+#player{display:flex;align-items:center;gap:8px;margin:8px 0}
+#player button{flex:none;width:44px;height:44px;padding:10px;border:2px solid var(--ink);border-radius:50%;background:none;color:inherit;cursor:pointer}
+#player #barPlay{background:var(--ink);color:var(--bg)}
+#player button:disabled{opacity:.5;cursor:default}
+#player svg{display:block;width:100%;fill:currentColor}
+#player span{flex:none;font-size:15px;font-variant-numeric:tabular-nums}
+#seek{flex:1}
+#sideways{margin-top:18px;position:sticky;top:0;z-index:3;padding-top:6px;background:var(--bg);gap:0}
+#wide{overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}
+#wide::-webkit-scrollbar{display:none}
+table{width:max-content;min-width:100%;border-collapse:separate;border-spacing:0;font-size:16px}
+th,td{padding:8px 18px 8px 0;text-align:start;vertical-align:middle;border-bottom:1px solid}
+td span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;width:max-content;max-width:260px;line-height:1.35}
+thead th{font-size:14px;white-space:nowrap}
+th:first-child{position:sticky;left:0;z-index:1;background:var(--bg);width:240px;min-width:240px;max-width:240px;border-right:1px solid;padding-right:12px}
+td{padding-left:14px}thead th+th{padding-left:14px}
+tbody tr{cursor:pointer}
+tbody button{width:100%;min-height:44px;padding:0;border:0;background:none;color:inherit;font:600 16px/1.35 Mukta,system-ui,sans-serif;text-align:start;cursor:pointer}
+tr.on>*,tr.on>th:first-child{background:var(--ink);color:var(--bg)}
+tr.on button::before{content:"Playing: "}
 #listHead{margin:8px 0 18px}
 input::placeholder{color:inherit;opacity:.75}
-@media(max-width:700px){#picks{grid-template-columns:repeat(2,minmax(0,1fr));align-items:end}li button{grid-template-columns:minmax(0,1fr) auto}li .song{grid-column:1/-1}li .length{display:none}li .mood{display:none}}
+@media(max-width:700px){#picks{grid-template-columns:repeat(2,minmax(0,1fr));align-items:end}}
 a{color:inherit}
 #beta{font:600 15px Mukta,system-ui,sans-serif;border:2px solid;border-radius:6px;padding:1px 7px;vertical-align:middle;margin-left:10px}
 .term{padding:4px 0;border:0;background:none;color:inherit;font:600 17px/1.5 Mukta,system-ui,sans-serif;text-decoration:underline dotted 2px;text-underline-offset:4px;cursor:help}
@@ -87,6 +105,9 @@ footer>p{border-top:1px solid;padding-top:14px}
   #now{gap:4px}
   .term{min-height:44px;text-align:start}
   .row .small{flex:1}
+  #player{gap:6px}
+  #line{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+  th:first-child{width:44vw;min-width:44vw;max-width:44vw}
   .later{margin-top:12px}
   .fold{border-top:1px solid}
   .fold>summary{min-height:52px;display:flex;align-items:center;font-weight:600;cursor:pointer}
@@ -123,10 +144,16 @@ footer>p{border-top:1px solid;padding-top:14px}
   <h2 id="title">Tap play</h2>
   <p id="line"><button id="about" class="term" aria-expanded="false" aria-controls="card" hidden></button><span id="who"></span></p>
   <div id="card" class="card" role="region" aria-label="Definition" aria-live="off" hidden></div>
+  <div id="player" role="group" aria-label="Audio controls">
+    <button id="barPlay" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path/></svg></button>
+    <button id="barStop" aria-label="Stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12v12H6z"/></svg></button>
+    <span id="played">0:00</span>
+    <input id="seek" type="range" min="0" max="1000" value="0" aria-label="Position in the song" disabled>
+    <span id="total">0:00</span>
+    <button id="next" aria-label="Next song"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l9 7-9 7zM16 5h3v14h-3z"/></svg></button>
+  </div>
   <details class="fold" open><summary>Song details</summary><dl id="details" aria-live="off"></dl></details>
-  <progress id="bar" max="1" value="0" aria-label="Song progress"></progress>
   <p id="msg" role="status">This preview cannot run the player. Download the file, then open it from your Downloads folder in Chrome, Edge, Firefox or Safari.</p>
-  <div class="row"><button class="small" id="next">Next song</button></div>
 </section>
 <section class="later">
   <details class="fold" open><summary>Settings</summary>
@@ -162,7 +189,8 @@ footer>p{border-top:1px solid;padding-top:14px}
   <p id="partNote" class="fine" style="margin-top:14px"><a href="https://www.sacred-texts.com/hin/sbe01/sbe01043.htm">Chandogya Upanishad 2.9</a>, of the Sama Veda, ties seven parts of a chant to the sun’s path. It gives moments, not hours, and names no raags. The length of each part, and its raags, follow the raag tradition of eight watches. The two late night watches have no part.</p>
   <p id="chakraNote" class="fine" style="margin-top:8px"></p>
   </details>
-  <ul id="list"></ul>
+  <label id="sideways" hidden>Slide for more columns<input id="side2side" type="range" min="0" value="0"></label>
+  <div id="wide" tabindex="0" role="region" aria-label="Songs, scrolls sideways"><table id="list"></table></div>
 </section>
 </main>
 <footer>
@@ -495,7 +523,7 @@ function draw(){
   drawPart(clock);
   const [rise,set]=sunTimes(now);
   $("sun").textContent=`Sunrise ${clock(rise)}, sunset ${clock(set)}.`;
-  drawHour(clock);
+  drawHour(clock); drawBar();
   const {songs,offSlot,wants,missing,best,dropped}=pool();
   $("miniPlay").textContent=$("play").textContent; $("miniTitle").textContent=current?`${current.title}${current.hz||current.title.includes(current.raag)?"":" · "+raagName(current)}`:$("partName").textContent;
   $("title").textContent=current?current.title:songs.length?"Tap play":"No songs match";
@@ -583,22 +611,37 @@ const showCard=hoverCard($("about"),$("card"),$("line"));
 hoverCard($("hourName"),$("hourCard"),$("hourLine"));
 hoverCard($("partName"),$("partCard"),$("partLine"));
 
+// The library as columns. They need more room than the screen has, so the table moves sideways, with its own slider.
+const beatsOf=t=>t.form==="Alap"?"No fixed beat":(t.taal||[]).map(x=>BEATS[x]?`${x} (${BEATS[x]})`:x).join(", ");
+const length=t=>t.minutes?Math.max(1,Math.round(t.minutes))+" min":"";
+const COLUMNS=[["Artist",t=>t.artist],["Raag",t=>raagName(t)],["Raag time",t=>slotName(t.slot)],["Sama Veda part",t=>t.part.join(" / ")],["Ritu",t=>t.season],["Mood",t=>t.mood.join(", ")],
+  ["Chakra",t=>chakraOf(t)],["Kind",t=>[...new Set(t.kind)].join(", ")],["Length",length],["Form",t=>t.form],["Beats",beatsOf],["Tempo",t=>t.tempo],["Year",t=>t.year],
+  ["With",t=>t.with],["Copyright holder",t=>t.rights],["Licence",t=>t.licence],...(SITE.clearedOnly?[]:[["Public use",t=>(t.clearance||"").replace(/^./,c=>c.toUpperCase())]]),["Source",t=>t.source]];
+const SOUND_COLUMNS=[["Pitch",t=>[...new Set(t.hz)].join(" / ")+" Hz"],["Used for",t=>t.mood.join(", ")],["Length",length]];
 let shown="";
 function drawList(songs){
   const key=JSON.stringify([current?.id,songs.map(t=>t.id)]);
   if(key===shown)return; // leave the rows alone, so focus and scrolling stay put
   shown=key;
-  $("list").replaceChildren(...songs.map(t=>{
-    const li=document.createElement("li"),b=document.createElement("button");
-    const cell=(name,text)=>{const s=document.createElement("span");s.className=name;s.textContent=text;return s};
-    const song=cell("song",""),title=document.createElement("b"); title.textContent=t.title; song.append(title);
-    b.append(song,cell("raag",t.hz?[...new Set(t.hz)].join(" / ")+" Hz":raagName(t)),cell("time",t.hz?"Any time":[slotName(t.slot),t.part.join(" / ")].filter(Boolean).join(" · ")),cell("mood",[t.season&&t.season+" ritu",t.mood.join(", ")].filter(Boolean).join(" · ")),cell("length",t.minutes?Math.max(1,Math.round(t.minutes))+" min":""));
-    song.append(cell("artist",t.artist||""));
-    if(current?.id===t.id)b.setAttribute("aria-current","true");
-    b.onclick=()=>{say("");start(t)};
-    li.append(b); return li;
-  }));
+  const columns=frequencyChosen()?SOUND_COLUMNS:COLUMNS, head=el("tr"), body=el("tbody");
+  for(const name of [frequencyChosen()?"Sound":"Song",...columns.map(c=>c[0])]){const th=el("th",name);th.scope="col";head.append(th)}
+  for(const t of songs){
+    const b=el("button",t.title), th=el("th","",b), row=el("tr","",th,...columns.map(([,value])=>{const text=String(value(t)||""),s=el("span",text);if(text.length>60)s.title=text;return el("td","",s)}));
+    th.scope="row"; row.onclick=()=>{say("");start(t)};
+    if(current?.id===t.id){row.className="on";b.setAttribute("aria-current","true")}
+    body.append(row);
+  }
+  $("list").replaceChildren(el("thead","",head),body); $("list").hidden=!songs.length;
+  drawSlider();
 }
+const wide=$("wide");
+function drawSlider(){
+  const room=wide.scrollWidth-wide.clientWidth;
+  $("sideways").hidden=room<2; $("side2side").max=room; $("side2side").value=wide.scrollLeft;
+  $("side2side").style.setProperty("--done",room>0?wide.scrollLeft/room*100+"%":"0%");
+}
+$("side2side").oninput=()=>{wide.scrollLeft=$("side2side").value};
+wide.onscroll=drawSlider; new ResizeObserver(drawSlider).observe(wide);
 
 audio.onended=()=>{fails=0;current?.hz?start(current):next()}; // a frequency repeats until another is chosen
 audio.ontimeupdate=()=>{
@@ -607,7 +650,7 @@ audio.ontimeupdate=()=>{
     if(!heard){heard=true;draw();say("Playing now. If you hear nothing, turn up the volume and check that this tab is not muted.");setTimeout(()=>{if(/^Playing now/.test($("msg").textContent))say("")},15000)}
     else if(/^Waiting|would not load/.test($("msg").textContent))say("");
   }
-  $("bar").value=audio.duration?audio.currentTime/audio.duration:0; checkSlot();
+  drawBar(); checkSlot();
 };
 // Moves on to another song, and after five in a row stops and says why.
 function failed(){
@@ -620,6 +663,26 @@ function failed(){
   else stop(`No sound, because ${Object.keys(trouble).filter(s=>trouble[s]).join(" and ")} did not send the songs. Turn off any VPN or ad blocker, or try another network such as your phone's hotspot, then tap Play.`);
 }
 audio.onerror=failed;
+// The audio bar. While the line is being dragged, only the time shown changes; the song jumps when it is let go.
+const minutes=s=>{s=Math.max(0,Math.floor(s));const h=Math.floor(s/3600),m=Math.floor(s/60)%60;return (h?h+":"+String(m).padStart(2,"0"):m)+":"+String(s%60).padStart(2,"0")};
+let dragging=false;
+function drawBar(){
+  const known=!!current&&isFinite(audio.duration)&&audio.duration>0, at=dragging?$("seek").value/1000*audio.duration:current?audio.currentTime:0;
+  $("seek").disabled=!known; if(!dragging)$("seek").value=known?at/audio.duration*1000:0;
+  $("seek").style.setProperty("--done",$("seek").value/10+"%");
+  $("seek").setAttribute("aria-valuetext",minutes(at));
+  $("played").textContent=minutes(at);
+  $("total").textContent=known?minutes(audio.duration):current?.minutes?"about "+minutes(current.minutes*60):"0:00";
+  const playing=wanted&&!audio.paused;
+  $("barPlay").setAttribute("aria-label",playing?"Pause":"Play"); $("barPlay").querySelector("path").setAttribute("d",playing?"M6 5h4v14H6zM14 5h4v14h-4z":"M7 4l13 8-13 8z");
+  $("barStop").disabled=!current;
+}
+function jump(seconds){if(!isFinite(audio.duration))return;began=Date.now();audio.currentTime=Math.min(Math.max(0,seconds),audio.duration-.5);drawBar()}
+$("seek").oninput=()=>{dragging=true;drawBar()};
+$("seek").onchange=()=>{const to=$("seek").value/1000*audio.duration;dragging=false;jump(to)};
+function halt(){if(!current)return;wanted=false;fading=false;audio.volume=1;audio.pause();audio.currentTime=0;say("");draw()}
+$("barPlay").onclick=toggle; $("barStop").onclick=halt;
+audio.onloadedmetadata=audio.onplay=audio.onpause=audio.onemptied=drawBar;
 $("play").onclick=$("miniPlay").onclick=toggle; $("next").onclick=$("miniNext").onclick=next;
 // Phones start with the folds closed. The small bar appears once the big Play button has scrolled out of sight.
 const phone=matchMedia("(max-width:700px)"), folds=()=>{for(const f of document.querySelectorAll(".fold"))f.open=!phone.matches};
@@ -634,7 +697,7 @@ for(const id of PICKS)$(id).onchange=()=>{
 };
 $("search").oninput=()=>{bag=[];fillPicks();draw()};
 $("clear").onclick=()=>{$("search").value="";for(const k of FILTERS)$(k).value="";$("time").onchange();$("search").focus()};
-if("mediaSession" in navigator)for(const [a,f] of [["play",toggle],["pause",toggle],["nexttrack",next]])navigator.mediaSession.setActionHandler(a,f);
+if("mediaSession" in navigator)for(const [a,f] of [["play",toggle],["pause",toggle],["nexttrack",next],["stop",halt],["seekto",e=>jump(e.seekTime)]])try{navigator.mediaSession.setActionHandler(a,f)}catch{}
 setInterval(()=>{
   checkSlot(); draw();
 },10000);
