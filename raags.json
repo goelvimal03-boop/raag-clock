@@ -1,0 +1,677 @@
+{
+ "Bhairavi": {
+  "origin": "Named in the old treatises as a companion of Bhairav, and today the parent of its own family (thaat). In Tansen's time it probably used a different scale.",
+  "structure": "Goes up S r g m d n S and comes down S n d P m g r S. Every movable note is flat, and natural Ma is the anchor.",
+  "texture": "Flat Ga is gently swung, and Pa is a place to rest on the way down. Light versions may touch all twelve notes.",
+  "tradition": "A dawn raag, also kept for the end of a concert. It is felt as devotional and can hold many moods, from tenderness to awe.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/bhairavi/"
+  ]
+ },
+ "Malkauns": {
+  "origin": "Head of the Kauns family and usually placed in Bhairavi thaat. The southern raag Hindolam has the same notes.",
+  "structure": "Goes up S g m d n S and comes down S n d m g S. Five notes, with no Re or Pa. Ma is the centre.",
+  "texture": "Slow, wide glides and few ornaments, so each note stands alone.",
+  "tradition": "Heard as grave, still and courageous. Legends say it calms rage, and also that it can draw spirits if sung carelessly.",
+  "tested": "A test with 122 Indian listeners placed it among the sad, longing and tense raags. In a trial with 140 young adults, ten minutes of it lowered momentary anxiety and heart rate; blood pressure did not change.",
+  "sources": [
+   "https://ragajunglism.org/ragas/malkauns/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4415143/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9601678/"
+  ]
+ },
+ "Darbari Kanada": {
+  "origin": "Legend says Tansen shaped it for Akbar's court, or durbar, in the 16th century. It belongs to the Kanada family.",
+  "structure": "Goes up S R g, m P d, n S and comes down S d n P, m P, g m R S. Flat Ga, Dha and Ni; Ga is placed very low.",
+  "texture": "Slow and heavy. Ga and Dha swing broadly, and much of the music lives in the deep octave.",
+  "tradition": "A late-night raag of dignity and depth. It was said to ease the worries of kings.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/darbari/"
+  ]
+ },
+ "Lalit": {
+  "origin": "An old raag with its own small family. Early recordings often used a natural Dha where singers now use a flat one.",
+  "structure": "Goes up N r G m, M d N S and comes down r N d, M d M m G, r S. No Pa at all, and natural and sharp Ma sung side by side. Natural Ma is the main note.",
+  "texture": "The two Mas slide into each other, which gives it a floating, unsettled colour.",
+  "tradition": "Sung around dawn. Listeners describe a range from sadness to quiet devotion.",
+  "tested": "A test with 122 Indian listeners placed it among the sad, longing and tense raags.",
+  "sources": [
+   "https://ragajunglism.org/ragas/lalit/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4415143/"
+  ]
+ },
+ "Todi": {
+  "origin": "Leads the Todi family (thaat). It is often linked to Tansen as Miyan ki Todi, though the history is not certain.",
+  "structure": "Goes up S r g M d N S and comes down S N d P M d M g, r S. Flat Re, Ga and Dha with sharp Ma and natural Ni.",
+  "texture": "Ga sits very low and is approached slowly. Pa is often passed over, then touched as a brief rest.",
+  "tradition": "A morning raag of longing and pathos, though some hear playfulness in it too.",
+  "tested": "A test with 122 Indian listeners placed it among the sad, longing and tense raags. In a trial with 140 young adults, ten minutes of it lowered momentary anxiety. The body was first alert, then relaxed after the music stopped.",
+  "sources": [
+   "https://ragajunglism.org/ragas/todi/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4415143/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9601678/"
+  ]
+ },
+ "Sohni": {
+  "origin": "Shares its notes with Marwa and Puriya but has a lighter nature. It was a favourite in courtesan singing.",
+  "structure": "Goes up S G M D N S and comes down S N D M G, r S. Flat Re appears only on the way down, and Pa is left out.",
+  "texture": "Quick and bright, circling high Sa, with a strong pull between Dha and Ga.",
+  "tradition": "Belongs to the last hours before dawn. The feeling is romantic and playful.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/sohini/"
+  ]
+ },
+ "Bibhas": {
+  "origin": "An old name that now covers three forms, leaning towards Bhairav, Marwa or Purvi.",
+  "structure": "Goes up S r G P d S and comes down S d P G r S. Five notes, with no Ma or Ni. Dha is flat or natural depending on the form.",
+  "texture": "Clear steps that keep coming to rest on Pa.",
+  "tradition": "Sung in the early morning. The source gives no agreed mood, so singers shape it from solemn to serene.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/bibhas/"
+  ]
+ },
+ "Bilaskhani Todi": {
+  "origin": "Tradition says Bilas Khan first sang it at the funeral of his father Tansen in 1589. Historians cannot confirm this.",
+  "structure": "Goes up S r g P d S and comes down r n d m g, r g r S. It uses Bhairavi's notes but moves like Todi, with very low Re, Ga and Dha and no sharp Ma.",
+  "texture": "Wide leaps up from Dha to Sa, then slow turning phrases on the way down.",
+  "tradition": "A morning raag of grief and tenderness. In the legend it moved even the dead to respond.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/bilaskhani-todi/"
+  ]
+ },
+ "Madhuvanti": {
+  "origin": "A young raag from about the 1940s. The sitarist Vilayat Khan is often credited, and a Kolhapur musician made a similar one.",
+  "structure": "Goes up N S g M P N S and comes down S N D P M g R S. Flat Ga against sharp Ma, with the other notes natural.",
+  "texture": "The wide gap from Ga to Ma gives tension, and winding turns sweeten the descent.",
+  "tradition": "An afternoon raag of romance, sweet and slightly restless.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/madhuvanti/"
+  ]
+ },
+ "Pilu": {
+  "origin": "A folk-like raag close to Kafi. Some early 20th-century musicians did not count it as a full raag.",
+  "structure": "Goes up S G m P N S and comes down S n D P m g R S, N S. Both forms of Ga, Dha and Ni are used. Flat Ga and natural Ni are the resting notes.",
+  "texture": "Loose and song-like, often mixed with other raags, with long glides.",
+  "tradition": "Love songs, where hope and joy take turns with sadness. Mostly heard from late afternoon into evening.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/pilu/"
+  ]
+ },
+ "Brindabani Sarang": {
+  "origin": "From the Sarang family, in Kafi thaat. Legend links it to Swami Haridas and to Krishna's Vrindavan.",
+  "structure": "Goes up N S R m P N S and comes down S n P m R S. Five notes, without Ga or Dha. Ni is natural going up and flat coming down. Main notes Re and Pa.",
+  "texture": "Open and direct. Re is held plain, without swinging or gliding.",
+  "tradition": "The raag of high noon and summer, felt as loving and brave.",
+  "tested": "",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brindavani_Sarang"
+  ]
+ },
+ "Gaud Sarang": {
+  "origin": "A Sarang only in name. It moves more like Bihag, and some call it the Bihag of the day.",
+  "structure": "Goes up S G R m G, P M D P, S and comes down S N D P, M P m G, R G R m G, P R S. Mostly natural notes, with both Mas.",
+  "texture": "It never walks straight. Zigzag phrases and leaps such as Pa to Re are its signature.",
+  "tradition": "An afternoon raag of love. Slow, it is serious; faster, it turns hopeful and lively.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/gaud-sarang/"
+  ]
+ },
+ "Multani": {
+  "origin": "Named after the city of Multan, and placed in Todi thaat with links to the Dhanashree family.",
+  "structure": "Goes up N S g M P N S and comes down S N d P, M g, r S. Main notes Pa and Sa. Flat Re and Dha are only touched, on the way down.",
+  "texture": "Starts from low Ni and rises in bare, open steps, with a slow swing between Ma and Ga.",
+  "tradition": "An afternoon raag of heat and stillness, more solemn than romantic.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/multani/"
+  ]
+ },
+ "Bhimpalasi": {
+  "origin": "In Kafi thaat and the Dhanashree family. It may join two older raags, Bheem and Palas.",
+  "structure": "Goes up n S g m P n S and comes down S n D P m g R S. Main notes Ma and Sa. Five notes going up, all seven coming down.",
+  "texture": "Direct and full-voiced, with Ma as the resting place, and Re and Dha used as soft slides.",
+  "tradition": "A late-afternoon raag of love and longing.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/bhimpalasi/"
+  ]
+ },
+ "Bihag": {
+  "origin": "Its early history is unclear. It rests on natural notes and heads a small family of its own.",
+  "structure": "Goes up N S G m P N S and comes down S N D P, M P G m G, R S. Main notes Ga and Ni. Sharp Ma is a light colour beside the natural one.",
+  "texture": "Long glides and an easy, floating descent.",
+  "tradition": "A late-evening raag that joins romance with yearning.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/bihag/"
+  ]
+ },
+ "Khamaj": {
+  "origin": "Gives its name to Khamaj thaat. Close to folk music and much used for thumri.",
+  "structure": "Goes up S G m P D N S and comes down S n D P m G, R S. Ni is natural going up and flat coming down. Re is skipped in the ascent.",
+  "texture": "Loose and song-like, often blended with other raags. The step from Dha to Ma to Ga marks it.",
+  "tradition": "Late-night love songs, light but touched by the ache of separation.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/khamaj/"
+  ]
+ },
+ "Tilak Kamod": {
+  "origin": "Credited to Pyar Khan, a rabab player who is said to have heard its tune from a village woman at her grinding stone.",
+  "structure": "Goes up S R G S, R m P N S and comes down S P D m G, S R G, S N. All natural notes. Ga and Dha are skipped in a straight climb.",
+  "texture": "Phrases move sideways rather than straight, and pause on low Ni before ending.",
+  "tradition": "Late evening. Its moods run from contentment and devotion to gentle romance.",
+  "tested": "A test with 122 Indian listeners placed it among the calm and happy raags.",
+  "sources": [
+   "https://ragajunglism.org/ragas/tilak-kamod/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4415143/"
+  ]
+ },
+ "Desi": {
+  "origin": "Usually placed with Kafi, though other versions use a flat Dha as in Asavari, or both Dhas.",
+  "structure": "Goes up S R m P n S and comes down S P D m P, R g S R n S. Main resting notes are Re and Pa. Flat Ga and Ni.",
+  "texture": "Winding, and centred in the middle octave, with Ma only passing.",
+  "tradition": "A late-morning raag. The source names no single mood.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/desi/"
+  ]
+ },
+ "Bahar": {
+  "origin": "The name is Persian for spring. It mixes the Kanada style with the double Ni of the Malhars.",
+  "structure": "Goes up N S m, P g m, n D N S and comes down S n P, m P, g m R S. Both Nis, with the natural one stronger. Ma is the key resting note.",
+  "texture": "Quick, springing runs and small sharp ornaments.",
+  "tradition": "The raag of spring, joyful, loving and devotional. In that season it may be sung at any hour.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/bahar/"
+  ]
+ },
+ "Bhatiyar": {
+  "origin": "Legend ties it to Bharthari, the king of Ujjain who gave up his throne. Older versions used other forms of Dha.",
+  "structure": "Goes up S D P, D P m, P G, M D S and comes down r N D P m, P G, r S. Flat Re and both Mas. Natural Ma is the resting note.",
+  "texture": "Bold leaps from Sa up to Ma or Dha, then looping turns around the middle.",
+  "tradition": "Sung at dawn. It can be austere or playful, as the legend of the king turned hermit suggests.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/bhatiyar/"
+  ]
+ },
+ "Ahir Bhairav": {
+  "origin": "A form of Bhairav, linked by name to the Ahir cattle herders.",
+  "structure": "Goes up S r G m P D n S and comes down S n D P m G r S. Flat Re and flat Ni with natural Dha. Ma is stronger than Pa.",
+  "texture": "A patient climb that settles into a long swing on flat Re.",
+  "tradition": "Sunrise and early morning. It suits a calm, inward start to the day.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/ahir-bhairav/"
+  ]
+ },
+ "Bhairav": {
+  "origin": "One of six main raags listed in the 13th-century Sangita Ratnakara, and named after a form of Shiva.",
+  "structure": "Goes up S r G m P d N S and comes down S N d P m G r S. Flat Re and flat Dha are the heart of the raag.",
+  "texture": "Both flat notes swing slowly and heavily, and phrases fall back from Ma through Re to Sa.",
+  "tradition": "A dawn raag of solemn, weighty calm.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/bhairav/"
+  ]
+ },
+ "Jaunpuri": {
+  "origin": "Said to come from 15th-century Jaunpur and its ruler Hussain Shah Sharqi. Very close to Asavari.",
+  "structure": "Goes up S R m P d n S and comes down S n d P, m P g R S. Flat Ga, Dha and Ni. Ga is skipped going up.",
+  "texture": "Rounded phrases in the upper half of the scale, with Pa as a steady base.",
+  "tradition": "Late morning. Kishori Amonkar described it as the yearning of a girl longing for her lover.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/jaunpuri/"
+  ]
+ },
+ "Shuddh Sarang": {
+  "origin": "Named in a treatise of 1550 and painted in the old ragamala pictures.",
+  "structure": "Goes up N S R M P N S and comes down S N D P M P, m R S. Main note Re. Both Mas are used, natural Ma only just before Re, and Ga is left out.",
+  "texture": "Wide steps between Re and Ma give it a tense, bright pull.",
+  "tradition": "Early afternoon sun, with a loving mood.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/shuddha-sarang/"
+  ]
+ },
+ "Yaman": {
+  "origin": "The leading raag of Kalyan thaat, and usually among the first that students learn.",
+  "structure": "Goes up N R G M D N S and comes down S N D P M G R S. All natural except sharp Ma. Ga is the main note.",
+  "texture": "Climbs around Sa and Pa, then lets them return on the way down. Smooth and spacious.",
+  "tradition": "The first hours of night. Serene, with room for almost any feeling.",
+  "tested": "A test with 122 Indian listeners placed it among the calm and happy raags.",
+  "sources": [
+   "https://ragajunglism.org/ragas/yaman/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4415143/"
+  ]
+ },
+ "Shree": {
+  "origin": "Among the oldest raags still sung. It is named in the 13th century and related to Purvi thaat.",
+  "structure": "Goes up S r P, M P N S and comes down r N d P, M G r, G r S. Main notes Re and Pa. Flat Re rules the raag.",
+  "texture": "A steep leap from Re to Pa and restless ornaments that avoid an easy ending.",
+  "tradition": "Sunset. Musicians call it kingly and warlike, and old lore links it with spirits.",
+  "tested": "A test with 122 Indian listeners placed it among the sad, longing and tense raags.",
+  "sources": [
+   "https://ragajunglism.org/ragas/shree/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4415143/"
+  ]
+ },
+ "Purvi": {
+  "origin": "Leads Purvi thaat. It is thought to have grown out of an old form of Bhairav in eastern India.",
+  "structure": "Goes up S r G M P d N S and comes down S N d P M G m G, r S. Main note Ga. Flat Re and Dha, with both Mas.",
+  "texture": "The two Mas meet around Ga, and Sa and Pa are often lightened on the way up.",
+  "tradition": "Sunset. Serious, mystical and thoughtful.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/poorvi/"
+  ]
+ },
+ "Kedar": {
+  "origin": "Linked in legend to Shiva, and to the lamp-lighting story of Tansen.",
+  "structure": "Goes up S m, G P, M P D N S and comes down S N D P, M P D P m, R S. Natural Ma is stronger than sharp Ma. Ga stays half hidden.",
+  "texture": "A wide leap from Sa to Ma opens it, and winding glides bring it down.",
+  "tradition": "Early night. Reverent and serene.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/kedar/"
+  ]
+ },
+ "Hameer": {
+  "origin": "A raag with a mixed history, usually kept beside the Kalyan family.",
+  "structure": "Goes up S R S, G m D, N D S and comes down S N D P, M P G m R S. Dha is the main note. Both Mas appear.",
+  "texture": "Bold and winding, built on a leap up to Dha.",
+  "tradition": "Often sung at night. It carries the enthusiasm and courage of warriors.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/hameer/"
+  ]
+ },
+ "Hamsadhwani": {
+  "origin": "Came north from southern Carnatic music in the first half of the 20th century.",
+  "structure": "Goes up S R G P N S and comes down S N P G R S. Five natural notes, without Ma or Dha.",
+  "texture": "Bright and open, with steps bunched near Sa and wide gaps above.",
+  "tradition": "An evening raag of cheer and reassurance.",
+  "tested": "A test with 122 Indian listeners placed it among the calm and happy raags.",
+  "sources": [
+   "https://ragajunglism.org/ragas/hansadhwani/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4415143/"
+  ]
+ },
+ "Yaman Kalyan": {
+  "origin": "Yaman with one more note, natural Ma. It belongs to the Kalyan family.",
+  "structure": "Goes up N R G M D N S and comes down S N D P M G, m G R S. Sharp Ma as in Yaman, with natural Ma touched between two Gas.",
+  "texture": "Like Yaman, but natural Ma softens the ends of phrases.",
+  "tradition": "Night. Vilayat Khan heard peace in the sharp Ma and a little romance in the natural one.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/yaman-kalyan/"
+  ]
+ },
+ "Jog": {
+  "origin": "Usually traced to Tilang, with a southern relative in Nattai. It became popular after the Second World War.",
+  "structure": "Goes up S G m P n S and comes down S n P m G m g S. Both Gas, natural going up and flat at the close.",
+  "texture": "The zigzag through the two Gas is its signature, with glides across all three octaves.",
+  "tradition": "Late evening. Lively and full of energy.",
+  "tested": "A test with 122 Indian listeners placed it among the calm and happy raags.",
+  "sources": [
+   "https://ragajunglism.org/ragas/jog/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4415143/"
+  ]
+ },
+ "Kafi": {
+  "origin": "Gives its name to Kafi thaat. Close to folk song and Holi music.",
+  "structure": "Goes up S R g m P D n S and comes down S n D P m g R S. Flat Ga and Ni. Pa is the centre.",
+  "texture": "Moves freely, straight or winding, and is often mixed with other raags.",
+  "tradition": "Love and play, traditionally late at night.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/kafi/"
+  ]
+ },
+ "Durga": {
+  "origin": "Probably came from a southern raag, and was widely accepted in the north by the middle of the 20th century.",
+  "structure": "Goes up S R m P D S and comes down S D P m R S. Main notes Ma and Sa. Five natural notes, without Ga or Ni.",
+  "texture": "Firm, separate notes joined by slides, with a strong upward drive.",
+  "tradition": "Evening. Brave and protective, like the goddess whose name it bears.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/durga/"
+  ]
+ },
+ "Miyan Malhar": {
+  "origin": "Named after Miyan Tansen of Akbar's court, who is said to have called the rains with it.",
+  "structure": "Goes up S R m, R P, m P n D N S and comes down S D n P, m P, g m R S. Both Nis side by side, and a flat Ga that swings.",
+  "texture": "Deep glides and heavy shakes that musicians compare to rolling cloud and thunder.",
+  "tradition": "The monsoon raag. It joins awe with longing, and legend says it brings rain.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/miyan-ki-malhar/"
+  ]
+ },
+ "Kaunsi Kanada": {
+  "origin": "A joined raag. It climbs like Malkauns and comes down like Darbari.",
+  "structure": "Goes up S g m d n S and comes down S n d n P, m g m R S. Flat Ga, Dha and Ni, with Ma as the main note.",
+  "texture": "Clean steps up, then slow swinging turns in the Kanada way.",
+  "tradition": "Late night. Heavy and inward.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/kaunsi-kanada/"
+  ]
+ },
+ "Lalit Pancham": {
+  "origin": "An offshoot of Lalit that adds Pa. It is known mostly through Jaipur-Atrauli singers.",
+  "structure": "Goes up S r G m, M D N S and comes down S N d P, m M G r S. Flat Re, both Mas and an added Pa. The Dha varies.",
+  "texture": "Keeps Lalit's slide between the two Mas, with Pa as an extra rest.",
+  "tradition": "A morning raag. The source gives no agreed mood.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/lalit-pancham/"
+  ]
+ },
+ "Jogiya": {
+  "origin": "Related to the southern raag Saveri. A book of 1842 describes it as fierce, unlike today.",
+  "structure": "Goes up S r m P d S and comes down S N d P, d m r S. Main note Ma. Flat Re and Dha, not swung as in Bhairav.",
+  "texture": "Glides from Ma down to Re and from Dha to Ma.",
+  "tradition": "Dawn. Devotion and detachment, the mood of a wandering yogi.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/jogiya/"
+  ]
+ },
+ "Bairagi": {
+  "origin": "Introduced by the sitarist Ravi Shankar in the 1940s.",
+  "structure": "Goes up S r m P n S and comes down S n P m r S. Five notes: flat Re and Ni, without Ga or Dha.",
+  "texture": "Winding phrases with a slow swing on flat Re.",
+  "tradition": "Morning. Reflective and spiritual, like the renouncer it is named for.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/bairagi/"
+  ]
+ },
+ "Nat Bhairav": {
+  "origin": "Made by Ravi Shankar in 1945 by joining Nat below with Bhairav above.",
+  "structure": "Goes up S R G m P d N S and comes down S N d P m G R S. Natural Re with a very low flat Dha.",
+  "texture": "Winding phrases in the middle octave that settle through Ga, Ma and Re.",
+  "tradition": "Morning. The source gives no agreed mood; the natural Re makes it brighter than Bhairav.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/nat-bhairav/"
+  ]
+ },
+ "Asavari": {
+  "origin": "Leads Asavari thaat and appears in the old treatises. One form uses flat Re, another natural Re.",
+  "structure": "Goes up S R m P d S and comes down S n d P, m P d m g R S. Flat Ga, Dha and Ni. Ga is skipped going up and Pa is the main rest.",
+  "texture": "Long, looping descents and many glides.",
+  "tradition": "Late morning. Deep, soothing and meditative; paintings show it with snakes and a snake charmer.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/asavari/"
+  ]
+ },
+ "Dhani": {
+  "origin": "From the Dhanashree family, and close to the rising scale of Bhimpalasi.",
+  "structure": "Goes up S g m P n S and comes down S n P m g S. Flat Ga is the main note. Five notes, without Re or Dha.",
+  "texture": "Free and simple, with Pa as its anchor.",
+  "tradition": "Lively and playful, with a direct character.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/dhani/"
+  ]
+ },
+ "Puriya Dhanashri": {
+  "origin": "In Purvi thaat, a blend of two old lines. It is named in a book of 1666.",
+  "structure": "Goes up N r G M P, M d N S and comes down S N d P, M G M r G, r S. Flat Re and Dha with sharp Ma. Pa is the centre.",
+  "texture": "Starts from low Ni, avoids Sa on the way up, and turns slowly around Pa.",
+  "tradition": "Sunset. Pensive and patient.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/puriya-dhanashree/"
+  ]
+ },
+ "Marwa": {
+  "origin": "Leads Marwa thaat. Amir Khan's slow recording shaped how it is sung today.",
+  "structure": "Goes up D N r G M D, N r S and comes down r N D, M G r, N r S. Main note Dha. Flat Re, sharp Ma and no Pa.",
+  "texture": "Low and slow, with Sa held back so the music feels unresolved.",
+  "tradition": "Dusk. Austere, with renunciation, devotion and courage.",
+  "tested": "A test with 122 Indian listeners placed it among the sad, longing and tense raags.",
+  "sources": [
+   "https://ragajunglism.org/ragas/marwa/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4415143/"
+  ]
+ },
+ "Bhoopali": {
+  "origin": "From the Kalyan family and linked by name to Bhopal. It is mentioned around 1610.",
+  "structure": "Goes up S R G P D S and comes down S D P G R S. Main notes Ga and Dha. Five natural notes, without Ma or Ni.",
+  "texture": "Smooth slides between a few notes, which makes it easy to follow.",
+  "tradition": "Evening. Tranquil and soothing, with a feeling of contentment.",
+  "tested": "A small 2015 study, reported by the source below, found better number recall after listening.",
+  "sources": [
+   "https://ragajunglism.org/ragas/bhupali/"
+  ]
+ },
+ "Chhayanat": {
+  "origin": "A joining of Chhaya and Nat, now better known than either parent.",
+  "structure": "Goes up S R G m P, D P S and comes down S D n P, M P, R G m R S. Natural Ma is stronger than sharp Ma, with a touch of flat Ni.",
+  "texture": "The slide from Pa down to Re is its signature.",
+  "tradition": "Sung in the evening. Sweet and emotionally moving.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/chayanat/"
+  ]
+ },
+ "Desh": {
+  "origin": "A well-loved raag close to folk song. Vande Mataram and many Tagore songs use it.",
+  "structure": "Goes up S R m P N S and comes down S n D P, m G R, G S. Main notes Re and Pa. Ni is natural going up and flat coming down.",
+  "texture": "A strong pull between Re and Pa, and sweet turns in the descent.",
+  "tradition": "Night, and often the rains. Sweet and amorous.",
+  "tested": "A test with 122 Indian listeners placed it among the calm and happy raags.",
+  "sources": [
+   "https://ragajunglism.org/ragas/desh/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4415143/"
+  ]
+ },
+ "Maru Bihag": {
+  "origin": "A modern raag widely credited to Alladiya Khan, joining Bihag with a Kalyan colour.",
+  "structure": "Goes up S m G, M P N S and comes down S N D P M G, M G R S. Main notes Pa and Sa. Sharp Ma is more common than natural Ma.",
+  "texture": "Rises from low Ni and lingers between Ma and Ga.",
+  "tradition": "Evening and night. Longing and separation.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/maru-bihag/"
+  ]
+ },
+ "Adana": {
+  "origin": "From the Kanada family. A 16th-century collection already holds many songs in it.",
+  "structure": "Goes up S R m P n S and comes down S d n P, m P, g m R S. Flat Ga, Dha and Ni. Ga is usually skipped going up.",
+  "texture": "Quick and light where Darbari is slow, and mostly in the upper octave.",
+  "tradition": "Night. Brave and spirited.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/adana/"
+  ]
+ },
+ "Basant": {
+  "origin": "Over a thousand years old by name, and dear to Sikh tradition. Now in Purvi thaat.",
+  "structure": "Goes up S G M d N S and comes down S N d P M G, M G r S. Sharp Ma leads, and natural Ma appears in a few phrases.",
+  "texture": "A bare climb and a winding, richly glided descent near high Sa.",
+  "tradition": "The raag of spring. Hope and new beginnings, mixed with the pain of separation.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/basant/"
+  ]
+ },
+ "Gaud Malhar": {
+  "origin": "An old blend of Shuddh Malhar with the lost raag Gaud, named around 1575.",
+  "structure": "Goes up S R G m, R P, m P D N S and comes down S D n P, G P m G, m R S. Both Nis. Ga is natural, flat or left out, by school.",
+  "texture": "A strong, glowing Ma joins the lower and upper halves.",
+  "tradition": "A Malhar, so it belongs to the monsoon. The source gives no single mood.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/gaud-malhar/"
+  ]
+ },
+ "Hindol": {
+  "origin": "One of the six main raags of the 13th century. The name means a swing.",
+  "structure": "Goes up S G M D S and comes down S N D M G S. No flat notes, no Re or Pa. Sharp Ma, and a faint Ni.",
+  "texture": "Swaying movement between Sa, Ga and Dha.",
+  "tradition": "Spring and love, with Krishna on his swing.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/hindol/"
+  ]
+ },
+ "Jaijaiwanti": {
+  "origin": "Found in both north and south, and dear to Sikh singing. The southern form is Dwijavanthi.",
+  "structure": "Goes up S R G m P N S and comes down S n D P, m G R, g R S. Both Gas and both Nis. Flat Ga appears only between two Res.",
+  "texture": "Long glides from Pa down to Re.",
+  "tradition": "Evening or early night. Mostly romantic, from playful to profound.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/jaijaiwanti/"
+  ]
+ },
+ "Kalingada": {
+  "origin": "Shares all seven notes with Bhairav and sits in Bhairav thaat.",
+  "structure": "Goes up S r G m P d N S and comes down S N d P m G r S. Ga and Pa matter most, not Re and Dha.",
+  "texture": "Plain, even notes without Bhairav's heavy swing.",
+  "tradition": "Last part of the night and early morning. Lighter and freer than Bhairav.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/kalingada/"
+  ]
+ },
+ "Megh Malhar": {
+  "origin": "One of the six main raags of the 13th century and among the oldest Malhars.",
+  "structure": "Goes up S R m P n S and comes down S n P, m R S. Re is vital and never skipped. No Ga or Dha in the plain form.",
+  "texture": "Slides link Re, Ma and Pa, and Re swings.",
+  "tradition": "The monsoon. Legend says two sisters sang it to bring rain and cool Tansen's burning.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/megh/"
+  ]
+ },
+ "Paraj": {
+  "origin": "In Purvi thaat, and closely related to Basant.",
+  "structure": "Goes up N S G M d N S and comes down S N d P, d M P, M G r S. Flat Re and Dha, both Mas, and a long-held Ni.",
+  "texture": "Lively movement around high Sa.",
+  "tradition": "Late night. Playful, where Basant is deep.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/paraj/"
+  ]
+ },
+ "Rageshri": {
+  "origin": "Joins colours of Khamaj and Bageshri. It became well known around 1900.",
+  "structure": "Goes up S G m D n S and comes down S n D m G m R S. No Pa. Flat Ni with natural Ga.",
+  "texture": "Wide leaps between Ma and Dha, with a rhythmic flow.",
+  "tradition": "Early night. Bright, blissful and loving.",
+  "tested": "A test with 122 Indian listeners placed it among the calm and happy raags.",
+  "sources": [
+   "https://ragajunglism.org/ragas/rageshri/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4415143/"
+  ]
+ },
+ "Shankara": {
+  "origin": "Named after Shiva and said to be his favourite. Kept with the Bilawal family.",
+  "structure": "Goes up S G P N D S N and comes down S N D P, G P, R G R S. Natural notes, without Ma. Re is only touched.",
+  "texture": "Strong leaps through Ga, Pa and Ni.",
+  "tradition": "Before midnight. Heroic and fierce, and said to bring a surge of life force.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/shankara/"
+  ]
+ },
+ "Sughrai": {
+  "origin": "A Kanada raag close to Suha, and sometimes sung together with it.",
+  "structure": "Goes up S R m g m, P N S and comes down S n D n P, m P, g m R S. Both Nis. Dha is optional and Pa is the main rest.",
+  "texture": "Mixes Kanada turns with straighter runs like Sarang.",
+  "tradition": "Late morning to afternoon. The source gives no agreed mood.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/sughrai/"
+  ]
+ },
+ "Tilang": {
+  "origin": "Grew from folk music and probably began in Telangana. In Khamaj thaat.",
+  "structure": "Goes up S G m P N S and comes down S n P, G m G S. Five notes, without Re or Dha. Ni is natural going up and flat coming down.",
+  "texture": "Simple and tuneful, moving between Ga and Ni.",
+  "tradition": "Light, folk-like and uplifting.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/tilang/"
+  ]
+ },
+ "Deshkar": {
+  "origin": "Has the same five notes as Bhoopali but belongs to the Bilawal family.",
+  "structure": "Goes up S R G P D S and comes down S D P, G P D P, G R S. Main notes Dha and Ga. All natural.",
+  "texture": "Works in the upper half with quick, decisive turns, where Bhoopali stays low and calm.",
+  "tradition": "After sunrise. Courage and determination.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/deshkar/"
+  ]
+ },
+ "Patdeep": {
+  "origin": "From the Dhanashree family, and like Bhimpalasi with a natural Ni.",
+  "structure": "Goes up N S g m P N S and comes down S N D P m g R S. Flat Ga, with every other note natural.",
+  "texture": "Climbs in wide steps from low Ni, whose sharp pull colours the whole raag.",
+  "tradition": "Afternoon. Haunting, between unease and relief.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/patdeep/"
+  ]
+ },
+ "Puriya Kalyan": {
+  "origin": "In Marwa thaat. The lower half is like Puriya and the upper half like Yaman.",
+  "structure": "Goes up N r G M D N S and comes down S N D P M G, r S. Flat Re and sharp Ma. Pa is strong coming down.",
+  "texture": "Starts from low Ni and often leaves Sa out.",
+  "tradition": "After sunset. Devotion and peace.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/puriya-kalyan/"
+  ]
+ },
+ "Shuddh Kalyan": {
+  "origin": "From Kalyan thaat, and sometimes called Bhoop Kalyan.",
+  "structure": "Goes up S R G P D S and comes down S N D P M G R S. Climbs with five notes. Ni and sharp Ma are only brushed on the way down.",
+  "texture": "Slow and patient in the lower and middle octaves, with long glides.",
+  "tradition": "Early night, when lamps are lit. Calm and spacious.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/shuddha-kalyan/"
+  ]
+ },
+ "Jhinjhoti": {
+  "origin": "Close to Khamaj, and a favourite for thumri and other light styles.",
+  "structure": "Goes up D S R m P D S and comes down S n D P m G R S. Flat Ni. Ga matters more coming down.",
+  "texture": "Often begins from low Pa or Dha and winds through the lower octave.",
+  "tradition": "Late evening. Sweet and playful, from romance to devotion.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/jhinjhoti/"
+  ]
+ },
+ "Sama Veda": {
+  "origin": "The Sama Veda sets verses, mostly from the Rig Veda, to melody. It is one of the oldest singing traditions still alive, kept by the Kauthuma, Ranayaniya and Jaiminiya schools. It is not a raag.",
+  "structure": "A chant has set parts, from the opening hum (Himkara) to the close (Nidhana). Some schools use only two or three tones, others up to six.",
+  "texture": "Unaccompanied voices. Syllables are stretched, and sounds such as ha and ho are added.",
+  "tradition": "The Chandogya Upanishad matches its parts to the body, the senses, the seasons and the sun, and promises rewards to those who meditate on them.",
+  "tested": "No test of listeners to Sama Veda chant itself was found.",
+  "sources": [
+   "https://www.sacred-texts.com/hin/sbe01/sbe01043.htm",
+   "http://www.carnaticcorner.com/articles/vedicrecitation.txt",
+   "https://sreenivasaraos.com/2012/09/15/music-in-sama-veda/"
+  ]
+ }
+}

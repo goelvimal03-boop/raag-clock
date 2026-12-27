@@ -1,0 +1,220 @@
+[
+ {
+  "title": "Sleep, 2 Hz beat",
+  "hz": [
+   200,
+   202
+  ],
+  "mood": "Sleep",
+  "origin": "The physicist H. W. Dove described binaural beats in 1839. 2 Hz lies in the delta range, the slow brain waves of deep sleep.",
+  "structure": "A steady 200 Hz tone in the left ear and 202 Hz in the right. The brain hears the 2 Hz difference as a slow pulse, so it needs stereo headphones.",
+  "texture": "A very slow, soft throb, two in each second.",
+  "tradition": "Used by listeners for falling asleep.",
+  "tested": "The nearest study used 3 Hz: with 24 healthy adults, it was followed by more deep sleep over one night. A 2023 review of 14 studies could not settle whether such beats steer brain waves: five supported it, eight did not and one was mixed.",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6165862/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11367212/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10198548"
+  ]
+ },
+ {
+  "title": "Meditation, 6 Hz beat",
+  "hz": [
+   200,
+   206
+  ],
+  "mood": "Meditative, Calm",
+  "origin": "The physicist H. W. Dove described binaural beats in 1839. 6 Hz lies in the theta range, seen in drowsiness and meditation.",
+  "structure": "A steady 200 Hz tone in the left ear and 206 Hz in the right. The brain hears the 6 Hz difference as a slow pulse, so it needs stereo headphones.",
+  "texture": "A gentle flutter that fades into the background after a few minutes.",
+  "tradition": "Used by listeners for meditation.",
+  "tested": "In a study of 28 people, theta waves rose within ten minutes of a 6 Hz beat. A 2023 review of 14 studies could not settle whether such beats steer brain waves: five supported it, eight did not and one was mixed.",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5487409",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11367212/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10198548"
+  ]
+ },
+ {
+  "title": "Relaxation, 10 Hz beat",
+  "hz": [
+   200,
+   210
+  ],
+  "mood": "Relaxed, Calm",
+  "origin": "The physicist H. W. Dove described binaural beats in 1839. 10 Hz lies in the alpha range, common when resting with closed eyes.",
+  "structure": "A steady 200 Hz tone in the left ear and 210 Hz in the right. The brain hears the 10 Hz difference as a slow pulse, so it needs stereo headphones.",
+  "texture": "A steady shimmer, faster than you can count.",
+  "tradition": "Used by listeners to unwind.",
+  "tested": "A 2023 review of 14 studies could not settle whether such beats steer brain waves: five supported it, eight did not and one was mixed.",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11367212/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10198548"
+  ]
+ },
+ {
+  "title": "Focus, 16 Hz beat",
+  "hz": [
+   200,
+   216
+  ],
+  "mood": "Focus",
+  "origin": "The physicist H. W. Dove described binaural beats in 1839. 16 Hz lies in the beta range, linked with alert thinking.",
+  "structure": "A steady 200 Hz tone in the left ear and 216 Hz in the right. The brain hears the 16 Hz difference as a slow pulse, so it needs stereo headphones.",
+  "texture": "A quick, slightly rough buzz.",
+  "tradition": "Used by listeners for study and work.",
+  "tested": "A 2023 review of 14 studies could not settle whether such beats steer brain waves: five supported it, eight did not and one was mixed. None of its beta studies found the effect.",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11367212/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10198548"
+  ]
+ },
+ {
+  "title": "Alertness, 40 Hz beat",
+  "hz": [
+   400,
+   440
+  ],
+  "mood": "Alert",
+  "origin": "The physicist H. W. Dove described binaural beats in 1839. 40 Hz lies in the gamma range, linked with attention.",
+  "structure": "A steady 400 Hz tone in the left ear and 440 Hz in the right. The brain hears the 40 Hz difference as a slow pulse, so it needs stereo headphones.",
+  "texture": "A fast, grainy hum on a higher pitch.",
+  "tradition": "Used by listeners to feel awake.",
+  "tested": "Research at MIT uses 40 Hz light and sound together. In five people with Alzheimer's, the three with late onset seemed to decline more slowly. That is not this sound, and it is too few people to prove anything. A 2023 review of 14 studies could not settle whether such beats steer brain waves: five supported it, eight did not and one was mixed.",
+  "sources": [
+   "https://news.mit.edu/index%2ephp/2025/study-suggests-40hz-sensory-stimulation-may-benefit-some-alzheimers-patients-1114",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11367212/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10198548"
+  ]
+ },
+ {
+  "title": "Om tone, 136.1 Hz",
+  "hz": [
+   136.1,
+   136.1
+  ],
+  "mood": "Meditative, Deep",
+  "origin": "Hans Cousto worked it out in 1978 by doubling the frequency of the Earth's year 32 times. It is a modern idea, not a Vedic one.",
+  "structure": "One tone at 136.1 Hz in both ears, with a faint octave above it.",
+  "texture": "Smooth and even, slowly swelling and fading every ten seconds.",
+  "tradition": "Tuning forks and gongs at this pitch are used for meditation, and many call it the Om tone.",
+  "tested": "No listening test of this tone was found in our sources.",
+  "sources": [
+   "https://gongs-unlimited.com/blogs/unlimited-blog/the-cosmic-octave-orbits-frequencies-and-math-part-3"
+  ]
+ },
+ {
+  "title": "Calm, 432 Hz",
+  "hz": [
+   432,
+   432
+  ],
+  "mood": "Calm, Relaxed",
+  "origin": "A tuning choice: the note A at 432 Hz, slightly lower than the usual 440 Hz.",
+  "structure": "One tone at 432 Hz in both ears, with a faint octave above it.",
+  "texture": "Smooth and even, slowly swelling and fading every ten seconds.",
+  "tradition": "Many listeners find it warmer and more natural than 440 Hz.",
+  "tested": "These studies used music tuned to 432 Hz, not a single tone. With 54 emergency staff, it was followed by slower breathing and lower blood pressure, while anxiety fell in every group. With 43 cancer patients, the heart slowed by 3 beats a minute, against 1 at 443 Hz.",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9534204",
+   "https://doaj.org/article/bf44e33c0c3a4d529e250c39c927c1a0"
+  ]
+ },
+ {
+  "title": "528 Hz tone",
+  "hz": [
+   528,
+   528
+  ],
+  "mood": "Uplifting, Calm",
+  "origin": "One of six numbers that Joseph Puleo drew from verses of the Bible by adding digits. Leonard Horowitz made them popular in a 1998 book. They are not an ancient scale.",
+  "structure": "One tone at 528 Hz in both ears, with a faint octave above it.",
+  "texture": "Smooth and even, slowly swelling and fading every ten seconds.",
+  "tradition": "Followers call it the love frequency and link it with healing.",
+  "tested": "In nine healthy adults, five minutes of piano music tuned to 528 Hz was followed by a lower stress hormone level. That is music, not a single tone, and a very small test. Claims that it repairs DNA are not proven.",
+  "sources": [
+   "https://scirp.org/journal/paperinformation?paperid=87146",
+   "https://digitaldharma-io.pages.dev/if/solfeggio-frequencies-science-myth"
+  ]
+ },
+ {
+  "title": "396 Hz tone",
+  "hz": [
+   396,
+   396
+  ],
+  "mood": "Grounding, Calm",
+  "origin": "One of six numbers that Joseph Puleo drew from verses of the Bible by adding digits. Leonard Horowitz made them popular in a 1998 book. They are not an ancient scale.",
+  "structure": "One tone at 396 Hz in both ears, with a faint octave above it.",
+  "texture": "Smooth and even, slowly swelling and fading every ten seconds.",
+  "tradition": "Followers link it with letting go of fear and guilt.",
+  "tested": "No study in our sources tests this tone.",
+  "sources": [
+   "https://digitaldharma-io.pages.dev/if/solfeggio-frequencies-science-myth"
+  ]
+ },
+ {
+  "title": "417 Hz tone",
+  "hz": [
+   417,
+   417
+  ],
+  "mood": "Uplifting",
+  "origin": "One of six numbers that Joseph Puleo drew from verses of the Bible by adding digits. Leonard Horowitz made them popular in a 1998 book. They are not an ancient scale.",
+  "structure": "One tone at 417 Hz in both ears, with a faint octave above it.",
+  "texture": "Smooth and even, slowly swelling and fading every ten seconds.",
+  "tradition": "Followers link it with making change easier.",
+  "tested": "No study in our sources tests this tone.",
+  "sources": [
+   "https://digitaldharma-io.pages.dev/if/solfeggio-frequencies-science-myth"
+  ]
+ },
+ {
+  "title": "639 Hz tone",
+  "hz": [
+   639,
+   639
+  ],
+  "mood": "Warm, Calm",
+  "origin": "One of six numbers that Joseph Puleo drew from verses of the Bible by adding digits. Leonard Horowitz made them popular in a 1998 book. They are not an ancient scale.",
+  "structure": "One tone at 639 Hz in both ears, with a faint octave above it.",
+  "texture": "Smooth and even, slowly swelling and fading every ten seconds.",
+  "tradition": "Followers link it with harmony between people.",
+  "tested": "No study in our sources tests this tone.",
+  "sources": [
+   "https://digitaldharma-io.pages.dev/if/solfeggio-frequencies-science-myth"
+  ]
+ },
+ {
+  "title": "741 Hz tone",
+  "hz": [
+   741,
+   741
+  ],
+  "mood": "Focus",
+  "origin": "One of six numbers that Joseph Puleo drew from verses of the Bible by adding digits. Leonard Horowitz made them popular in a 1998 book. They are not an ancient scale.",
+  "structure": "One tone at 741 Hz in both ears, with a faint octave above it.",
+  "texture": "Smooth and even, slowly swelling and fading every ten seconds.",
+  "tradition": "Followers link it with clear expression.",
+  "tested": "No study in our sources tests this tone.",
+  "sources": [
+   "https://digitaldharma-io.pages.dev/if/solfeggio-frequencies-science-myth"
+  ]
+ },
+ {
+  "title": "852 Hz tone",
+  "hz": [
+   852,
+   852
+  ],
+  "mood": "Meditative",
+  "origin": "One of six numbers that Joseph Puleo drew from verses of the Bible by adding digits. Leonard Horowitz made them popular in a 1998 book. They are not an ancient scale.",
+  "structure": "One tone at 852 Hz in both ears, with a faint octave above it.",
+  "texture": "Smooth and even, slowly swelling and fading every ten seconds.",
+  "tradition": "Followers link it with intuition.",
+  "tested": "No study in our sources tests this tone.",
+  "sources": [
+   "https://digitaldharma-io.pages.dev/if/solfeggio-frequencies-science-myth"
+  ]
+ }
+]
