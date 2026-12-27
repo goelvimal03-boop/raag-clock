@@ -1,4 +1,4 @@
-"""Build the player as one file that opens without a web server: python3 make_offline.py "Raag Clock.html" """
+"""Build the player as one file that opens without a web server: python3 make_offline.py "Adi Naad.html" """
 import base64, pathlib, re, sys
 
 here = pathlib.Path(__file__).resolve().parent
