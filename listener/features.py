@@ -4,7 +4,10 @@ The melody surface is the "time-delayed melody surface" of Gulati et al., ISMIR 
 how often the melody is at pitch A now and was at pitch B a moment ago, measured from Sa
 and folded into one octave. It captures both the swaras and the way the singer moves between them.
 """
+import shutil
 import subprocess
+import tempfile
+import urllib.request
 
 import numpy as np
 
@@ -17,6 +20,12 @@ SWARAS = ["Sa", "komal Re", "Re", "komal Ga", "Ga", "Ma", "tivra Ma", "Pa", "kom
 
 def decode(source, start=0, seconds=600):
     """Mono samples from a file or web address, through ffmpeg."""
+    if str(source).startswith(("https://", "http://")):
+        # Fetched here because ffmpeg does not use the system's proxy settings for https.
+        with tempfile.NamedTemporaryFile() as file, urllib.request.urlopen(source, timeout=60) as response:
+            shutil.copyfileobj(response, file)
+            file.flush()
+            return decode(file.name, start, seconds)
     command = ["ffmpeg", "-v", "error", "-ss", str(start), "-t", str(seconds), "-i", str(source),
                "-ac", "1", "-ar", str(RATE), "-f", "f32le", "-"]
     result = subprocess.run(command, capture_output=True)
