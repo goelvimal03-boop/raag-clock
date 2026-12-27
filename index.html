@@ -402,6 +402,7 @@ function drawAbout(){
     fact("Tempo",t.tempo); fact("With",t.with); fact("Copyright holder",t.rights);
     fact("Licence",t.licence&&link(t.licence+(/NC/.test(t.licence)?", non-commercial":""),LICENCES[t.licence]&&`https://creativecommons.org/licenses/${LICENCES[t.licence]}/`));
     fact("Source",t.source&&link(t.source,t.page));
+    if(!SITE.clearedOnly&&t.clearance)fact("Public use",({cleared:"Cleared",doubtful:"Doubtful","not allowed":"Not allowed"})[t.clearance]+". "+(t.clearanceNote||""));
     const missing=[!t.year&&"year",!t.taal&&t.form!=="Alap"&&"beats",!t.rights&&"copyright holder"].filter(Boolean);
     if(missing.length)fact("Not given by the source",missing.join(", ").replace(/^./,c=>c.toUpperCase()));
   }

@@ -12,7 +12,7 @@ An audio-only player that shuffles raags suited to the current three-hour slot a
 - `frequencies.json` is the frequency library. The browser makes each sound from `hz`, the left and right pitch. A pitch must make whole turns in 20 seconds, so use steps of 0.05 Hz.
 - `python3 make_offline.py "Raag Clock.html"` builds the player as one file that opens without a server.
 
-Optional song fields: `year` (of the recording), `form`, `taal` (list of names), `tempo`, `rights` (holder named by the source), `with` (accompanists), `clearance` (`cleared`, `doubtful` or `not allowed`) and `clearanceNote`. Leave out what the source does not give.
+Optional song fields: `year` (of the recording), `form`, `taal` (list of names), `tempo`, `rights` (holder named by the source), `with` (accompanists), `clearance` (`cleared`, `doubtful` or `not allowed`), `clearanceNote` and `nonCommercial` (`true` or `false`). Leave out what the source does not give.
 
 ## Before going public
 
@@ -23,6 +23,6 @@ The settings are in `SITE`, near the top of the script in `index.html`.
 3. Check the owner, email and Beta label.
 4. Turn on GitHub Pages: Settings, Pages, branch `main`, folder `/ (root)`, Save.
 5. If the address changes, update the links that start with `https://goelvimal03-boop.github.io` in the head of `index.html`.
-6. Before adding adverts or charging, remove every song whose licence contains `NC`.
+6. Before adding adverts or charging, remove every song where `nonCommercial` is `true` or the licence contains `NC`.
 
 The recordings stream from the Internet Archive and Wikimedia Commons. Each belongs to its rights holders, and its licence is listed in `songs.json` and shown in the player. Many are licensed for non-commercial use only (CC BY-NC).

@@ -16,7 +16,10 @@
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/HindustaniAlaps",
   "added": "2026-12-26",
-  "form": "Alap"
+  "form": "Alap",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -41,7 +44,10 @@
   ],
   "tempo": "Slow",
   "form": "Khayal, Tarana",
-  "with": "Paromita Mukherjee (Harmonium), Indranil Bhaduri (Tabla)"
+  "with": "Paromita Mukherjee (Harmonium), Indranil Bhaduri (Tabla)",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "Spring raag; sung at any hour in spring",
@@ -60,7 +66,10 @@
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/RaagSawaniBahar",
   "added": "2026-12-26",
-  "with": "Jyoti Goho (Harmonium), Gopal Mishra (Tabla)"
+  "with": "Jyoti Goho (Harmonium), Gopal Mishra (Tabla)",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "Spring raag; sung at any hour in spring",
@@ -86,7 +95,10 @@
   ],
   "tempo": "Slow",
   "form": "Khayal",
-  "with": "Sanjoy Adhikary (Tabla), Jyoti Goho (Harmonium)"
+  "with": "Sanjoy Adhikary (Tabla), Jyoti Goho (Harmonium)",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -106,7 +118,10 @@
   "page": "https://archive.org/details/dni.ncaa.SNA-18-ACD",
   "added": "2026-12-26",
   "rights": "Sangeet Natak Akademi, New Delhi",
-  "with": "Ustad Mehendi Hasan, Ustad Munne Khan (Tabla)"
+  "with": "Ustad Mehendi Hasan, Ustad Munne Khan (Tabla)",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -130,7 +145,10 @@
   "taal": [
    "Jhoomra"
   ],
-  "tempo": "Slow"
+  "tempo": "Slow",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -153,7 +171,10 @@
   "form": "Tarana",
   "taal": [
    "Ektaal"
-  ]
+  ],
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "Concert tape that also holds other songs and bhajans. The source names Malkauns for the recording but does not say where it begins",
@@ -173,7 +194,10 @@
   "page": "https://archive.org/details/dni.ncaa.SPK-82-AC",
   "added": "2026-12-26",
   "rights": "Sangeet Parishad Kashi",
-  "form": "Tarana"
+  "form": "Tarana",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "Concert tape that also holds other songs and bhajans. The source names Malkauns for the recording but does not say where it begins",
@@ -193,7 +217,10 @@
   "page": "https://archive.org/details/dni.ncaa.SPK-82-AC",
   "added": "2026-12-26",
   "rights": "Sangeet Parishad Kashi",
-  "form": "Tarana"
+  "form": "Tarana",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -213,7 +240,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-M138-AC",
   "added": "2026-12-26",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -233,7 +263,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-M138-AC",
   "added": "2026-12-26",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -254,7 +287,10 @@
   "added": "2026-12-26",
   "rights": "Sangeet Parishad Kashi",
   "year": "1999 concert",
-  "with": "Ustad Shafaat Ahmad Khan (Tabla)"
+  "with": "Ustad Shafaat Ahmad Khan (Tabla)",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -273,7 +309,10 @@
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/Anaahata",
   "added": "2026-12-26",
-  "with": "Sunil Ratnaparakhi (Tabla), Chinmay Kothekar (Harmonium)"
+  "with": "Sunil Ratnaparakhi (Tabla), Chinmay Kothekar (Harmonium)",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -292,7 +331,10 @@
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/HindustaniAlaps",
   "added": "2026-12-26",
-  "form": "Alap"
+  "form": "Alap",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -316,7 +358,10 @@
   ],
   "tempo": "Slow",
   "form": "Khayal",
-  "with": "Chaitanya Joshi (Violin), Siddhesh Bicholkar (Harmonium), Prasad Padhye (Tabla)"
+  "with": "Chaitanya Joshi (Violin), Siddhesh Bicholkar (Harmonium), Prasad Padhye (Tabla)",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -341,7 +386,10 @@
   ],
   "tempo": "Slow, Medium",
   "form": "Khayal",
-  "with": "Gourab Chatterjee (Harmonium), Indranil Bhaduri (Tabla)"
+  "with": "Gourab Chatterjee (Harmonium), Indranil Bhaduri (Tabla)",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -366,7 +414,10 @@
   ],
   "tempo": "Medium",
   "form": "Khayal, Tarana",
-  "with": "Javed Khan (Sarangi), Jyoti Goho (Harmonium), Ashoke Mukherjee (Tabla)"
+  "with": "Javed Khan (Sarangi), Jyoti Goho (Harmonium), Ashoke Mukherjee (Tabla)",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -390,7 +441,10 @@
   ],
   "tempo": "Medium",
   "form": "Khayal",
-  "with": "Javed Khan (Sarangi), Jyoti Goho (Harmonium), Ashoke Mukherjee (Tabla)"
+  "with": "Javed Khan (Sarangi), Jyoti Goho (Harmonium), Ashoke Mukherjee (Tabla)",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -410,7 +464,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-C25-AC",
   "added": "2026-12-26",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -430,7 +487,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-C25-AC",
   "added": "2026-12-26",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -449,7 +509,10 @@
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-L128-AC",
   "added": "2026-12-26",
-  "rights": "Shri Kashi Sangeet Samaj"
+  "rights": "Shri Kashi Sangeet Samaj",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -468,7 +531,10 @@
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-L128-AC",
   "added": "2026-12-26",
-  "rights": "Shri Kashi Sangeet Samaj"
+  "rights": "Shri Kashi Sangeet Samaj",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -493,7 +559,10 @@
   "with": "Ustad Ghulam Sabir Khan (Sarangi), Ustad Nawab Ali Khan (Tabla), Ustad Ballu Khan Warsi (Harmonium)",
   "taal": [
    "Jat"
-  ]
+  ],
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -513,7 +582,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-D39-AC",
   "added": "2026-12-26",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "Vedic chant, older than raags, so no raag is given. Early morning is our choice",
@@ -531,7 +603,10 @@
   "source": "Internet Archive: P R Iyer",
   "licence": "CC BY-NC-ND 4.0",
   "page": "https://archive.org/details/samaveda-samhita-audio-pri",
-  "added": "2026-12-26"
+  "added": "2026-12-26",
+  "clearance": "cleared",
+  "clearanceNote": "The reciter's own recording, shared by the reciter. Non-commercial use only, unchanged.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -550,7 +625,10 @@
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/Anaahata",
   "added": "2026-12-26",
-  "with": "Sunil Ratnaparakhi (Tabla), Chinmay Kothekar (Harmonium)"
+  "with": "Sunil Ratnaparakhi (Tabla), Chinmay Kothekar (Harmonium)",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -574,7 +652,10 @@
   ],
   "tempo": "Slow",
   "form": "Khayal",
-  "with": "Paromita Mukherjee (Harmonium), Indranil Bhaduri (Tabla)"
+  "with": "Paromita Mukherjee (Harmonium), Indranil Bhaduri (Tabla)",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -600,7 +681,10 @@
   ],
   "tempo": "Slow",
   "form": "Khayal, Tarana",
-  "with": "Paromita Mukherjee (Harmonium), Indranil Bhaduri (Tabla)"
+  "with": "Paromita Mukherjee (Harmonium), Indranil Bhaduri (Tabla)",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -625,7 +709,10 @@
   ],
   "tempo": "Medium",
   "form": "Khayal",
-  "with": "Paromita Mukherjee (Harmonium), Indranil Bhaduri (Tabla)"
+  "with": "Paromita Mukherjee (Harmonium), Indranil Bhaduri (Tabla)",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -648,7 +735,10 @@
    "Ektaal",
    "Jhaptaal"
   ],
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -671,7 +761,10 @@
    "Jat"
   ],
   "form": "Thumri",
-  "with": "Chaitanya Joshi (Violin), Siddhesh Bicholkar (Harmonium), Prasad Padhye (Tabla)"
+  "with": "Chaitanya Joshi (Violin), Siddhesh Bicholkar (Harmonium), Prasad Padhye (Tabla)",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -693,7 +786,10 @@
   "taal": [
    "Dadra"
   ],
-  "form": "Dadra"
+  "form": "Dadra",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -715,7 +811,10 @@
   "taal": [
    "Jat"
   ],
-  "with": "Gourab Chatterjee (Harmonium), Indranil Bhaduri (Tabla)"
+  "with": "Gourab Chatterjee (Harmonium), Indranil Bhaduri (Tabla)",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -737,7 +836,10 @@
   "rights": "Sangeet Natak Akademi, New Delhi",
   "form": "Bhajan",
   "year": "2008",
-  "with": "Pandit Lalit Kumar (Tabla), Shri Sohanlal (Harmonium)"
+  "with": "Pandit Lalit Kumar (Tabla), Shri Sohanlal (Harmonium)",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -757,7 +859,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-Q178-AC",
   "added": "2026-12-26",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Bhajan"
+  "form": "Bhajan",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -776,7 +881,10 @@
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-B20-AC",
   "added": "2026-12-26",
-  "rights": "Shri Kashi Sangeet Samaj"
+  "rights": "Shri Kashi Sangeet Samaj",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -795,7 +903,10 @@
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-B20-AC",
   "added": "2026-12-26",
-  "rights": "Shri Kashi Sangeet Samaj"
+  "rights": "Shri Kashi Sangeet Samaj",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "Vedic chant, older than raags, so no raag is given. Early morning is our choice",
@@ -813,7 +924,10 @@
   "source": "Internet Archive: P R Iyer",
   "licence": "CC BY-NC-ND 4.0",
   "page": "https://archive.org/details/samaveda-samhita-audio-pri",
-  "added": "2026-12-26"
+  "added": "2026-12-26",
+  "clearance": "cleared",
+  "clearanceNote": "The reciter's own recording, shared by the reciter. Non-commercial use only, unchanged.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -832,7 +946,10 @@
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/HindustaniAlaps",
   "added": "2026-12-26",
-  "form": "Alap"
+  "form": "Alap",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -856,7 +973,10 @@
   ],
   "tempo": "Slow",
   "form": "Khayal",
-  "with": "Paromita Mukherjee (Harmonium), Indranil Bhaduri (Tabla)"
+  "with": "Paromita Mukherjee (Harmonium), Indranil Bhaduri (Tabla)",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -881,7 +1001,10 @@
   ],
   "tempo": "Slow",
   "form": "Khayal",
-  "with": "Paromita Mukherjee (Harmonium), Indranil Bhaduri (Tabla)"
+  "with": "Paromita Mukherjee (Harmonium), Indranil Bhaduri (Tabla)",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -901,7 +1024,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-K391-AC",
   "added": "2026-12-26",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -921,7 +1047,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-K391-AC",
   "added": "2026-12-26",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "Late morning, before noon",
@@ -941,7 +1070,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-J106-AC",
   "added": "2026-12-26",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "Late morning, before noon",
@@ -961,7 +1093,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-J106-AC",
   "added": "2026-12-26",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -981,7 +1116,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-T207-AC",
   "added": "2026-12-26",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1001,7 +1139,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-T207-AC",
   "added": "2026-12-26",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1021,7 +1162,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-N424-AC",
   "added": "2026-12-26",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1041,7 +1185,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-N424-AC",
   "added": "2026-12-26",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1061,7 +1208,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-L123-AC",
   "added": "2026-12-26",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1080,7 +1230,10 @@
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-B293-AC",
   "added": "2026-12-26",
-  "rights": "Shri Kashi Sangeet Samaj"
+  "rights": "Shri Kashi Sangeet Samaj",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1100,7 +1253,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-D315-AC",
   "added": "2026-12-26",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1120,7 +1276,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-D315-AC",
   "added": "2026-12-26",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1140,7 +1299,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-S197-AC",
   "added": "2026-12-26",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1160,7 +1322,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-S197-AC",
   "added": "2026-12-26",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1180,7 +1345,10 @@
   "page": "https://archive.org/details/dni.ncaa.VSV-15-78RPM",
   "added": "2026-12-26",
   "rights": "Vyas Sangeet Vidyalaya (VSV)",
-  "form": "Hori"
+  "form": "Hori",
+  "clearance": "doubtful",
+  "clearanceNote": "An old 78 rpm record. Its copyright may have ended in India, but no release date is given and the archive asks for permission.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1204,7 +1372,10 @@
   ],
   "tempo": "Slow",
   "form": "Khayal",
-  "with": "Paromita Mukherjee (Harmonium), Indranil Bhaduri (Tabla)"
+  "with": "Paromita Mukherjee (Harmonium), Indranil Bhaduri (Tabla)",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1224,7 +1395,10 @@
   "page": "https://archive.org/details/RaagBhairavDhani",
   "added": "2026-12-26",
   "tempo": "Medium",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1243,7 +1417,10 @@
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-V228-AC",
   "added": "2026-12-26",
-  "rights": "Shri Kashi Sangeet Samaj"
+  "rights": "Shri Kashi Sangeet Samaj",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1262,7 +1439,10 @@
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-V228-AC",
   "added": "2026-12-26",
-  "rights": "Shri Kashi Sangeet Samaj"
+  "rights": "Shri Kashi Sangeet Samaj",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1282,7 +1462,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-L122-AC",
   "added": "2026-12-26",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1302,7 +1485,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-L122-AC",
   "added": "2026-12-26",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "Light raag; often sung at any hour",
@@ -1327,7 +1513,10 @@
   "with": "Smt. Sanjukta Biswas (Vocal Support), Janab Roshan Ali (Sarangi), Pandit Anand Gopal Bandopadhyay (Tabla)",
   "taal": [
    "Keherwa"
-  ]
+  ],
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1347,7 +1536,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-M136-AC",
   "added": "2026-12-26",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1367,7 +1559,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-M136-AC",
   "added": "2026-12-26",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "Light raag; often sung at any hour",
@@ -1386,7 +1581,10 @@
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-D38-AC",
   "added": "2026-12-26",
-  "rights": "Shri Kashi Sangeet Samaj"
+  "rights": "Shri Kashi Sangeet Samaj",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "Light raag; often sung at any hour",
@@ -1411,7 +1609,10 @@
   "with": "Ustad Ghulam Sabir Khan, Shri Roshan Ali (Sarangi), Ustad Ballu Khan Warsi (Harmonium), Ustad Nawab Khan, Pandit Shubhojyoti Guha (Tabla)",
   "taal": [
    "Deepchandi"
-  ]
+  ],
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1431,7 +1632,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-M135-AC",
   "added": "2026-12-26",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1450,7 +1654,10 @@
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/HindustaniAlaps",
   "added": "2026-12-26",
-  "form": "Alap"
+  "form": "Alap",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1469,7 +1676,10 @@
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/HindustaniAlaps",
   "added": "2026-12-26",
-  "form": "Alap"
+  "form": "Alap",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1488,7 +1698,10 @@
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/HindustaniAlaps",
   "added": "2026-12-26",
-  "form": "Alap"
+  "form": "Alap",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1514,7 +1727,10 @@
   ],
   "tempo": "Slow, Medium",
   "form": "Khayal",
-  "with": "Chaitanya Joshi (Violin), Siddhesh Bicholkar (Harmonium), Prasad Padhye (Tabla)"
+  "with": "Chaitanya Joshi (Violin), Siddhesh Bicholkar (Harmonium), Prasad Padhye (Tabla)",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1539,7 +1755,10 @@
   ],
   "tempo": "Slow",
   "form": "Khayal",
-  "with": "Sandip Ghosh (Tabla), Rupashree Bhattacharya (Harmonium)"
+  "with": "Sandip Ghosh (Tabla), Rupashree Bhattacharya (Harmonium)",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1562,7 +1781,10 @@
    "Teentaal"
   ],
   "tempo": "Medium",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1586,7 +1808,10 @@
    "Ektaal",
    "Teentaal"
   ],
-  "tempo": "Slow, Fast"
+  "tempo": "Slow, Fast",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "Some traditions place it later in the evening",
@@ -1612,7 +1837,10 @@
    "Teentaal"
   ],
   "tempo": "Slow, Medium",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "Some traditions place it later in the evening",
@@ -1637,7 +1865,10 @@
   ],
   "tempo": "Medium",
   "form": "Khayal",
-  "with": "Gourab Chatterjee (Harmonium), Sandip Ghosh (Tabla)"
+  "with": "Gourab Chatterjee (Harmonium), Sandip Ghosh (Tabla)",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "From Carnatic music; timing varies",
@@ -1662,7 +1893,10 @@
   "with": "Pandit Lalit Kumar (Tabla), Shri Sohanlal (Harmonium)",
   "taal": [
    "Addha"
-  ]
+  ],
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1682,7 +1916,10 @@
   "page": "https://archive.org/details/dni.ncaa.SNA-19-ACD",
   "added": "2026-12-26",
   "rights": "Sangeet Natak Akademi, New Delhi",
-  "with": "Pandit Samta Prasad (Tabla)"
+  "with": "Pandit Samta Prasad (Tabla)",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1702,7 +1939,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-M142-AC",
   "added": "2026-12-26",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1721,7 +1961,10 @@
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/HindustaniAlaps",
   "added": "2026-12-26",
-  "form": "Alap"
+  "form": "Alap",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1746,7 +1989,10 @@
   ],
   "tempo": "Slow",
   "form": "Khayal",
-  "with": "Paromita Mukherjee (Harmonium), Indranil Bhaduri (Tabla)"
+  "with": "Paromita Mukherjee (Harmonium), Indranil Bhaduri (Tabla)",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1770,7 +2016,10 @@
    "Tilwada"
   ],
   "tempo": "Slow",
-  "form": "Khayal, Tarana"
+  "form": "Khayal, Tarana",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1795,7 +2044,10 @@
    "Teentaal"
   ],
   "tempo": "Slow, Medium",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1819,7 +2071,10 @@
    "Teentaal"
   ],
   "tempo": "Slow",
-  "with": "Ashoke Mukherjee (Tabla), Rupashree Bhattacharya (Harmonium)"
+  "with": "Ashoke Mukherjee (Tabla), Rupashree Bhattacharya (Harmonium)",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1844,7 +2099,10 @@
   ],
   "tempo": "Slow",
   "form": "Khayal",
-  "with": "Gourab Chatterjee (Harmonium), Sandip Ghosh (Tabla)"
+  "with": "Gourab Chatterjee (Harmonium), Sandip Ghosh (Tabla)",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1866,7 +2124,10 @@
   "rights": "Sangeet Natak Akademi, New Delhi",
   "form": "Thumri",
   "year": "2008",
-  "with": "Pandit Lalit Kumar (Tabla), Shri Sohanlal (Harmonium)"
+  "with": "Pandit Lalit Kumar (Tabla), Shri Sohanlal (Harmonium)",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "Some sources place it at midnight or allow any hour",
@@ -1886,7 +2147,10 @@
   "page": "https://archive.org/details/dni.ncaa.SNA-19-ACD",
   "added": "2026-12-26",
   "rights": "Sangeet Natak Akademi, New Delhi",
-  "with": "Pandit Samta Prasad (Tabla)"
+  "with": "Pandit Samta Prasad (Tabla)",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1905,7 +2169,10 @@
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-D49-AC",
   "added": "2026-12-26",
-  "rights": "Shri Kashi Sangeet Samaj"
+  "rights": "Shri Kashi Sangeet Samaj",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1925,7 +2192,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-T204-AC",
   "added": "2026-12-26",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Thumri"
+  "form": "Thumri",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1945,7 +2215,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-T204-AC",
   "added": "2026-12-26",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Thumri"
+  "form": "Thumri",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -1967,7 +2240,10 @@
   "rights": "Sangeet Natak Akademi, New Delhi",
   "form": "Thumri",
   "year": "2008",
-  "with": "Pandit Yogesh Samshi (Tabla), Pandit Brajeshwar Mukherjee (Harmonium)"
+  "with": "Pandit Yogesh Samshi (Tabla), Pandit Brajeshwar Mukherjee (Harmonium)",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "slot": 0,
@@ -1984,7 +2260,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Adana_-_NCERT.ogg",
   "minutes": 13.5,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 6,
@@ -2001,7 +2280,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Ahir_Bhairav_-_NCERT.ogg",
   "minutes": 11.5,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 3,
@@ -2018,7 +2300,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Basant_-_NCERT.ogg",
   "minutes": 12.9,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 15,
@@ -2035,7 +2320,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Bhimpalasi_-_NCERT.ogg",
   "minutes": 15.2,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 0,
@@ -2052,7 +2340,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Darbari_Kanhada_-_NCERT.ogg",
   "minutes": 12.4,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 9,
@@ -2069,7 +2360,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Desi_-_NCERT.ogg",
   "minutes": 13.0,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 21,
@@ -2086,7 +2380,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Durga_-_NCERT.ogg",
   "minutes": 13.4,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 12,
@@ -2103,7 +2400,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Gaur_Malhar_-_NCERT.ogg",
   "minutes": 10.0,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 12,
@@ -2120,7 +2420,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Gaur_Sarang_-_NCERT.ogg",
   "minutes": 12.7,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 18,
@@ -2137,7 +2440,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Hamir_-_NCERT.ogg",
   "minutes": 13.2,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 18,
@@ -2154,7 +2460,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Hans_Dhwani_-_NCERT.ogg",
   "minutes": 14.2,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 6,
@@ -2171,7 +2480,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Hindol_-_NCERT.ogg",
   "minutes": 12.8,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 21,
@@ -2188,7 +2500,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Jai_Jai_Wanti_-_NCERT.ogg",
   "minutes": 7.4,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 3,
@@ -2205,7 +2520,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Kalingra_-_NCERT.ogg",
   "minutes": 15.1,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 18,
@@ -2222,7 +2540,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Kedar_-_NCERT.ogg",
   "minutes": 7.7,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 21,
@@ -2239,7 +2560,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Khamaj_-_NCERT.ogg",
   "minutes": 7.8,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 3,
@@ -2256,7 +2580,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Lalit_-_NCERT.ogg",
   "minutes": 3.9,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 0,
@@ -2273,7 +2600,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Malkauns_-_NCERT.ogg",
   "minutes": 9.3,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 0,
@@ -2290,7 +2620,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Megh_Malhar_-_NCERT.ogg",
   "minutes": 12.8,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 3,
@@ -2307,7 +2640,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Paraj_-_NCERT.ogg",
   "minutes": 14.1,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 15,
@@ -2324,7 +2660,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Peelu_-_NCERT.ogg",
   "minutes": 9.1,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 18,
@@ -2341,7 +2680,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Poorwi_-_NCERT.ogg",
   "minutes": 8.8,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 21,
@@ -2358,7 +2700,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Rageshwari_-_NCERT.ogg",
   "minutes": 12.8,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 21,
@@ -2375,7 +2720,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Shankara_-_NCERT.ogg",
   "minutes": 13.2,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 18,
@@ -2392,7 +2740,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Shree_-_NCERT.ogg",
   "minutes": 13.8,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 3,
@@ -2409,7 +2760,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Sohni_-_NCERT.ogg",
   "minutes": 14.3,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 9,
@@ -2426,7 +2780,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Sughraai_-_NCERT.ogg",
   "minutes": 14.1,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 21,
@@ -2443,7 +2800,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Tilak_Kamod_-_NCERT.ogg",
   "minutes": 8.9,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 21,
@@ -2460,7 +2820,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Tilang_-_NCERT.ogg",
   "minutes": 13.6,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 3,
@@ -2477,7 +2840,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Vibhas_-_NCERT.ogg",
   "minutes": 8.3,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "slot": 12,
@@ -2494,7 +2860,10 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rag_Vrindawani_Sarang_-_NCERT.ogg",
   "minutes": 7.3,
   "added": "2026-12-26",
-  "rights": "NCERT"
+  "rights": "NCERT",
+  "clearance": "cleared",
+  "clearanceNote": "Published by NCERT itself under CC BY; the licence was checked by a Wikimedia reviewer.",
+  "nonCommercial": false
  },
  {
   "note": "",
@@ -2514,7 +2883,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-D45-AC",
   "added": "2026-12-27",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -2534,7 +2906,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-D46-AC",
   "added": "2026-12-27",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -2554,7 +2929,10 @@
   "page": "https://archive.org/details/dni.ncaa.VSV-10-78RPM",
   "added": "2026-12-27",
   "rights": "Vyas Sangeet Vidyalaya (VSV)",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "doubtful",
+  "clearanceNote": "An old 78 rpm record. Its copyright may have ended in India, but no release date is given and the archive asks for permission.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -2573,7 +2951,10 @@
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/RaagKedarSohani",
   "added": "2026-12-27",
-  "with": "Sanjoy Adhikary (Tabla), Jyoti Goho (Harmonium)"
+  "with": "Sanjoy Adhikary (Tabla), Jyoti Goho (Harmonium)",
+  "clearance": "cleared",
+  "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
+  "nonCommercial": true
  },
  {
   "note": "Vedic chant, older than raags, so no raag is given. Time of day is our choice",
@@ -2591,7 +2972,10 @@
   "source": "Internet Archive: P R Iyer",
   "licence": "CC BY-NC-ND 4.0",
   "page": "https://archive.org/details/samaveda-samhita-audio-pri",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "clearance": "cleared",
+  "clearanceNote": "The reciter's own recording, shared by the reciter. Non-commercial use only, unchanged.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -2611,7 +2995,10 @@
   "page": "https://archive.org/details/dni.ncaa.VSV-1-78RPM",
   "added": "2026-12-27",
   "rights": "Vyas Sangeet Vidyalaya (VSV)",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "doubtful",
+  "clearanceNote": "An old 78 rpm record. Its copyright may have ended in India, but no release date is given and the archive asks for permission.",
+  "nonCommercial": true
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -2635,7 +3022,10 @@
   "year": "2008",
   "taal": [
    "Addha"
-  ]
+  ],
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -2655,7 +3045,10 @@
   "page": "https://archive.org/details/dni.ncaa.VSV-14-78RPM",
   "added": "2026-12-27",
   "rights": "Vyas Sangeet Vidyalaya (VSV)",
-  "form": "Thumri"
+  "form": "Thumri",
+  "clearance": "doubtful",
+  "clearanceNote": "An old 78 rpm record. Its copyright may have ended in India, but no release date is given and the archive asks for permission.",
+  "nonCommercial": true
  },
  {
   "note": "Vedic chant, older than raags, so no raag is given. Time of day is our choice",
@@ -2673,7 +3066,10 @@
   "source": "Internet Archive: P R Iyer",
   "licence": "CC BY-NC-ND 4.0",
   "page": "https://archive.org/details/samaveda-samhita-audio-pri",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "clearance": "cleared",
+  "clearanceNote": "The reciter's own recording, shared by the reciter. Non-commercial use only, unchanged.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -2692,7 +3088,10 @@
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-V229-AC",
   "added": "2026-12-27",
-  "rights": "Shri Kashi Sangeet Samaj"
+  "rights": "Shri Kashi Sangeet Samaj",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -2712,7 +3111,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-D43-AC",
   "added": "2026-12-27",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -2732,7 +3134,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-D41-AC",
   "added": "2026-12-27",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "Vedic chant, older than raags, so no raag is given. Time of day is our choice",
@@ -2750,7 +3155,10 @@
   "source": "Internet Archive: P R Iyer",
   "licence": "CC BY-NC-ND 4.0",
   "page": "https://archive.org/details/samaveda-samhita-audio-pri",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "clearance": "cleared",
+  "clearanceNote": "The reciter's own recording, shared by the reciter. Non-commercial use only, unchanged.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -2770,7 +3178,10 @@
   "page": "https://archive.org/details/dni.ncaa.VSV-8-78RPM",
   "added": "2026-12-27",
   "rights": "Vyas Sangeet Vidyalaya (VSV)",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "doubtful",
+  "clearanceNote": "An old 78 rpm record. Its copyright may have ended in India, but no release date is given and the archive asks for permission.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -2790,7 +3201,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-M135-AC",
   "added": "2026-12-27",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -2810,7 +3224,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-M142-AC",
   "added": "2026-12-27",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -2830,7 +3247,10 @@
   "page": "https://archive.org/details/dni.ncaa.SKSS-P166-AC",
   "added": "2026-12-27",
   "rights": "Shri Kashi Sangeet Samaj",
-  "form": "Khayal"
+  "form": "Khayal",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -2849,7 +3269,10 @@
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-S200-AC",
   "added": "2026-12-27",
-  "rights": "Shri Kashi Sangeet Samaj"
+  "rights": "Shri Kashi Sangeet Samaj",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "Vedic chant, older than raags, so no raag is given. Time of day is our choice",
@@ -2867,7 +3290,10 @@
   "source": "Internet Archive: P R Iyer",
   "licence": "CC BY-NC-ND 4.0",
   "page": "https://archive.org/details/samaveda-samhita-audio-pri",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "clearance": "cleared",
+  "clearanceNote": "The reciter's own recording, shared by the reciter. Non-commercial use only, unchanged.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -2889,7 +3315,10 @@
   "rights": "Sangeet Natak Akademi, New Delhi",
   "form": "Thumri",
   "year": "2008",
-  "with": "Pandit Yogesh Samshi (Tabla), Pandit Brajeshwar Mukherjee (Harmonium)"
+  "with": "Pandit Yogesh Samshi (Tabla), Pandit Brajeshwar Mukherjee (Harmonium)",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  },
  {
   "note": "Some sources place it at midnight or allow any hour",
@@ -2909,7 +3338,10 @@
   "page": "https://archive.org/details/dni.ncaa.VSV-18-78RPM",
   "added": "2026-12-27",
   "rights": "Vyas Sangeet Vidyalaya (VSV)",
-  "form": "Bhajan"
+  "form": "Bhajan",
+  "clearance": "doubtful",
+  "clearanceNote": "An old 78 rpm record. Its copyright may have ended in India, but no release date is given and the archive asks for permission.",
+  "nonCommercial": true
  },
  {
   "note": "",
@@ -2928,6 +3360,9 @@
   "licence": "CC BY-NC 4.0",
   "page": "https://archive.org/details/dni.ncaa.SKSS-A12-AC",
   "added": "2026-12-27",
-  "rights": "Shri Kashi Sangeet Samaj"
+  "rights": "Shri Kashi Sangeet Samaj",
+  "clearance": "not allowed",
+  "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
+  "nonCommercial": true
  }
 ]
