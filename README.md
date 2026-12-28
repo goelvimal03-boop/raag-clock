@@ -1,6 +1,6 @@
 # Adi Naad
 
-An audio-only player that shuffles raags suited to this part of the day and moves to the next part by itself.
+An audio-only player that shuffles raags suited to this part of the day and moves to the next part by itself. With Shuffle off it goes down the list; with Loop on it stays with one song.
 
 - `index.html` is the player.
 - `songs.json` is the song list. The page reads it when it opens and every hour.
@@ -27,7 +27,7 @@ The settings are in `SITE`, near the top of the script in `index.html`. To chang
 
 1. Check that `clearedOnly` is `true`, so that only songs marked `cleared` play. The others stay in the list with a note.
 2. For a visitor count, make a free account at goatcounter.com, turn on "Allow adding visitor counts on your website" there, and put its code in `counter`.
-3. Check the owner, email and Beta label.
+3. Check the owner and email, and raise `version` with each release. It is shown by the name.
 4. Check the name. An "Adi Naad Academy" (adinaadgong.org) has taught gong and sound healing since 2012.
 5. Older versions in this repository's history still hold the audio links of uncleared songs. Starting the public site in a new repository leaves them behind.
 6. Turn on GitHub Pages: Settings, Pages, branch `main`, folder `/ (root)`, Save.

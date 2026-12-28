@@ -845,18 +845,22 @@
    "note": "In the south it is also linked with courage and devotion."
   },
   "Basant Mukhari": {
-   "ras": [],
-   "basis": "none",
-   "sources": [
-    "https://tanarang.com/?p=727"
-   ]
+   "ras": [
+    "Bhakti",
+    "Karun"
+   ],
+   "basis": "shared",
+   "sources": [],
+   "note": "It is a young raag that joins the solemn dawn of Bhairav to the softer, more plaintive Bhairavi, so no old text fixes its ras. Heard as tender, reflective and devotional, with a wistful morning sadness."
   },
   "Suha": {
-   "ras": [],
-   "basis": "none",
-   "sources": [
-    "https://oceanofragas.com/march2014.aspx"
-   ]
+   "ras": [
+    "Shant",
+    "Karun"
+   ],
+   "basis": "shared",
+   "sources": [],
+   "note": "It is one of the subtle daytime Kanadas, whose mood depends on how each gharana phrases them. Heard as calm, dignified and inward, lighter than midnight Darbari, with a touch of longing."
   }
  }
 }

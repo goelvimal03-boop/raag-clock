@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Adi Naad: raag by the hour, season and Saam Ved</title>
+<title>Adi Naad: Compositions by the Ritu, Time of Day and Saam Ved</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="Press play and hear raags that suit this hour of the day. Free Hindustani music by time, season and mood, with a frequency library.">
 <meta name="theme-color" content="#f6c667">
@@ -33,11 +33,12 @@ p{margin:0}
 #dial{position:relative;width:min(100%,480px);margin:12px auto 0;aspect-ratio:1}
 #dial svg{width:100%;height:100%;display:block}
 #dial path{stroke:var(--bg);stroke-width:3;transition:stroke 1.5s}
-#tagline{font-weight:600;margin-top:6px}
+#tagline{text-wrap:balance;font-weight:600;margin-top:6px}
 #credit{font-size:15px;overflow-wrap:anywhere}
 #dial .from{font-weight:400;font-size:12px}
 #clock{text-align:center;font-size:17px;font-variant-numeric:tabular-nums}
 #clock b{font-size:24px;margin-right:8px}
+#clock span{display:block;font-weight:600}
 #dial text{font:600 13px Mukta,system-ui,sans-serif;text-anchor:middle;dominant-baseline:central}
 #play{position:absolute;inset:29%;border:0;border-radius:50%;background:var(--ink);color:var(--bg);font:400 clamp(22px,6vw,30px)/1.1 "Rozha One",Georgia,serif;cursor:pointer}
 #now{position:relative;display:grid;gap:6px;align-content:start}
@@ -54,8 +55,11 @@ input[type=range]::-moz-range-track{height:4px;border:2px solid var(--ink);borde
 input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;margin-top:-9px;border-radius:50%;background:var(--accent);border:2px solid var(--ink)}
 input[type=range]::-moz-range-thumb{box-sizing:border-box;width:22px;height:22px;border-radius:50%;background:var(--accent);border:2px solid var(--ink)}
 input[type=range]:disabled{opacity:.5;cursor:default}
-#player{display:flex;align-items:center;gap:8px;margin:8px 0}
+#player{display:grid;gap:4px;margin:4px 0 8px}
+#player>div{display:flex;align-items:center;justify-content:center;gap:8px}
 #player button{flex:none;width:44px;height:44px;padding:10px;border:2px solid var(--ink);border-radius:50%;background:none;color:inherit;cursor:pointer}
+#player .mode{width:84px;padding:0;border-radius:22px;font:600 16px Mukta,system-ui,sans-serif}
+#player .mode[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 #player #barPlay{background:var(--ink);color:var(--bg)}
 #player button:disabled{opacity:.5;cursor:default}
 #player svg{display:block;width:100%;fill:currentColor}
@@ -81,6 +85,8 @@ input::placeholder{color:inherit;opacity:.75}
 a{color:inherit}
 #beta{font:600 15px Mukta,system-ui,sans-serif;border:2px solid;border-radius:6px;padding:1px 7px;vertical-align:middle;margin-left:10px}
 .term{padding:4px 0;border:0;background:none;color:inherit;font:600 17px/1.5 Mukta,system-ui,sans-serif;text-decoration:underline dotted 2px;text-underline-offset:4px;cursor:help}
+#line .term{font:inherit;text-align:start;text-decoration-thickness:3px;text-underline-offset:7px}
+#line{margin-top:6px}
 .card{position:absolute;z-index:5;left:0;right:0;top:100%;max-height:min(75vh,620px);overflow:auto;padding:16px 18px;border-radius:12px;background:var(--ink);color:var(--bg);box-shadow:0 8px 30px #0006}
 .card h3{font:400 24px/1.1 "Rozha One",Georgia,serif}
 dl{margin:0;display:grid;gap:8px}
@@ -127,8 +133,9 @@ tbody tr.listed{cursor:default}
   #now{gap:4px}
   .term{min-height:44px;text-align:start}
   .row .small{flex:1}
-  #player{gap:6px}
-  #line{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+  #player>div{gap:6px}
+  #player .mode{width:76px}
+  #songLine{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
   th:first-child{width:44vw;min-width:44vw;max-width:44vw}
   .later{margin-top:12px}
   .fold{border-top:1px solid}
@@ -153,7 +160,7 @@ tbody tr.listed{cursor:default}
 <body>
 <main>
 <section>
-  <h1><span id="name">Adi Naad</span><span id="beta">Beta</span></h1>
+  <h1><span id="name">Adi Naad</span><span id="beta" class="version">Beta 1.0</span></h1>
   <p id="tagline"></p>
   <p id="credit"></p>
   <div id="dial"><svg viewBox="-200 -200 400 400" aria-hidden="true"></svg><button id="play">Play</button></div>
@@ -163,22 +170,25 @@ tbody tr.listed{cursor:default}
 <section id="now" aria-live="polite">
   <p id="partLine"><span id="partLead">Playing in time zone - </span><button id="partName" class="term" aria-expanded="false" aria-controls="partCard"></button><span id="slot"></span></p>
   <div id="partCard" class="card" role="region" aria-label="Part of the day" aria-live="off" hidden></div>
-  <p id="hourLine" hidden>Chakra of the hour: <button id="hourName" class="term" aria-expanded="false" aria-controls="hourCard"></button><span id="hourEnd"></span></p>
-  <div id="hourCard" class="card" role="region" aria-label="Chakra" aria-live="off" hidden></div>
-  <h2 id="title">Tap play</h2>
-  <p id="line"><button id="about" class="term" aria-expanded="false" aria-controls="card" hidden></button><span id="who"></span></p>
-  <div id="card" class="card" role="region" aria-label="Definition" aria-live="off" hidden></div>
+  <p id="rituLine"></p>
+  <p id="songLine"><b id="title"></b><span id="who"></span></p>
   <p id="rasLine" hidden>Ras: <button id="rasName" class="term" aria-expanded="false" aria-controls="rasCard"></button></p>
   <div id="rasCard" class="card" role="region" aria-label="Ras" aria-live="off" hidden></div>
   <p id="taalLine" hidden>Taal: <button id="taalName" class="term" aria-expanded="false" aria-controls="taalCard"></button></p>
   <div id="taalCard" class="card" role="region" aria-label="Taal" aria-live="off" hidden></div>
+  <p id="hourLine" hidden>Chakra of the hour: <button id="hourName" class="term" aria-expanded="false" aria-controls="hourCard"></button><span id="hourEnd"></span></p>
+  <div id="hourCard" class="card" role="region" aria-label="Chakra" aria-live="off" hidden></div>
+  <h2 id="line"><span id="idle">Tap play</span><button id="about" class="term" aria-expanded="false" aria-controls="card" hidden></button></h2>
+  <div id="card" class="card" role="region" aria-label="Definition" aria-live="off" hidden></div>
   <div id="player" role="group" aria-label="Audio controls">
-    <button id="barPlay" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path/></svg></button>
-    <button id="barStop" aria-label="Stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12v12H6z"/></svg></button>
-    <span id="played">0:00</span>
-    <input id="seek" type="range" min="0" max="1000" value="0" aria-label="Position in the song" disabled>
-    <span id="total">0:00</span>
-    <button id="next" aria-label="Next song"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l9 7-9 7zM16 5h3v14h-3z"/></svg></button>
+    <div><span id="played">0:00</span><input id="seek" type="range" min="0" max="1000" value="0" aria-label="Position in the song" disabled><span id="total">0:00</span></div>
+    <div>
+      <button id="shuffle" class="mode" aria-pressed="true">Shuffle</button>
+      <button id="barStop" aria-label="Stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12v12H6z"/></svg></button>
+      <button id="barPlay" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path/></svg></button>
+      <button id="next" aria-label="Next song"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l9 7-9 7zM16 5h3v14h-3z"/></svg></button>
+      <button id="loop" class="mode" aria-pressed="false">Loop</button>
+    </div>
   </div>
   <p id="credits" class="fine" aria-live="off"></p>
   <details class="fold" open><summary>Song details</summary><dl id="details" aria-live="off"></dl></details>
@@ -229,10 +239,10 @@ tbody tr.listed{cursor:default}
 </main>
 <footer>
   <details><summary>About</summary>
-    <p><span class="siteName">Adi Naad</span> plays Hindustani raags at the hour tradition gives them. Press play once. It shuffles the raags of this part of the day and moves to the next part by itself. The seven parts come from the Saam Ved and follow the sun.</p>
+    <p><span class="siteName">Adi Naad</span> plays Hindustani raags at the hour tradition gives them. Press play once. It shuffles the raags of this part of the day and moves to the next part by itself. Turn Shuffle off to hear them in the order of the list. Turn Loop on to stay with one song. The seven parts come from the Saam Ved and follow the sun.</p>
     <p>A raag exists to wake a ras, a flavour of feeling. Each raag here shows its ras and where we found it. You can choose music by ras too. Ras is not in the notes alone. It lives in how the artist shapes them.</p>
     <p>Rest the cursor on the raag's name, or tap it, to read where it comes from, how it is built, how it feels and what it is said to do. Raag times follow tradition. They are not medical advice, and no completed test shows that a raag works better at its own hour.</p>
-    <p>This is a beta version, so expect changes.</p>
+    <p>This is version <span class="version">Beta 1.0</span>, still being tested, so expect changes.</p>
     <p><button class="small" id="welcomeAgain" hidden>Play the introduction again</button></p>
   </details>
   <details><summary>Credits and copyright</summary>
@@ -250,7 +260,8 @@ tbody tr.listed{cursor:default}
     <p>Questions, corrections or a raag you miss? Write to <a class="mail"></a>.</p>
   </details>
   <p class="making" hidden></p>
-  <p><span id="copyright"></span> <span id="visitors"></span></p>
+  <p><span id="copyright"></span> </p>
+  <p id="visitors">Visitors: counting starts when the site goes live.</p>
 </footer>
 <div id="mini" hidden><span id="miniTitle"></span><button id="miniPlay">Play</button><button id="miniNext">Next</button></div>
 <dialog id="welcome" aria-labelledby="welcomeTitle">
@@ -268,8 +279,9 @@ tbody tr.listed{cursor:default}
 const $=id=>document.getElementById(id), audio=$("audio");
 // Site settings. With "clearedOnly" every song is listed, but only those whose rights are marked "cleared" play. Turn it off
 // only in a private copy: make_offline.py does that when it is given the audio links of the other songs.
-// "counter" is the code of a free goatcounter.com account; the visitor count stays hidden until it is filled in.
-const SITE={name:"Adi Naad",tagline:"Raag by the hour, season and Saam Ved",owner:"Vimal Goel",email:"goelvimal03"+"@"+"gmail.com",beta:true,clearedOnly:true,counter:""};
+// "version" is shown by the name; raise it with each release. "counter" is the code of a free goatcounter.com account; until it is
+// filled in, the page says that counting has not begun.
+const SITE={name:"Adi Naad",tagline:"Compositions by the Ritu, Time of Day and Saam Ved",owner:"Vimal Goel",email:"goelvimal03"+"@"+"gmail.com",version:"Beta 1.0",clearedOnly:true,counter:""};
 // One entry per three-hour watch, starting at midnight, and one for Pratihara: background, text, accent.
 const SKY=[["#141b3c","#f3ead2","#f0a35e"],["#3a2a5e","#f8e9dc","#ff9f80"],["#f7b98a","#33130a","#a3221c"],["#f9d56e","#2a1c05","#a8321a"],
            ["#8fcdea","#07263a","#a82a1c"],["#f2b544","#2e1604","#8f1d1d"],["#c4472d","#fff1de","#ffd27a"],["#46204f","#fbe6ea","#ffb35c"],["#a5d6c6","#0a2a24","#9c2a1c"]];
@@ -450,8 +462,15 @@ function pool(){
   songs=songs.filter(t=>all||rank.get(t.id)<=give).sort((a,b)=>rank.get(a.id)-rank.get(b.id));
   return {songs,offSlot,wants,missing,best,rank,dropped:order.slice(0,give),waiting};
 }
+// Shuffle on: every song once in a mixed order, best matches first. Shuffle off: down the list, then from the top again.
+let shuffling=true, looping=false, spot="";
+try{shuffling=localStorage.getItem("adinaad-shuffle")!=="off"}catch{}
 function pickNext(){
   const {songs:listed,rank}=pool(), songs=listed.filter(plays), ids=new Set(songs.map(t=>t.id));
+  if(!shuffling){
+    const from=songs.findIndex(t=>t.id===spot)+1, line=[...songs.slice(from),...songs.slice(0,from)];
+    return line.find(t=>!(trouble[site(t)]>1))??line[0];
+  }
   bag=bag.filter(t=>ids.has(t.id));
   if(!bag.length){
     bag=songs.map(t=>[(rank?.get(t.id)||0)+Math.random(),t]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
@@ -512,7 +531,7 @@ function sound(){
 function start(track){
   if(blocked&&!track?.hz)return stop(PREVIEW);
   if(!track){wanted=false;audio.pause();current=null;draw();return}
-  current=track; wanted=true; fading=false; chanting=false; began=Date.now();
+  current=track; spot=track.id; wanted=true; fading=false; chanting=false; began=Date.now();
   audio.volume=1; audio.src=track.hz?makeTone(track.hz):track.src;
   sound();
   if("mediaSession" in navigator)navigator.mediaSession.metadata=new MediaMetadata({title:track.title,artist:track.artist||"",album:raagName(track)});
@@ -534,7 +553,9 @@ function checkSlot(){
   if(introducing)return;
   const now=Date.now(), s=activePart(), changed=s.name!==part.name;
   part=s; if(changed){bag=[];fillPicks()}
-  if(wanted&&!current?.hz&&chantDue(now)){const c=tracks.filter(t=>t.raag==="Saam Ved"&&plays(t));fadeTo(()=>{start(c[Math.floor(Math.random()*c.length)]);chanting=true;draw()})}
+  // A looped song holds until Loop is turned off, also when its time zone ends or a chant is due.
+  if(wanted&&looping);
+  else if(wanted&&!current?.hz&&chantDue(now)){const c=tracks.filter(t=>t.raag==="Saam Ved"&&plays(t)), was=spot;fadeTo(()=>{start(c[Math.floor(Math.random()*c.length)]);spot=was;chanting=true;draw()})}
   else if(wanted&&chanting){if(audio.currentTime>180)fadeTo(next)}
   else if(changed&&wanted&&!pool().songs.some(t=>t.id===current?.id))fadeTo(next);
   else if(changed&&!wanted){current=null;audio.removeAttribute("src")}
@@ -605,18 +626,22 @@ function draw(){
   const [rise,set]=sunTimes(now);
   $("sun").textContent=`Sunrise ${clock(rise)}, sunset ${clock(set)}.`;
   drawHour(clock); drawBar();
+  const season=RITUS.findIndex(r=>r[0]===ritu());
+  $("rituLine").hidden=frequencyChosen(); $("rituLine").textContent=season<0?"Ritu: any, chosen by you":`Ritu: ${RITUS[season][0]}, ${RITUS[season][1]}, ${period(season)}${ritu()===todaysRitu()?"":", chosen by you"}`;
   const {songs,offSlot,missing,best,dropped,waiting}=pool();
   $("miniPlay").textContent=$("play").textContent; $("miniTitle").textContent=current?`${current.title}${current.hz||current.title.includes(current.raag)?"":" · "+raagName(current)}`:$("partName").textContent;
-  $("title").textContent=current?current.title:songs.some(plays)?"Tap play":songs.length?"Listed, not playable yet":"No songs match";
+  $("title").textContent=current&&!current.hz?current.title:"";
+  $("idle").textContent=current?"":songs.some(plays)?"Tap play":songs.length?"Listed, not playable yet":"No songs match";
   $("about").hidden=!current;
-  if(current)$("about").textContent=current.hz?"About this frequency":raagName(current);
-  $("who").textContent=current?[current.season&&`, ${current.season} ritu`,current.artist&&` · ${current.artist}`,current.hz&&current.hz[0]!==current.hz[1]&&" · needs stereo headphones"].filter(Boolean).join(""):songs.some(plays)?"":"Tap Back to this moment, in the library, to hear music again.";
+  if(current)$("about").textContent=current.hz?current.title:raagName(current);
+  $("who").textContent=current?[current.season&&`, ${current.season} ritu`,current.artist&&` · ${current.artist}`,current.hz&&current.hz[0]!==current.hz[1]&&"Needs stereo headphones"].filter(Boolean).join(""):songs.some(plays)?"":"Tap Back to this moment, in the library, to hear music again.";
+  $("songLine").hidden=!$("title").textContent&&!$("who").textContent;
   drawAbout();
   const labels={season:"ritu",raag:"raag",ras:"ras",mood:"mood",chakra:"chakra",kind:"kind"}, and=a=>a.length<2?a.join(""):a.slice(0,-1).join(", ")+" and "+a.at(-1);
   const notes=[], count=`${songs.length} ${frequencyChosen()?"sound":"song"}${songs.length===1?"":"s"}`, zone=!frequencyChosen()&&!offSlot&&$("time").value!=="any"&&($("time").value||!$("search").value.trim()), open=songs.filter(plays).length;
   if(open<songs.length)notes.push(open?`${open} of these can play here. The rest are listed only, until their rights are cleared.`:"None of these can play here yet, because their rights are not cleared.");
   if(!songs.length)notes.push("Tap Back to this moment to see more.");
-  else if(frequencyChosen())notes.push("Play shuffles the sounds shown here.");
+  else if(frequencyChosen())notes.push(`Play ${shuffling?"shuffles":"goes down"} the sounds shown here.`);
   else{
     if(offSlot)notes.push("None suit this part of the day, so these are from other times.");
     const chantsOnly=songs.every(t=>t.raag==="Saam Ved")&&waiting>0, search=!!$("search").value.trim();
@@ -754,7 +779,7 @@ function drawSlider(){
 $("side2side").oninput=()=>{wide.scrollLeft=$("side2side").value};
 wide.onscroll=drawSlider; new ResizeObserver(drawSlider).observe(wide);
 
-audio.onended=()=>{if(introducing)return endWelcome();fails=0;current?.hz?start(current):next()}; // a frequency repeats until another is chosen
+audio.onended=()=>{if(introducing)return endWelcome();fails=0;if(current?.hz)start(current);else if(looping&&current){began=Date.now();audio.currentTime=0;sound()}else next()}; // a frequency repeats until another is chosen
 audio.ontimeupdate=()=>{
   if(introducing)return followWords();
   if(audio.currentTime>1&&current){
@@ -820,12 +845,15 @@ function drawBar(){
   const playing=wanted&&!audio.paused;
   $("barPlay").setAttribute("aria-label",playing?"Pause":"Play"); $("barPlay").querySelector("path").setAttribute("d",playing?"M6 5h4v14H6zM14 5h4v14h-4z":"M7 4l13 8-13 8z");
   $("barStop").disabled=!current;
+  $("shuffle").setAttribute("aria-pressed",shuffling); $("loop").setAttribute("aria-pressed",looping||!!current?.hz); $("loop").disabled=!!current?.hz;
 }
 function jump(seconds){if(!isFinite(audio.duration))return;began=Date.now();audio.currentTime=Math.min(Math.max(0,seconds),audio.duration-.5);drawBar()}
 $("seek").oninput=()=>{dragging=true;drawBar()};
 $("seek").onchange=()=>{const to=$("seek").value/1000*audio.duration;dragging=false;jump(to)};
 function halt(){if(!current)return;wanted=false;fading=false;audio.volume=1;audio.pause();audio.currentTime=0;say("");draw()}
 $("barPlay").onclick=toggle; $("barStop").onclick=halt;
+$("shuffle").onclick=()=>{shuffling=!shuffling;bag=[];try{localStorage.setItem("adinaad-shuffle",shuffling?"on":"off")}catch{}draw()};
+$("loop").onclick=()=>{looping=!looping;fading=false;audio.volume=1;drawBar()};
 audio.onloadedmetadata=audio.onplay=audio.onpause=audio.onemptied=drawBar;
 $("play").onclick=$("miniPlay").onclick=toggle; $("next").onclick=$("miniNext").onclick=next;
 // Phones start with the folds closed. The small bar appears once the big Play button has scrolled out of sight.
@@ -847,7 +875,7 @@ setInterval(()=>{
 },10000);
 function tick(){
   const now=new Date();
-  $("clock").replaceChildren(el("b",now.toLocaleTimeString([],{hour:"numeric",minute:"2-digit",second:"2-digit"})),now.toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long"}));
+  $("clock").replaceChildren(el("b",now.toLocaleTimeString([],{hour:"numeric",minute:"2-digit",second:"2-digit"})),now.toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long"}),el("span",`${todaysRitu()} ritu, ${RITUS.find(r=>r[0]===todaysRitu())[1]}`));
 }
 tick(); setInterval(tick,1000);
 // A song that has not started after 25 seconds counts as failed.
@@ -895,8 +923,8 @@ async function refresh(){
   }catch{if(!tracks.length)say("The song list did not load. Check your connection and reload the page.")}
 }
 function dressPage(){
-  $("beta").hidden=!SITE.beta;
-  $("name").textContent=SITE.name; document.title=`${SITE.name}: ${SITE.tagline.replace(/^./,c=>c.toLowerCase())}`;
+  for(const e of document.querySelectorAll(".version"))e.textContent=SITE.version; $("beta").hidden=!SITE.version;
+  $("name").textContent=SITE.name; document.title=`${SITE.name}: ${SITE.tagline}`;
   $("tagline").textContent=SITE.tagline;
   $("credit").textContent=`Presented by ${SITE.owner} (${SITE.email})`;
   for(const e of document.querySelectorAll(".siteName"))e.textContent=SITE.name;
@@ -906,7 +934,7 @@ function dressPage(){
   $("counterNote").hidden=false;
   const base=`https://${SITE.counter}.goatcounter.com/`;
   new Image().src=base+"count?p=%2F&t="+encodeURIComponent(SITE.name)+"&rnd="+Math.random().toString(36).slice(2);
-  fetch(base+"counter/TOTAL.json").then(r=>r.json()).then(c=>{$("visitors").textContent=`Visitors: ${c.count}.`}).catch(()=>{});
+  fetch(base+"counter/TOTAL.json").then(r=>r.json()).then(c=>{$("visitors").textContent=`Visitors: ${c.count}`}).catch(()=>{});
 }
 // The time comes from making.json, which making.py writes.
 function showMaking(){
