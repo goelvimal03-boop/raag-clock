@@ -219,12 +219,14 @@
  },
  "Bhairav": {
   "origin": "One of six main raags listed in the 13th-century Sangita Ratnakara, and named after a form of Shiva.",
+  "face": "Born from Shiva's Aghora face as he began to dance, says the Sangita Darpana of Damodara, about 1625, verses 160 to 162. Verse 198 calls it adi-raga, the first raag. That old Bhairav had five notes, without Re and Pa, so it is not the Bhairav sung today.",
   "structure": "Goes up S r G m P d N S and comes down S N d P m G r S. Flat Re and flat Dha are the heart of the raag.",
   "texture": "Both flat notes swing slowly and heavily, and phrases fall back from Ma through Re to Sa.",
   "tradition": "A dawn raag of solemn, weighty calm.",
   "tested": "",
   "sources": [
-   "https://ragajunglism.org/ragas/bhairav/"
+   "https://ragajunglism.org/ragas/bhairav/",
+   "https://archive.org/details/TxtSktSangItaDarpaNaDamodaraTMSSML19520101"
   ]
  },
  "Jaunpuri": {
@@ -260,13 +262,15 @@
  },
  "Shree": {
   "origin": "Among the oldest raags still sung. It is named in the 13th century and related to Purvi thaat.",
+  "face": "Born from Shiva's Sadyojata face as he began to dance, says the Sangita Darpana of Damodara, about 1625, verses 160 to 162. The old Shri may have had other notes than today's.",
   "structure": "Goes up S r P, M P N S and comes down r N d P, M G r, G r S. Main notes Re and Pa. Flat Re rules the raag.",
   "texture": "A steep leap from Re to Pa and restless ornaments that avoid an easy ending.",
   "tradition": "Sunset. Musicians call it kingly and warlike, and old lore links it with spirits.",
   "tested": "A test with 122 Indian listeners placed it among the sad, longing and tense raags.",
   "sources": [
    "https://ragajunglism.org/ragas/shree/",
-   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4415143/"
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4415143/",
+   "https://archive.org/details/TxtSktSangItaDarpaNaDamodaraTMSSML19520101"
   ]
  },
  "Purvi": {
@@ -505,12 +509,14 @@
  },
  "Basant": {
   "origin": "Over a thousand years old by name, and dear to Sikh tradition. Now in Purvi thaat.",
+  "face": "Born from Shiva's Vamadeva face as he began to dance, says the Sangita Darpana of Damodara, about 1625, verses 160 to 162, where it is called Vasant. The old Vasant may have had other notes than today's Basant.",
   "structure": "Goes up S G M d N S and comes down S N d P M G, M G r S. Sharp Ma leads, and natural Ma appears in a few phrases.",
   "texture": "A bare climb and a winding, richly glided descent near high Sa.",
   "tradition": "The raag of spring. Hope and new beginnings, mixed with the pain of separation.",
   "tested": "",
   "sources": [
-   "https://ragajunglism.org/ragas/basant/"
+   "https://ragajunglism.org/ragas/basant/",
+   "https://archive.org/details/TxtSktSangItaDarpaNaDamodaraTMSSML19520101"
   ]
  },
  "Gaud Malhar": {
@@ -555,12 +561,14 @@
  },
  "Megh Malhar": {
   "origin": "One of the six main raags of the 13th century and among the oldest Malhars.",
+  "face": "The old raag Megh was born from Shiva's Ishana face as he began to dance, says the Sangita Darpana of Damodara, about 1625, verses 160 to 162. It shares the name, but may have had other notes than today's Megh Malhar.",
   "structure": "Goes up S R m P n S and comes down S n P, m R S. Re is vital and never skipped. No Ga or Dha in the plain form.",
   "texture": "Slides link Re, Ma and Pa, and Re swings.",
   "tradition": "The monsoon. Legend says two sisters sang it to bring rain and cool Tansen's burning.",
   "tested": "",
   "sources": [
-   "https://ragajunglism.org/ragas/megh/"
+   "https://ragajunglism.org/ragas/megh/",
+   "https://archive.org/details/TxtSktSangItaDarpaNaDamodaraTMSSML19520101"
   ]
  },
  "Paraj": {

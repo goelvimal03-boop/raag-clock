@@ -852,7 +852,7 @@ function drawAbout(){
   if(!d&&!t.raag)return card.append(el("p",`${raagName(t)}${ends()}${tr("So its ras, chakra and time of day are left out, not guessed.")}`),...nirgunFacts());
   if(!d)return card.append(el("p",tr("No definition has been written for this raag yet.")));
   const list=el("dl");
-  addFacts(list,[["Origin",d.origin],["Structure",d.structure],["Texture",d.texture],["Effect on living beings, by tradition",d.tradition],
+  addFacts(list,[["Origin",d.origin],["Face of Shiva",d.face],["Structure",d.structure],["Texture",d.texture],["Effect on living beings, by tradition",d.tradition],
     ["Effect, as tested",d.tested||"No listening test of this raag was found in our sources."]]);
   const match=!t.hz&&chakraMap.raags?.[t.raag], c=match&&chakraMap.chakras.find(c=>c.name===match.chakra);
   if(c)addFacts(list,[["Chakra, our own match",`${chakraText(c)}: ${[c.place!==c.plain&&tr(c.place),tr("{n} petals",{n:c.petals}),tr(c.element),c.letters&&tr("letters {letters}",{letters:c.letters}),c.seed&&tr("seed sound {seed}",{seed:seedOf(c)})].filter(Boolean).join(", ")}${ends()}${tr("The main note is {note}, read off a modern note-to-chakra chart, not an old text.",{note:tr(match.vadi)})}${match.unsure?` ${tr("Unsure:")} ${tr(match.unsure)}`:""}`]]);
