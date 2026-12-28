@@ -9,7 +9,9 @@
   "read": "The source describes the feeling. The ras is our own reading of it.",
   "none": "Our sources give no agreed ras for this raag.",
   "list": "The Natyashastra names eight rasas. Shant was added later, and Bhakti later still.",
-  "notes": "Natyashastra, chapter 29, ties single notes to ras. It is older than today's raags, so using it here is our own step, and it often differs from how the raag is felt."
+  "notes": "Natyashastra, chapter 29, ties single notes to ras. It is older than today's raags, so using it here is our own step, and it often differs from how the raag is felt.",
+  "shared": "Musicians do not agree on one ras here. The moods and the reason were shared by Vimal Goel. Sorting them under these rasas is our own step.",
+  "artist": "Ras is not locked in the scale. It lives in how the artist shapes the music: Kalingada has the notes of Bhairav, yet it sounds light."
  },
  "sources": [
   "https://vishvasa.github.io/kAvyam/laxaNam/kalAvisheShaH/nATyam/nATya-shAstram/manamohanAnuvAdaH/29",
@@ -323,11 +325,13 @@
    ]
   },
   "Desi": {
-   "ras": [],
-   "basis": "none",
-   "sources": [
-    "https://ragajunglism.org/ragas/desi/"
-   ]
+   "ras": [
+    "Karun",
+    "Shringar"
+   ],
+   "basis": "shared",
+   "sources": [],
+   "note": "Its restless, zigzag phrases move between pleading and play. Heard as wistful, quietly longing, with a rustic charm."
   },
   "Bahar": {
    "ras": [
@@ -340,11 +344,13 @@
    ]
   },
   "Bhatiyar": {
-   "ras": [],
-   "basis": "none",
-   "sources": [
-    "https://ragajunglism.org/ragas/bhatiyar/"
-   ]
+   "ras": [
+    "Karun",
+    "Adbhut"
+   ],
+   "basis": "shared",
+   "sources": [],
+   "note": "It joins the unease of Marwa to the brightness of dawn. Heard as strange expectancy, a bittersweet dawn, gentle melancholy."
   },
   "Ahir Bhairav": {
    "ras": [
@@ -454,11 +460,13 @@
    ]
   },
   "Jog": {
-   "ras": [],
-   "basis": "none",
-   "sources": [
-    "https://ragajunglism.org/ragas/jog/"
-   ]
+   "ras": [
+    "Shringar",
+    "Karun"
+   ],
+   "basis": "shared",
+   "sources": [],
+   "note": "Its two Gas, natural and flat, pull the feeling two ways. Heard as passionate and raw, now joyous, now aching with separation."
   },
   "Kafi": {
    "ras": [
@@ -491,18 +499,22 @@
    ]
   },
   "Kaunsi Kanada": {
-   "ras": [],
-   "basis": "none",
-   "sources": [
-    "https://ragajunglism.org/ragas/kaunsi-kanada/"
-   ]
+   "ras": [
+    "Shant",
+    "Veer"
+   ],
+   "basis": "shared",
+   "sources": [],
+   "note": "It joins the deep, heroic stillness of Malkauns to the brooding weight of Darbari. Heard as inward, noble and mysterious."
   },
   "Lalit Pancham": {
-   "ras": [],
-   "basis": "none",
-   "sources": [
-    "https://ragajunglism.org/ragas/lalit-pancham/"
-   ]
+   "ras": [
+    "Shant",
+    "Bhakti"
+   ],
+   "basis": "shared",
+   "sources": [],
+   "note": "The added Pa steadies the hanging tension of Lalit. Heard as thoughtful, solemn and quietly devotional."
   },
   "Jogiya": {
    "ras": [
@@ -527,11 +539,14 @@
    ]
   },
   "Nat Bhairav": {
-   "ras": [],
-   "basis": "none",
-   "sources": [
-    "https://ragajunglism.org/ragas/nat-bhairav/"
-   ]
+   "ras": [
+    "Veer",
+    "Shant",
+    "Bhakti"
+   ],
+   "basis": "shared",
+   "sources": [],
+   "note": "It begins with the energy of Nat and settles into the solemn dawn of Bhairav. Heard as heroic, then peaceful and devotional."
   },
   "Asavari": {
    "ras": [
@@ -554,11 +569,16 @@
    ]
   },
   "Puriya Dhanashri": {
-   "ras": [],
-   "basis": "none",
+   "ras": [
+    "Shringar",
+    "Karun",
+    "Bhakti"
+   ],
+   "basis": "shared",
    "sources": [
-    "https://ragajunglism.org/ragas/puriya-dhanashree/"
-   ]
+    "https://tanarang.com/wordpress/raag-puriya-dhanashree/"
+   ],
+   "note": "It belongs to sunset, neither day nor night. Heard as intense longing, twilight mystery, deep devotion and quiet restlessness. Another source hears compassion."
   },
   "Marwa": {
    "ras": [
@@ -662,11 +682,13 @@
    ]
   },
   "Kalingada": {
-   "ras": [],
-   "basis": "none",
-   "sources": [
-    "https://ragajunglism.org/ragas/kalingada/"
-   ]
+   "ras": [
+    "Hasya",
+    "Shringar"
+   ],
+   "basis": "shared",
+   "sources": [],
+   "note": "It has the notes of Bhairav without its slow, grave swing. Heard as playful, light-hearted, folk-like, at times romantic."
   },
   "Megh Malhar": {
    "ras": [
@@ -710,18 +732,21 @@
    "note": "The source names Veer and ties the raag to Shiva's fierce dance."
   },
   "Sughrai": {
-   "ras": [],
-   "basis": "none",
-   "sources": [
-    "https://ragajunglism.org/ragas/sughrai/"
-   ]
+   "ras": [
+    "Hasya",
+    "Shant"
+   ],
+   "basis": "shared",
+   "sources": [],
+   "note": "It sings a grave Kanada phrase in a bright, daytime way. Heard as bright yet dignified, pleasant, at times nostalgic."
   },
   "Tilang": {
-   "ras": [],
-   "basis": "none",
-   "sources": [
-    "https://ragajunglism.org/ragas/tilang/"
-   ]
+   "ras": [
+    "Shringar"
+   ],
+   "basis": "shared",
+   "sources": [],
+   "note": "Its light build leaves singers of thumri and ghazal free to colour it. Heard as flirtatious, romantic, breezy or softly heartbroken."
   },
   "Deshkar": {
    "ras": [
@@ -733,11 +758,13 @@
    ]
   },
   "Patdeep": {
-   "ras": [],
-   "basis": "none",
-   "sources": [
-    "https://ragajunglism.org/ragas/patdeep/"
-   ]
+   "ras": [
+    "Shringar",
+    "Karun"
+   ],
+   "basis": "shared",
+   "sources": [],
+   "note": "Its flat Ga against natural Ni pulls toward both hope and sadness. Heard as bittersweet longing, solitude and gentle romance."
   },
   "Puriya Kalyan": {
    "ras": [

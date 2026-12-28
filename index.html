@@ -226,7 +226,7 @@ tbody tr.listed{cursor:default}
 <footer>
   <details><summary>About</summary>
     <p><span class="siteName">Adi Naad</span> plays Hindustani raags at the hour tradition gives them. Press play once. It shuffles the raags of this part of the day and moves to the next part by itself. The seven parts come from the Saam Ved and follow the sun.</p>
-    <p>A raag exists to wake a ras, a flavour of feeling. Each raag here shows its ras and where we found it. You can choose music by ras too.</p>
+    <p>A raag exists to wake a ras, a flavour of feeling. Each raag here shows its ras and where we found it. You can choose music by ras too. Ras is not in the notes alone. It lives in how the artist shapes them.</p>
     <p>Rest the cursor on the raag's name, or tap it, to read where it comes from, how it is built, how it feels and what it is said to do. Raag times follow tradition. They are not medical advice, and no completed test shows that a raag works better at its own hour.</p>
     <p>This is a beta version, so expect changes.</p>
     <p><button class="small" id="welcomeAgain" hidden>Play the introduction again</button></p>
@@ -648,7 +648,7 @@ function drawAbout(){
   else{
     fact("Year",t.year); fact("Form",t.form);
     fact("Beats",t.form==="Alap"?"None, an alap has no fixed beat":(t.taal||[]).map(x=>BEATS[x]?`${x}, ${BEATS[x]} beats`:x).join("; "));
-    fact(rasMap.raags?.[t.raag]?.basis==="read"?"Ras, our own reading":"Ras",rasOf(t)||"No agreed ras found");
+    fact(rasMap.raags?.[t.raag]?.basis==="read"?"Ras, our own reading":rasMap.raags?.[t.raag]?.basis==="shared"&&t.ras.length>1?"Mixed ras":"Ras",rasOf(t)||"No agreed ras found");
     fact("Chakra, our own match",chakraOf(t));
     fact("Tempo",t.tempo); fact("With",t.with); fact("Copyright holder",t.rights);
     fact("Licence",licenceLink(t));
@@ -673,9 +673,9 @@ function drawAbout(){
 function drawRas(){
   const m=!current?.hz&&rasMap.raags?.[current?.raag]; showRas(false); $("rasLine").hidden=!m; if(!m)return;
   const names=m.ras.map(rasNamed), list=el("dl"), vadi=chakraMap.raags?.[current.raag]?.vadi, byNote=rasMap.rasas.filter(r=>r.notes.includes(vadi)).map(r=>r.name), {sanskrit,roman,meaning}=rasMap.saying;
-  $("rasName").textContent=rasOf(current)||"no agreed ras found";
-  addFacts(list,[...names.map(r=>[r.name,`${r.plain.replace(/^./,c=>c.toUpperCase())}. The feeling behind it: ${r.feeling}.`]),["How we know",[rasMap.labels[m.basis],m.note].filter(Boolean).join(" ")],
-    ["By its main note",byNote.length&&`${vadi} goes with ${byNote.join(", ").replace(/, ([^,]*)$/," and $1")}. ${rasMap.labels.notes}`]]);
+  $("rasName").textContent=rasOf(current)?rasOf(current)+(names.length>1&&m.basis==="shared"?" (mixed)":""):"no agreed ras found";
+  addFacts(list,[...names.map(r=>[r.name,`${r.plain.replace(/^./,c=>c.toUpperCase())}. The feeling behind it: ${r.feeling}.`]),["How we know",m.basis!=="shared"&&[rasMap.labels[m.basis],m.note].filter(Boolean).join(" ")],["Why it is mixed",m.basis==="shared"&&`${m.note} ${rasMap.labels.shared}`],
+    ["By its main note",byNote.length&&`${vadi} goes with ${byNote.join(", ").replace(/, ([^,]*)$/," and $1")}. ${rasMap.labels.notes}`],["In the artist's hands",rasMap.labels.artist]]);
   const saying=el("p",`${sanskrit}, ${roman}: \u201c${meaning}\u201d`); saying.style.margin="0 0 12px";
   $("rasCard").replaceChildren(el("h3",`Ras of ${raagName(current)}`),saying,list,sourceLine([...m.sources,...rasMap.sources]));
 }
