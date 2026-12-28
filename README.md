@@ -21,7 +21,7 @@ An audio-only player that shuffles raags suited to this part of the day and move
 - `chakras.json` ties each raag to a chakra by its main note (`raags`: `vadi`, `chakra`, `source`, and `unsure` for a caution) and holds the chakra details and the hours after sunrise. Both the match and the hours are this project's own, and the page says so. A raag with no sourced main note stays out. Make no healing claims here.
 - `python3 make_offline.py "Adi Naad.html"` builds the player as one file that opens without a server and plays what the website plays. Add the path of `audio-links.json` for a private test copy that plays every song. Do not publish that copy.
 
-Optional song fields: `year` (of the recording), `form`, `taal` (list of names), `tempo`, `rights` (holder named by the source), `with` (accompanists), `clearance` (`cleared`, `doubtful` or `not allowed`), `clearanceNote`, `nonCommercial` (`true` or `false`) and `sargam` (`true` when the source says the note names are sung). Leave out what the source does not give.
+Optional song fields: `year` (of the recording), `form`, `taal` (list of names), `tempo`, `rights` (holder named by the source), `with` (accompanists), `clearance` (`cleared`, `doubtful` or `not allowed`), `clearanceNote`, `nonCommercial` (`true` or `false`) `sargam` (`true` when the source says the note names are sung) and `nirgun` (`true` when the source, or a reference you can cite, calls the song nirgun; keep `type` as it is). Leave out what the source does not give.
 
 ## Before going public
 

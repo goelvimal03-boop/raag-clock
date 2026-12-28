@@ -95,6 +95,7 @@ input::placeholder{color:inherit;opacity:.75}
 @media(max-width:700px){#picks{grid-template-columns:repeat(2,minmax(0,1fr));align-items:end}}
 a{color:inherit}
 #beta{font:600 15px Mukta,system-ui,sans-serif;border:2px solid;border-radius:6px;padding:1px 7px;vertical-align:middle;margin-left:10px}
+#nirgun{position:relative;margin-top:10px}#nirgunCard{right:auto;width:min(100%,520px)}
 #rituLine{width:fit-content;cursor:help}
 #rituCard>p{margin-bottom:8px}
 .term{padding:4px 0;border:0;background:none;color:inherit;font:600 17px/1.5 Mukta,system-ui,sans-serif;text-decoration:underline dotted 2px;text-underline-offset:4px;cursor:help}
@@ -248,6 +249,8 @@ tbody tr.listed{cursor:default}
     <label><span data-t>Search</span><input id="search" type="search" placeholder="Any detail of a song" autocomplete="off"></label>
     <label><span data-t>Artist</span><select id="artist"></select></label>
   </div>
+  <div id="nirgun"><p id="nirgunLine"><span data-t>In Kind: </span><button id="nirgunName" class="term" aria-expanded="false" aria-controls="nirgunCard" data-t>What is Nirgun?</button></p>
+  <div id="nirgunCard" class="card" role="region" aria-label="Nirgun" aria-live="off" hidden></div></div>
   <div class="row"><button data-t class="small" id="clear">Back to this moment</button></div>
   <p data-t id="freqNote" class="fine" style="margin-top:14px" hidden>Your browser makes these sounds itself, so they play without internet. Each one repeats until you choose another. Beats need stereo headphones. Keep the volume low, and do not use them while driving. If you have epilepsy, ask a doctor first.</p>
   <p data-t id="partNote" class="fine" style="margin-top:14px"><a href="https://www.sacred-texts.com/hin/sbe01/sbe01043.htm">Chandogya Upanishad 2.9</a>, of the Saam Ved, ties seven parts of a chant to the sun’s path. It gives moments, not hours, and names no raags. The length of each part, and its raags, follow the raag tradition of eight watches. The two late night watches have no part.</p>
@@ -403,7 +406,7 @@ const FACETS={
   }},
   // Matched by the raag's main note. The crown stays in the list, empty, because no raag here has its note.
   chakra:{any:"Any chakra",test:has("chakra"),choices:()=>(chakraMap.chakras||[]).map(c=>[c.name,chakraText(c)])},
-  kind:{any:"All raag music",test:has("kind"),choices:()=>[...new Set(["Sargam","Instrumental",...tracks.flatMap(t=>t.kind)])].sort().map(v=>[v,tr(v)])},
+  kind:{any:"All raag music",test:has("kind"),choices:()=>[...new Set(["Sargam","Instrumental","Nirgun",...tracks.flatMap(t=>t.kind)])].sort().map(v=>[v,tr(v)])},
   origin:{first:"Both",test:has("region"),choices:()=>["National","International"].map(v=>[v,tr(v)])},
   length:{first:"Any length",test:(t,v)=>t.minutes>0&&LENGTHS[v][1](t.minutes),choices:()=>Object.entries(LENGTHS).map(([k,v])=>[k,tr(v[0])])},
   added:{first:"Any day",test:(t,v)=>!!t.added&&Date.now()-new Date(t.added+"T00:00")<v*DAY,choices:()=>[["7",tr("Last 7 days")],["30",tr("Last 30 days")]]},
@@ -792,6 +795,15 @@ function drawTaal(){
     ["Laya",t.tempo&&`${layaOf(t)}${ends()}${tr(taalMap.labels.laya)}`]]);
   $("taalCard").replaceChildren(el("h3",tr(taals.length>1?"Taals of this recording":"Taal of this recording")),list,sourceLine([...new Set([...taals.flatMap(x=>x.sources),...taalMap.sources])]));
 }
+// What Nirgun, one of the kinds, means.
+function drawNirgun(){
+  const list=el("dl");
+  addFacts(list,[["What it is","Nirgun means without form. These are devotional songs to a divine that has no image and no shape."],
+    ["Beside it","Sagun songs praise the divine with a form, such as Krishna or Durga."],["Best known poet","Kabir"],
+    ["What the songs speak of","How short life is, letting go of the world, and death as a bride leaving her father's home."],
+    ["In this library","A song is marked Nirgun only when its source, or a book or page we can name, calls it nirgun."]]);
+  $("nirgunCard").replaceChildren(el("h3",tr("Nirgun")),list,sourceLine(["https://www.sahapedia.org/nirgun-traditions-of-north-india","https://folkways.si.edu/prahlad-singh-tipanya-and-party/nirguni-bhajansa/india-world/music/album/smithsonian"]));
+}
 // A card opens while the cursor rests on its name, and stays open after a tap or click.
 // "area" is what opens the card: the name alone, or the whole line it stands in.
 function hoverCard(name,card,line,area=name){
@@ -814,6 +826,7 @@ function hoverCard(name,card,line,area=name){
 const showCard=hoverCard($("about"),$("card"),$("line"));
 const showRas=hoverCard($("rasName"),$("rasCard"),$("rasLine"));
 const showTaal=hoverCard($("taalName"),$("taalCard"),$("taalLine"));
+hoverCard($("nirgunName"),$("nirgunCard"),$("nirgunLine"));
 hoverCard($("hourName"),$("hourCard"),$("hourLine"));
 hoverCard($("partName"),$("partCard"),$("partLine"));
 hoverCard($("rituName"),$("rituCard"),$("rituLine"),$("rituLine"));
@@ -981,7 +994,7 @@ function useSongs(songs){
   const src=t=>safe.test(t.audio||"")&&(!SITE.clearedOnly||t.clearance==="cleared")&&(ogg||!/\.(ogg|opus)$/.test(t.audio))?t.audio:"";
   tracks=[
     ...listed.map(t=>({...t,id:t.id||t.audio,src:src(t),slot:+t.slot,part:partsOf(+t.slot),chakra:chakraMap.raags?.[t.raag]?.chakra,ras:rasMap.raags?.[t.raag]?.ras||[],mood:moods(t.mood),
-        taals:noTaal(t)?["none"]:t.taal||["unknown"],layas:noTaal(t)?["none"]:t.tempo?.split(", ")||["unknown"],artists:names(t.artist),kind:[t.type,t.type==="Vedic chant"&&"Devotional",t.sargam&&"Sargam"].filter(Boolean), region:t.region||"National"})),
+        taals:noTaal(t)?["none"]:t.taal||["unknown"],layas:noTaal(t)?["none"]:t.tempo?.split(", ")||["unknown"],artists:names(t.artist),kind:[t.type,t.type==="Vedic chant"&&"Devotional",t.sargam&&"Sargam",t.nirgun&&"Nirgun"].filter(Boolean), region:t.region||"National"})),
     ...frequencies.map(t=>({...t,id:t.title,mood:moods(t.mood),kind:["Frequency"],part:[],artists:[],ras:[],taals:[],layas:[],minutes:10})),
   ].map(t=>({...t,words:wordsOf(t)}));
   showRights(); rituShown=""; part=activePart(); fillPicks(); draw();
@@ -1004,6 +1017,7 @@ async function refresh(){
 }
 // Everything on the page that does not change with the music, in the language chosen.
 function dressPage(){
+  drawNirgun();
   document.documentElement.lang=lang;
   for(const e of document.querySelectorAll("[data-t]")){e.english??=e.innerHTML;e.innerHTML=tr(e.english)}
   for(const e of document.querySelectorAll("[aria-label]:not(#barPlay)")){e.label??=e.getAttribute("aria-label");e.setAttribute("aria-label",tr(e.label))}
