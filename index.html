@@ -151,7 +151,6 @@ tbody tr.listed{cursor:default}
   .row .small{flex:1}
   #player>div{gap:6px}
   #player .mode{width:76px}
-  #raagNotes{display:none}
   #songLine{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
   th:first-child{width:44vw;min-width:44vw;max-width:44vw}
   .later{margin-top:12px}
@@ -193,7 +192,6 @@ tbody tr.listed{cursor:default}
   <div id="partCard" class="card" role="region" aria-label="Part of the day" aria-live="off" hidden></div>
   <p id="rituLine"><span data-t>Ritu: </span><button id="rituName" class="term" aria-expanded="false" aria-controls="rituCard"></button><span id="rituDates"></span></p>
   <div id="rituCard" class="card" role="region" aria-label="Ritu (season)" aria-live="off" hidden></div>
-  <p id="raagLine" hidden><span id="raagFeel"></span> <span id="raagNotes"></span></p>
   <p id="songLine"><b id="title"></b><span id="who"></span></p>
   <p id="rasLine" hidden><span data-t>Ras: </span><button id="rasName" class="term" aria-expanded="false" aria-controls="rasCard"></button></p>
   <div id="rasCard" class="card" role="region" aria-label="Ras" aria-live="off" hidden></div>
@@ -562,6 +560,15 @@ const layaOf=t=>(t.tempo||"").split(", ").filter(Boolean).map(x=>taalMap.laya?.[
 // A raag's ras, each with its meaning. Empty where the sources give none.
 const rasOf=t=>t.ras.map(name=>rasText(rasNamed(name))).join("; ");
 const raagName=t=>t.hz?tr("Frequency"):t.raag==="Saam Ved"?tr("Saam Ved chant"):tr("Raag {name}",{name:tr(t.raag)});
+// The panel already shows the raag in bold, so a title that begins with it gives only the rest: "Raga Todi (part 1)" becomes "Part 1".
+// Sources spell raags in their own ways, so a bare name counts as the raag's if its last word starts alike: "Nat Bhairon" for Nat Bhairav.
+const besideRaag=t=>{
+  const words=t.title.split(" "), raag=t.raag.split(" ");
+  if(words.length===raag.length&&words.at(-1).slice(0,4)===raag.at(-1).slice(0,4))return "";
+  const [name]=t.title.match(/^raa?ga? [a-z ]+?(?=$|:| \(| on the )/i)||[""];
+  if(!name||name.includes(" and "))return t.title;
+  return capital(t.title.slice(name.length).replace(/^:/,"").trim().replace(/^\((.*)\)$/,(all,inside)=>inside.replace(/\) \(/g,", ")));
+};
 const titleOf=t=>t.hz?tr(t.title):t.title; // songs keep the title their source gives
 // Only a refusal by the browser stops the player. A song that will not load is left to failed(), which tries another.
 function sound(){
@@ -686,11 +693,11 @@ function draw(){
   drawRitu(season);
   const {songs,offSlot,missing,best,dropped,waiting}=pool();
   $("miniPlay").textContent=$("play").textContent; $("miniTitle").textContent=current?`${titleOf(current)}${current.hz||current.title.includes(current.raag)?"":" · "+raagName(current)}`:$("partName").textContent;
-  $("title").textContent=current&&!current.hz?current.title:"";
+  $("title").textContent=current&&!current.hz?besideRaag(current):"";
   $("idle").textContent=current?"":tr(songs.some(plays)?"Tap play":songs.length?"Listed, not playable yet":"No songs match");
   $("about").hidden=!current;
   if(current)$("about").textContent=current.hz?titleOf(current):raagName(current);
-  $("who").textContent=current?[current.season&&tr(", {ritu} ritu",{ritu:tr(current.season)}),current.artist&&` · ${tr(current.artist)}`,current.hz&&current.hz[0]!==current.hz[1]&&tr("Needs stereo headphones")].filter(Boolean).join(""):songs.some(plays)?"":tr("Tap Back to this moment, in the library, to hear music again.");
+  $("who").textContent=current?[current.season&&tr(", {ritu} ritu",{ritu:tr(current.season)}),current.artist&&` · ${tr(current.artist)}`,current.hz&&current.hz[0]!==current.hz[1]&&tr("Needs stereo headphones")].filter(Boolean).join("").replace($("title").textContent?"":/^(, | · )/,""):songs.some(plays)?"":tr("Tap Back to this moment, in the library, to hear music again.");
   $("songLine").hidden=!$("title").textContent&&!$("who").textContent;
   drawAbout();
   const and=a=>a.length<2?a.join(""):a.slice(0,-1).join(", ")+tr(" and ")+a.at(-1);
@@ -733,8 +740,6 @@ function drawAbout(){
   about=current?.id; showCard(false); drawRas(); drawTaal();
   const facts=$("details"), card=$("card"); facts.replaceChildren(); card.replaceChildren();
   $("credits").replaceChildren();
-  const told=!current?.hz&&raags[current?.raag]; $("raagLine").hidden=!told;
-  if(told){$("raagFeel").textContent=`${raagName(current)}: ${tr(told.tradition)}`;$("raagNotes").textContent=tr(told.structure)}
   if(!current)return;
   if(current.hz)$("credits").append(tr("Sound made by this page."));
   else{
