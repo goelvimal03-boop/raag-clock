@@ -662,12 +662,12 @@
    "https://ragajunglism.org/ragas/jhinjhoti/"
   ]
  },
- "Sama Veda": {
-  "origin": "The Sama Veda sets verses, mostly from the Rig Veda, to melody. It is one of the oldest singing traditions still alive, kept by the Kauthuma, Ranayaniya and Jaiminiya schools. It is not a raag.",
+ "Saam Ved": {
+  "origin": "The Saam Ved sets verses, mostly from the Rig Veda, to melody. It is one of the oldest singing traditions still alive, kept by the Kauthuma, Ranayaniya and Jaiminiya schools. It is not a raag.",
   "structure": "A chant has set parts, from the opening hum (Himkara) to the close (Nidhana). Some schools use only two or three tones, others up to six.",
   "texture": "Unaccompanied voices. Syllables are stretched, and sounds such as ha and ho are added.",
   "tradition": "The Chandogya Upanishad matches its parts to the body, the senses, the seasons and the sun, and promises rewards to those who meditate on them.",
-  "tested": "No test of listeners to Sama Veda chant itself was found.",
+  "tested": "No test of listeners to Saam Ved chant itself was found.",
   "sources": [
    "https://www.sacred-texts.com/hin/sbe01/sbe01043.htm",
    "http://www.carnaticcorner.com/articles/vedicrecitation.txt",
@@ -695,6 +695,30 @@
    "https://darbar.org/raga/raamdaasi-malhaar/",
    "https://tanarang.com/?p=1091",
    "https://ragajunglism.org/ragas/ramdasi-malhar/"
+  ]
+ },
+ "Bageshri": {
+  "origin": "Several centuries old, and named in a treatise of 1666 as a blend of Dhanashri and Kanada. Tradition links it to the goddess Saraswati, and its older name was Vagishvari.",
+  "structure": "Goes up S g m D n S and comes down S n D m P D m g R S. Flat Ga and Ni. Re is mostly left out on the way up, and Pa is touched lightly, in the phrase m P D m g.",
+  "texture": "Slow slides around a strong Ma, with a swaying flat Ga. It moves closely in some places and leaps in others.",
+  "tradition": "A late-night raag of waiting for one's beloved: melancholy, but sweet.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/bageshri/",
+   "https://darbar.org/raga/bageshree/",
+   "https://en.wikipedia.org/wiki/Bageshri"
+  ]
+ },
+ "Kirwani": {
+  "origin": "Came into Hindustani music from the Carnatic raga Keeravani. Ravi Shankar helped to make it popular in the north.",
+  "structure": "Goes up S R g m P d N S and comes down S N d P m g R S. Flat Ga and Dha with natural Ni, the same notes as the Western harmonic minor scale.",
+  "texture": "All seven notes move freely up and down. The wide step between flat Dha and natural Ni gives it its colour. Often heard on instruments.",
+  "tradition": "A night raag. In the north it is called playful, with songs of longing and of Krishna. In the south it is linked with compassion, valour and devotion.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/kirwani/",
+   "https://tanarang.com/?p=965",
+   "https://darbar.org/raga/keeravani/"
   ]
  }
 }
