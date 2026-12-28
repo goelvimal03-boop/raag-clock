@@ -96,7 +96,8 @@ input::placeholder{color:inherit;opacity:.75}
 a{color:inherit}
 #beta{font:600 15px Mukta,system-ui,sans-serif;border:2px solid;border-radius:6px;padding:1px 7px;vertical-align:middle;margin-left:10px}
 #nirgun{position:relative;margin-top:10px}#nirgunCard{right:auto;width:min(100%,520px)}
-#rituLine{width:fit-content;cursor:help}
+#rituLine,#moonLine{width:fit-content;cursor:help}
+#moonBox{position:relative}@media(min-width:701px){#moonCard{top:auto!important;bottom:100%}}#moonLine{margin:0 auto;text-align:center}
 #rituCard>p{margin-bottom:8px}
 .term{padding:4px 0;border:0;background:none;color:inherit;font:600 17px/1.5 Mukta,system-ui,sans-serif;text-decoration:underline dotted 2px;text-underline-offset:4px;cursor:help}
 #line .term{font:inherit;text-align:start;text-decoration-thickness:3px;text-underline-offset:7px}
@@ -186,6 +187,8 @@ tbody tr.listed{cursor:default}
   <p id="credit"></p>
   <div id="dial"><svg viewBox="-200 -200 400 400" aria-hidden="true"></svg><button id="play">Play</button></div>
   <p id="clock" role="timer" aria-live="off"></p>
+  <div id="moonBox"><p id="moonLine"><button id="moonName" class="term" aria-expanded="false" aria-controls="moonCard"></button><span id="moonRest"></span></p>
+  <div id="moonCard" class="card" role="region" aria-label="Moon and breath" aria-live="off" hidden></div></div>
 </section>
 <div id="side">
 <section id="now" aria-live="polite">
@@ -221,6 +224,7 @@ tbody tr.listed{cursor:default}
   <h3 data-t>Settings</h3>
   <div id="settings">
     <label><span data-t>Clock follows</span><select id="slots"></select></label>
+    <label><span data-t>Moon and breath</span><select id="moon"></select></label>
     <label><span data-t>Saam Ved chant</span><select id="chant"></select></label>
     <label><span data-t>Place, for sunrise</span><select id="place"></select></label>
   </div>
@@ -357,6 +361,53 @@ function dayPlan(now=Date.now()){
   const d=set-rise, n=next-set, ends=[rise,rise+d/4,rise+d/2,rise+d*5/8,rise+d*3/4,set,set+n/4,set+n/2,set+n*3/4,next];
   return PARTS.map((p,i)=>({...p,from:ends[i],to:ends[i+1]}));
 }
+// The moon, the muhurat and the breath. The tithi, the 24 turns of Ida and Pingala counted from sunrise, the three-tithi rule
+// (Shiva Swarodaya 62 to 65), the 30 muhurats and the 21,600 breaths are from old texts. Letting the side lean the choice of
+// song, and sorting songs into sides by their mood words, is our own.
+// How far the moon is ahead of the sun, 0 to 360 degrees. Main terms of Meeus, Astronomical Algorithms, chapters 25 and 47.
+function moonAhead(ms){
+  const T=(ms/864e5+2440587.5+70/86400-2451545)/36525, r=Math.PI/180, s=x=>Math.sin(x*r);
+  const D=297.8501921+445267.1114034*T, M=357.5291092+35999.0502909*T, m=134.9633964+477198.8675055*T, F=93.272095+483202.0175233*T;
+  const moon=218.3164477+481267.88123421*T+6.288774*s(m)+1.274027*s(2*D-m)+.658314*s(2*D)+.213618*s(2*m)-.185116*s(M)-.114332*s(2*F)
+    +.058793*s(2*D-2*m)+.057066*s(2*D-M-m)+.053322*s(2*D+m)+.045758*s(2*D-M)-.040923*s(M-m)-.03472*s(D)-.030383*s(M+m)
+    +.015327*s(2*D-2*F)-.012528*s(m+2*F)+.01098*s(m-2*F)+.010675*s(4*D-m)+.010034*s(3*m)+.008548*s(4*D-2*m)-.007888*s(2*D+M-m)
+    -.006766*s(2*D+M)-.005163*s(D-m)+.004987*s(D+M)+.004036*s(2*D-M+m)+.003994*s(2*D+2*m)+.003861*s(4*D)+.003665*s(2*D-3*m);
+  const sun=280.46646+36000.76983*T+(1.914602-.004817*T)*s(M)+.019993*s(2*M)+.000289*s(3*M)-.00569;
+  return (((moon-sun)%360)+360)%360;
+}
+// 1 to 15 are the bright fortnight (15 is the full moon), 16 to 30 the dark (30 is the new moon).
+const tithiAt=ms=>Math.floor(moonAhead(ms)/12)+1;
+
+// rise and next are the sunrises around `now`: before sunrise, the day is still yesterday's.
+function breathClock(now,rise,next){
+  const tithi=tithiAt(rise), share=(now-rise)/(next-rise), turn=Math.floor(share*24), at=n=>rise+(next-rise)*n/24;
+  const first=Math.floor((tithi-1)/3)%2?"sun":"moon";
+  const side=turn%2?(first==="moon"?"sun":"moon"):first;
+  return {tithi, tithiNow:tithiAt(now), first, side, turn:turn+1, from:at(turn), to:at(turn+1),
+    muhurat:Math.floor(share*30)+1, breath:Math.floor(share*21600)+1};
+}
+
+// The side a song leans to: the first of its mood words found here. No match means it suits both.
+const SIDES={
+  moon:["calm","longing","yearning","tender","sweet","introspective","meditative","serene","relaxed","romantic","deep","prayerful","devotional"],
+  sun:["bright","joyful","heroic","majestic","restless","playful","spirited","grave","light","serious"],
+};
+function songSide(moods){
+  for(const w of moods.map(w=>w.toLowerCase()))for(const side in SIDES)if(SIDES[side].includes(w))return side;
+  return "";
+}
+const TITHIS=["Pratipada","Dwitiya","Tritiya","Chaturthi","Panchami","Shashthi","Saptami","Ashtami","Navami","Dashami","Ekadashi","Dwadashi","Trayodashi","Chaturdashi"];
+const tithiName=n=>n===15?tr("Purnima"):n===30?tr("Amavasya"):`${tr(n<15?"Shukla":"Krishna")} ${tr(TITHIS[(n-1)%15])}`;
+// When the tithi running at "now" ends: the moon gains 12 degrees on the sun in 19 to 27 hours.
+function tithiEnds(now){
+  const n=tithiAt(now); let from=now, to=now; while(tithiAt(to)===n)to+=36e5;
+  from=Math.max(now,to-36e5); while(to-from>3e4){const mid=(from+to)/2;tithiAt(mid)===n?from=mid:to=mid}
+  return to;
+}
+// A time on another date names its weekday.
+const dayTime=t=>{const d=new Date(t);return d.toDateString()===new Date().toDateString()?clock(t):tr("{time} on {day}",{time:clock(t),day:d.toLocaleDateString(lang==="hi"?"hi-IN":"en-GB",{weekday:"long"})})};
+const moonOn=()=>$("moon").value!=="off";
+function moonNow(){const now=Date.now(),plan=dayPlan(now);return {...breathClock(now,plan[0].from,plan.at(-1).to),rise:plan[0].from,next:plan.at(-1).to}}
 const partNow=()=>{const now=Date.now();return dayPlan(now).find(p=>now<p.to)};
 // The six ritus and the day each begins (month, day), by the sun's position; the exact day shifts by one in some years.
 const RITUS=[["Vasant","spring",2,18],["Grishma","summer",4,20],["Varsha","monsoon",6,21],["Sharad","autumn",8,23],["Hemant","early winter",10,23],["Shishir","winter",12,22]];
@@ -370,7 +421,7 @@ const suits=(t,slot)=>t.slot===slot||(inSeason(t)&&/\b(Basant|Bahar|Malhar|Megh)
 const PLACES=[["28.61,77.21","New Delhi"],["19.08,72.88","Mumbai"],["22.57,88.36","Kolkata"],["13.08,80.27","Chennai"],["12.97,77.59","Bengaluru"],
               ["17.39,78.49","Hyderabad"],["23.02,72.57","Ahmedabad"],["18.52,73.86","Pune"],["26.91,75.79","Jaipur"],["26.85,80.95","Lucknow"],["25.32,82.97","Varanasi"],["23.26,77.41","Bhopal"]];
 const partsOf=slot=>PARTS.filter(p=>p.slot===slot&&!p.night).map(p=>p.name);
-const FILTERS=["time","season","raag","ras","taal","laya","mood","chakra","kind","origin","length","added","artist"], PICKS=[...FILTERS,"slots","chant","place"];
+const FILTERS=["time","season","raag","ras","taal","laya","mood","chakra","kind","origin","length","added","artist"], PICKS=[...FILTERS,"slots","moon","chant","place"];
 
 const SONGS=/*SONGS*/[];
 let raags=/*RAAGS*/{}, frequencies=/*FREQUENCIES*/[], chakraMap=/*CHAKRAS*/{}, rasMap=/*RASAS*/{}, taalMap=/*TAALS*/{}, rituMap=/*RITUS*/{}, intro=/*INTRO*/{}, making=/*MAKING*/{}; // definitions, the frequency library, raags matched to chakras and to ras, the taals, the welcome, and the time spent making the site
@@ -441,6 +492,7 @@ function fillPicks(){
 }
 function fillSettings(){
   options("slots",[["",tr("The sun, as in the Saam Ved")],["fixed",tr("Fixed three-hour watches")]]);
+  options("moon",[["",tr("On")],["off",tr("Off, the sun alone")]]);
   options("chant",[["",tr("Dawn, noon, sunset")],["off",tr("Off")]]);
   options("place",PLACES.map(([at,name])=>[at,tr(name)]));
 }
@@ -511,6 +563,8 @@ function pool(){
 // Shuffle on: every song once in a mixed order, best matches first. Shuffle off: down the list, then from the top again.
 let shuffling=true, looping=false, spot="";
 try{shuffling=localStorage.getItem("adinaad-shuffle")!=="off"}catch{}
+// A mood or ras picked by hand, or the list played in order, is the listener's own choice, so nothing leans it.
+const leaning=()=>moonOn()&&shuffling&&!frequencyChosen()&&!picked("mood")&&!picked("ras");
 function pickNext(){
   const {songs:listed,rank}=pool(), songs=listed.filter(plays), ids=new Set(songs.map(t=>t.id));
   if(!shuffling){
@@ -518,13 +572,17 @@ function pickNext(){
     return line.find(t=>!(trouble[site(t)]>1))??line[0];
   }
   bag=bag.filter(t=>ids.has(t.id));
-  if(!bag.length){
-    bag=songs.map(t=>[(rank?.get(t.id)||0)+Math.random(),t]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
-    if(bag.length>1&&current&&bag[0].id===current.id)bag.push(bag.shift());
-  }
+  let left=bag;
+  if(!bag.length){bag=songs;left=songs.length>1?songs.filter(t=>t.id!==current?.id):songs}
   // After two failures in a row from one website, songs from the other website go first.
-  const i=bag.findIndex(t=>!(trouble[site(t)]>1));
-  return bag.splice(Math.max(i,0),1)[0];
+  const sound=left.filter(t=>!(trouble[site(t)]>1)); if(sound.length)left=sound;
+  // Of the songs that fit best, one on the side now running, Ida or Pingala, is twice as likely to come next. The others stay in.
+  const fit=t=>rank?.get(t.id)||0, best=Math.min(...left.map(fit)), side=leaning()?moonNow().side:"", weight=t=>side&&songSide(t.mood)===side?2:1;
+  left=left.filter(t=>fit(t)===best);
+  let luck=Math.random()*left.reduce((sum,t)=>sum+weight(t),0);
+  const song=left.find(t=>(luck-=weight(t))<0)??left.at(-1);
+  bag=bag.filter(t=>t!==song);
+  return song;
 }
 
 // Says on screen what is going on when there is no sound.
@@ -666,6 +724,25 @@ function drawRitu(i){
     ["In the Saam Ved",r.chant],["Festivals",r.festivals]]);
   $("rituCard").replaceChildren(el("h3",tr("{ritu} ritu",{ritu:tr(name)})),el("p",`${tr(r.nature)} ${tr("Kalidasa in Ritusamhara: {poem}",{poem:tr(r.poem)})}`),list,sourceLine(rituMap.sources));
 }
+// The tithi, the muhurat and the side now running, in one line under the clock. The rest is in the card.
+let moonShown="";
+function drawMoon(){
+  $("moonBox").hidden=!moonOn(); if(!moonOn())return;
+  const m=moonNow(), key=[m.rise,m.turn,m.muhurat,m.tithiNow].join(); if(key===moonShown)return;
+  moonShown=key;
+  const SIDE={moon:"Moon side (Ida)",sun:"Sun side (Pingala)"}, other=m.side==="moon"?"sun":"moon", n=m.tithiNow, long=(m.next-m.rise)/30, start=m.rise+(m.muhurat-1)*long, list=el("dl");
+  $("moonName").textContent=tr(SIDE[m.side]); $("moonRest").textContent=tr(", muhurat {n}, {tithi}",{n:m.muhurat,tithi:tithiName(n)});
+  addFacts(list,[["Tithi, the moon's day",tr("{tithi}, until about {time}.",{tithi:tithiName(n),time:dayTime(tithiEnds(Date.now()))})],
+    ["Paksha, the fortnight",n<=15?"Shukla, the bright fortnight. The moon is growing.":"Krishna, the dark fortnight. The moon is waning."],
+    ["Muhurat",tr("Number {n} of the 30 from sunrise to sunrise, {time}.",{n:m.muhurat,time:span(clock(start),clock(start+long))})],
+    ["Ida and Pingala",tr("{side} until about {time}, then {other}. They change over about every hour, 24 times from sunrise to sunrise.",{side:tr(SIDE[m.side]),time:clock(m.to),other:tr(SIDE[other])})],
+    ["Which side began today",tr("{side}, because the tithi at sunrise was {tithi}. The first side changes every three tithis.",{side:tr(SIDE[m.first]),tithi:tithiName(m.tithi)})],
+    ["The breath","By the old count, 21,600 breaths fill a day and night: 720 in a muhurat and 900 in each turn of Ida or Pingala. The count is traditional, not measured."],
+    ["What it does to the music","The hour of the sun still picks the raags. Among their songs, calm and tender ones are twice as likely to come next on the moon side, and bright and bold ones on the sun side. No song is left out. A mood or ras you pick yourself, or Shuffle turned off, is left alone."],
+    ["Old, and our own","The tithi rule, the turns, the muhurats and the breath count are from old texts. Letting them lean the choice of songs, and sorting the moods into two sides, is our own step."]]);
+  const note=el("p",tr("A clock cannot know which side you are breathing on. To turn this off, choose Moon and breath in Settings.")); note.className="fine"; note.style.marginTop="10px";
+  $("moonCard").replaceChildren(el("h3",tr("Moon, muhurat and breath")),list,note,sourceLine(["https://ambuda.org/proofing/shivsvrody-sivasvarodaya/download/text","https://www.swaveda.com/texts/surya-siddhanta/1/","https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc115968.html"]));
+}
 let hourShown="";
 function drawHour(){
   const h=chakraNow(); $("hourLine").hidden=!h; if(!h)return;
@@ -694,7 +771,7 @@ function draw(){
   drawPart();
   const [rise,set]=sunTimes(now);
   $("sun").textContent=tr("Sunrise {rise}, sunset {set}.",{rise:clock(rise),set:clock(set)});
-  drawHour(); drawBar();
+  drawHour(); drawMoon(); drawBar();
   const season=RITUS.findIndex(r=>r[0]===ritu());
   $("rituLine").hidden=frequencyChosen(); $("rituName").hidden=season<0;
   $("rituDates").textContent=season<0?tr("any, chosen by you"):`, ${period(season)}${ritu()===todaysRitu()?"":tr(", chosen by you")}`;
@@ -835,6 +912,7 @@ const showCard=hoverCard($("about"),$("card"),$("line"));
 const showRas=hoverCard($("rasName"),$("rasCard"),$("rasLine"));
 const showTaal=hoverCard($("taalName"),$("taalCard"),$("taalLine"));
 hoverCard($("nirgunName"),$("nirgunCard"),$("nirgunLine"));
+hoverCard($("moonName"),$("moonCard"),$("moonLine"),$("moonLine"));
 hoverCard($("hourName"),$("hourCard"),$("hourLine"));
 hoverCard($("partName"),$("partCard"),$("partLine"));
 hoverCard($("rituName"),$("rituCard"),$("rituLine"),$("rituLine"));
@@ -1042,7 +1120,7 @@ function dressPage(){
   showMaking();
 }
 // Draws again what is otherwise drawn only when it changes.
-function renew(){partShown=hourShown=rituShown=shown="";about="";dressPage();fillSettings()}
+function renew(){partShown=hourShown=moonShown=rituShown=shown="";about="";dressPage();fillSettings()}
 let visits="";
 function countVisit(){
   if(!SITE.counter||!online)return;

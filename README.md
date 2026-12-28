@@ -37,3 +37,7 @@ The settings are in `SITE`, near the top of the script in `index.html`. To chang
 8. Before adding adverts or charging, remove every song where `nonCommercial` is `true` or the licence contains `NC`.
 
 The recordings stream from the Internet Archive and Wikimedia Commons. Each belongs to its rights holders, and its licence is listed in `songs.json` and shown in the player. Many are licensed for non-commercial use only (CC BY-NC).
+
+## Moon, muhurat and breath
+
+The line under the clock shows the side now running (Ida or Pingala), the muhurat and the tithi. The tithi at sunrise sets the first side, by threes, and the side changes 24 times from sunrise to sunrise. When Shuffle picks the next song, one whose mood suits that side is twice as likely as another. The part of the day, by the sun, still picks the raags. Settings, "Moon and breath", turns it all off. A new mood word needs a place in `SIDES` in `index.html`, or the song suits both sides.
