@@ -655,9 +655,9 @@ function drawHour(){
   $("hourEnd").textContent=tr(" until about {time}",{time:clock(h.ends)});
   if(hourShown===h.c.name)return;
   hourShown=h.c.name; $("hourName").textContent=chakraText(h.c);
-  const list=el("dl"), note=el("p",tr(chakraMap.labels.hour)); note.className="fine"; note.style.marginTop="10px";
+  const list=el("dl"), notes=["letters","hour"].map(label=>{const p=el("p",tr(chakraMap.labels[label]));p.className="fine";p.style.marginTop="10px";return p});
   addFacts(list,chakraFacts(h.c));
-  $("hourCard").replaceChildren(el("h3",chakraText(h.c)),list,note,sourceLine(h.c.sources));
+  $("hourCard").replaceChildren(el("h3",chakraText(h.c)),list,...notes,sourceLine(h.c.sources));
 }
 function draw(){
   const [bg,ink,accent]=SKY[part.sky??part.slot/3], r=document.documentElement.style;
@@ -721,8 +721,9 @@ function sourceLine(urls){
   urls.forEach((s,i)=>from.append(i?", ":"",link(new URL(s).hostname.replace(/^(www|en)\./,""),s)));
   return from;
 }
+const seedOf=c=>c.seed&&(lang==="hi"?tr(c.seed):`${c.seed} (${c.seedLetter})`);
 const chakraFacts=c=>[["Place",capital(tr(c.place))],["Petals",c.petals.toLocaleString("en")],["Element",capital(tr(c.element))],
-  ["Seed sound",tr(c.seed)],["For music, in the Sangita Ratnakara",c.musicInSangitaRatnakara]];
+  ["Sanskrit letters",c.letters||tr(chakraMap.labels.noLetters)],["Seed sound",seedOf(c)],["For music, in the Sangita Ratnakara",c.musicInSangitaRatnakara]];
 const licenceLink=t=>t.licence&&link(tr(t.licence)+(/NC/.test(t.licence)?tr(", non-commercial"):""),t.licence.replace(/^CC (BY[A-Z-]*) (\d\.\d)$/,(_,kind,version)=>`https://creativecommons.org/licenses/${kind.toLowerCase()}/${version}/`));
 let about;
 function drawAbout(){
@@ -759,7 +760,7 @@ function drawAbout(){
   addFacts(list,[["Origin",d.origin],["Structure",d.structure],["Texture",d.texture],["Effect on living beings, by tradition",d.tradition],
     ["Effect, as tested",d.tested||"No listening test of this raag was found in our sources."]]);
   const match=!t.hz&&chakraMap.raags?.[t.raag], c=match&&chakraMap.chakras.find(c=>c.name===match.chakra);
-  if(c)addFacts(list,[["Chakra, our own match",`${chakraText(c)}: ${[c.place!==c.plain&&tr(c.place),tr("{n} petals",{n:c.petals}),tr(c.element),c.seed&&tr("seed sound {seed}",{seed:tr(c.seed)})].filter(Boolean).join(", ")}${ends()}${tr("The main note is {note}, read off a modern note-to-chakra chart, not an old text.",{note:tr(match.vadi)})}${match.unsure?` ${tr("Unsure:")} ${tr(match.unsure)}`:""}`]]);
+  if(c)addFacts(list,[["Chakra, our own match",`${chakraText(c)}: ${[c.place!==c.plain&&tr(c.place),tr("{n} petals",{n:c.petals}),tr(c.element),c.letters&&tr("letters {letters}",{letters:c.letters}),c.seed&&tr("seed sound {seed}",{seed:seedOf(c)})].filter(Boolean).join(", ")}${ends()}${tr("The main note is {note}, read off a modern note-to-chakra chart, not an old text.",{note:tr(match.vadi)})}${match.unsure?` ${tr("Unsure:")} ${tr(match.unsure)}`:""}`]]);
   card.append(list);
   if(!t.hz&&t.raag!=="Saam Ved"){const key=el("p",tr("Small letters r, g, d and n are flat notes. Small m is natural Ma and M is sharp Ma."));key.className="fine";key.style.marginTop="10px";card.append(key)}
   const vadi=match?.source; card.append(sourceLine([...new Set([...d.sources,...(/^https:/.test(vadi)?[vadi]:[])])]));
