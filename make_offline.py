@@ -22,7 +22,7 @@ intro = json.loads((here / "intro.json").read_text())
 if intro["audio"]:
     intro["audio"] = "data:audio/mpeg;base64," + base64.b64encode((here / intro["audio"]).read_bytes()).decode()
 data["/*INTRO*/{}"] = json.dumps(intro, ensure_ascii=False)
-for mark, name in (("/*RAAGS*/{}", "raags.json"), ("/*FREQUENCIES*/[]", "frequencies.json"), ("/*CHAKRAS*/{}", "chakras.json"), ("/*RASAS*/{}", "rasas.json"), ("/*MAKING*/{}", "making.json")):
+for mark, name in (("/*RAAGS*/{}", "raags.json"), ("/*FREQUENCIES*/[]", "frequencies.json"), ("/*CHAKRAS*/{}", "chakras.json"), ("/*RASAS*/{}", "rasas.json"), ("/*TAALS*/{}", "taals.json"), ("/*MAKING*/{}", "making.json")):
     data[mark] = (here / name).read_text().strip()
 for mark, text in data.items():
     assert page.count(mark) == 1, mark
