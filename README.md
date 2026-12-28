@@ -4,7 +4,8 @@ An audio-only player that shuffles raags suited to this part of the day and move
 
 - `index.html` is the player.
 - `songs.json` is the song list. The page reads it when it opens and every hour.
-- `intro.json` is the spoken welcome: `title`, `audio` (an MP3 file in this folder, or empty) and `lines`, each with `text` and, if wanted, `at`, the second when it is spoken. It shows once per visitor, and again when `version` changes. With no lines there is no welcome.
+- `intro.json` is the spoken welcome: `title`, `audio` (an MP3 file in this folder, or empty) and `lines`, each with `text` and, if wanted, `at`, the second when it is spoken. It shows once per visitor, and again when `version` changes. With no lines there is no welcome. `lang` is the language of the words, such as `hi`; without it they count as English.
+- `making.json` is the "Time in the making" shown on the page. After work on the project, run `python3 making.py STRETCHES.json START END` with the start and end in UTC. `STRETCHES.json` lists when people were at work, so it must stay outside the repository.
 - `python3 add_songs.py batch.json --links audio-links.json` adds songs. The page lists every song but plays only those with `clearance` set to `cleared`. This repository is public, so `songs.json` has no `audio` link for the others, only an `id`. Their links go in `audio-links.json`, which must stay outside the repository.
 - The clock is `PARTS` in `index.html`: the seven parts of the day in Chandogya Upanishad 2.9, following the sun, and two night watches the passage does not name. Each part plays the raags of one `slot`, so songs need no extra field. The passage names no raags and no lengths; both are this project's own step, and the page says so.
 - When the page opens, ritu, time, raag, mood, chakra and kind are set for the moment by `moment()`. If fewer than `ENOUGH` songs fit, the choices in `GIVE_WAY` open up in that order.
