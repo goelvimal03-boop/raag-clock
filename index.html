@@ -149,6 +149,7 @@ tbody tr.listed{cursor:default}
   .row .small{flex:1}
   #player>div{gap:6px}
   #player .mode{width:76px}
+  #raagNotes{display:none}
   #songLine{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
   th:first-child{width:44vw;min-width:44vw;max-width:44vw}
   .later{margin-top:12px}
@@ -188,7 +189,9 @@ tbody tr.listed{cursor:default}
 <section id="now" aria-live="polite">
   <p id="partLine"><span id="partLead" data-t>Playing in time zone - </span><button id="partName" class="term" aria-expanded="false" aria-controls="partCard"></button><span id="slot"></span></p>
   <div id="partCard" class="card" role="region" aria-label="Part of the day" aria-live="off" hidden></div>
-  <p id="rituLine"></p>
+  <p id="rituLine"><span data-t>Ritu: </span><button id="rituName" class="term" aria-expanded="false" aria-controls="rituCard"></button><span id="rituDates"></span></p>
+  <div id="rituCard" class="card" role="region" aria-label="Ritu (season)" aria-live="off" hidden></div>
+  <p id="raagLine" hidden><span id="raagFeel"></span> <span id="raagNotes"></span></p>
   <p id="songLine"><b id="title"></b><span id="who"></span></p>
   <p id="rasLine" hidden><span data-t>Ras: </span><button id="rasName" class="term" aria-expanded="false" aria-controls="rasCard"></button></p>
   <div id="rasCard" class="card" role="region" aria-label="Ras" aria-live="off" hidden></div>
@@ -367,7 +370,7 @@ const partsOf=slot=>PARTS.filter(p=>p.slot===slot&&!p.night).map(p=>p.name);
 const FILTERS=["time","season","raag","ras","taal","laya","mood","chakra","kind","origin","length","added","artist"], PICKS=[...FILTERS,"slots","chant","place"];
 
 const SONGS=/*SONGS*/[];
-let raags=/*RAAGS*/{}, frequencies=/*FREQUENCIES*/[], chakraMap=/*CHAKRAS*/{}, rasMap=/*RASAS*/{}, taalMap=/*TAALS*/{}, intro=/*INTRO*/{}, making=/*MAKING*/{}; // definitions, the frequency library, raags matched to chakras and to ras, the taals, the welcome, and the time spent making the site
+let raags=/*RAAGS*/{}, frequencies=/*FREQUENCIES*/[], chakraMap=/*CHAKRAS*/{}, rasMap=/*RASAS*/{}, taalMap=/*TAALS*/{}, rituMap=/*RITUS*/{}, intro=/*INTRO*/{}, making=/*MAKING*/{}; // definitions, the frequency library, raags matched to chakras and to ras, the taals, the welcome, and the time spent making the site
 let tracks=[], current=null, wanted=false, bag=[], fails=0, part=PARTS[0], chanting=false, lastCheck=Date.now(), fading=false, began=0;
 let saved={}; try{saved=JSON.parse(localStorage.getItem("raagclock")||"{}")}catch{}
 
@@ -636,6 +639,16 @@ function chakraNow(){
   const c=chakraMap.chakras?.find(c=>minutes<c.minutesAfterSunrise[1])||chakraMap.chakras?.at(-1);
   return c&&{c,ends:rise+c.minutesAfterSunrise[1]*6e4};
 }
+// The ritu being played: its months, its nature, and what the poet Kalidasa and the Saam Ved say of it.
+let rituShown="";
+function drawRitu(i){
+  const [name]=RITUS[i]||[], r=rituMap.ritus?.[name]; if(!r||rituShown===name)return;
+  rituShown=name; $("rituName").textContent=named({name,plain:RITUS[i][1]});
+  const list=el("dl"), own=[...new Set(tracks.filter(t=>t.season===name).map(t=>t.raag))].sort();
+  addFacts(list,[["Dates",`${period(i)}${ends()}${tr(rituMap.labels.dates)}`],["Lunar months",r.months],["Nature",r.nature],["Raags of this ritu here",`${each(own)||tr("None yet")}${ends()}${tr(rituMap.labels.raags)}`],
+    ["In the Saam Ved",r.chant],["In Kalidasa's poem Ritusamhara",r.poem],["Festivals",r.festivals]]);
+  $("rituCard").replaceChildren(el("h3",tr("{ritu} ritu",{ritu:tr(name)})),list,sourceLine(rituMap.sources));
+}
 let hourShown="";
 function drawHour(){
   const h=chakraNow(); $("hourLine").hidden=!h; if(!h)return;
@@ -666,7 +679,9 @@ function draw(){
   $("sun").textContent=tr("Sunrise {rise}, sunset {set}.",{rise:clock(rise),set:clock(set)});
   drawHour(); drawBar();
   const season=RITUS.findIndex(r=>r[0]===ritu());
-  $("rituLine").hidden=frequencyChosen(); $("rituLine").textContent=season<0?tr("Ritu: any, chosen by you"):`${tr("Ritu:")} ${tr(RITUS[season][0])}, ${tr(RITUS[season][1])}, ${period(season)}${ritu()===todaysRitu()?"":tr(", chosen by you")}`;
+  $("rituLine").hidden=frequencyChosen(); $("rituName").hidden=season<0;
+  $("rituDates").textContent=season<0?tr("any, chosen by you"):`, ${period(season)}${ritu()===todaysRitu()?"":tr(", chosen by you")}`;
+  drawRitu(season);
   const {songs,offSlot,missing,best,dropped,waiting}=pool();
   $("miniPlay").textContent=$("play").textContent; $("miniTitle").textContent=current?`${titleOf(current)}${current.hz||current.title.includes(current.raag)?"":" · "+raagName(current)}`:$("partName").textContent;
   $("title").textContent=current&&!current.hz?current.title:"";
@@ -715,6 +730,8 @@ function drawAbout(){
   about=current?.id; showCard(false); drawRas(); drawTaal();
   const facts=$("details"), card=$("card"); facts.replaceChildren(); card.replaceChildren();
   $("credits").replaceChildren();
+  const told=!current?.hz&&raags[current?.raag]; $("raagLine").hidden=!told;
+  if(told){$("raagFeel").textContent=`${raagName(current)}: ${tr(told.tradition)}`;$("raagNotes").textContent=tr(told.structure)}
   if(!current)return;
   if(current.hz)$("credits").append(tr("Sound made by this page."));
   else{
@@ -790,6 +807,7 @@ const showRas=hoverCard($("rasName"),$("rasCard"),$("rasLine"));
 const showTaal=hoverCard($("taalName"),$("taalCard"),$("taalLine"));
 hoverCard($("hourName"),$("hourCard"),$("hourLine"));
 hoverCard($("partName"),$("partCard"),$("partLine"));
+hoverCard($("rituName"),$("rituCard"),$("rituLine"));
 
 // The library as columns. They need more room than the screen has, so the table moves sideways, with its own slider.
 const length=t=>t.minutes?tr("{n} min",{n:Math.max(1,Math.round(t.minutes))}):"";
@@ -957,7 +975,7 @@ function useSongs(songs){
         taals:noTaal(t)?["none"]:t.taal||["unknown"],layas:noTaal(t)?["none"]:t.tempo?.split(", ")||["unknown"],artists:names(t.artist),kind:[t.type,t.type==="Vedic chant"&&"Devotional",t.sargam&&"Sargam"].filter(Boolean), region:t.region||"National"})),
     ...frequencies.map(t=>({...t,id:t.title,mood:moods(t.mood),kind:["Frequency"],part:[],artists:[],ras:[],taals:[],layas:[],minutes:10})),
   ].map(t=>({...t,words:wordsOf(t)}));
-  showRights(); part=activePart(); fillPicks(); draw();
+  showRights(); rituShown=""; part=activePart(); fillPicks(); draw();
 }
 function showRights(){
   const open=tracks.filter(t=>t.src), listed=tracks.filter(t=>!t.hz), nc=open.filter(t=>/NC/.test(t.licence)).length;
@@ -969,8 +987,8 @@ const online=location.protocol.startsWith("http");
 async function refresh(){
   try{
     const read=async name=>{const r=await fetch(name,{cache:"no-cache"});if(!r.ok)throw new Error(r.status);return r.json()};
-    const [songs,...rest]=await Promise.all(["songs.json","raags.json","frequencies.json","chakras.json","rasas.json","taals.json","intro.json","making.json","hindi.json"].map(read));
-    [raags,frequencies,chakraMap,rasMap,taalMap,intro,making,hindi]=rest;
+    const [songs,...rest]=await Promise.all(["songs.json","raags.json","frequencies.json","chakras.json","rasas.json","taals.json","intro.json","making.json","hindi.json","ritus.json"].map(read));
+    [raags,frequencies,chakraMap,rasMap,taalMap,intro,making,hindi,rituMap]=rest;
     renew();
     useSongs(songs);
   }catch{if(!tracks.length)say("The song list did not load. Check your connection and reload the page.")}
@@ -993,7 +1011,7 @@ function dressPage(){
   showMaking();
 }
 // Draws again what is otherwise drawn only when it changes.
-function renew(){partShown=hourShown=shown="";about="";dressPage();fillSettings()}
+function renew(){partShown=hourShown=rituShown=shown="";about="";dressPage();fillSettings()}
 let visits="";
 function countVisit(){
   if(!SITE.counter||!online)return;
