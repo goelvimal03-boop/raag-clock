@@ -2,7 +2,7 @@
 
 The batch is a JSON list of songs with the same fields as songs.json, each with its "audio" link and "clearance".
 Songs already listed are skipped. New songs get today's date in India as "added" and their ritu, worked out from the raag,
-as "season".
+as "season". Every song needs a raag and a slot, except a Nirgun song whose source names no raag: leave both out.
 
 songs.json is public, so it carries the audio link only of songs that are cleared for public use. The link of any other song
 goes in the links file, which is kept outside this repository, and songs.json keeps an "id" for it instead.
@@ -33,10 +33,14 @@ def main():
     today = datetime.datetime.now(india).date().isoformat()
     for name in args.batches:
         for s in json.loads(pathlib.Path(name).read_text()):
-            missing = [k for k in REQUIRED if s.get(k) in (None, "")]
+            raagless = s.get("nirgun") is True and not s.get("raag")
+            if raagless:  # its source names no raag, so it has no time of day either
+                s["raag"] = ""
+                s.pop("slot", None)
+            missing = [k for k in REQUIRED if s.get(k) in (None, "") and not (raagless and k in ("raag", "slot"))]
             if missing:
                 sys.exit(f"Nothing added. {s.get('title')} has no {', '.join(missing)}")
-            if s["slot"] not in range(0, 24, 3) or not s["audio"].startswith(ALLOWED):
+            if not raagless and s["slot"] not in range(0, 24, 3) or not s["audio"].startswith(ALLOWED):
                 sys.exit(f"Nothing added. Check the slot and audio link of {s['title']}")
             for field in ("raag", "title"):  # the site's spelling
                 s[field] = s[field].replace("Sama Veda", "Saam Ved")
