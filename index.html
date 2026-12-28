@@ -986,13 +986,13 @@ document.addEventListener("visibilitychange",checkSlot);
 
 // The separate singers and players in a line such as "Pandit A and Ustad B, Pandit C (Tabla)", without their titles.
 // The sources spell some names in more than one way, so the variants are brought together for the Artist filter.
-const TITLES=/^((Pandit|Ustad|Vidushi|Smt|Shri|Ms|Dr)\b\.?\s*)+/, SPELLING={"Ajoy Chakraborty":"Ajoy Chakrabarty","Channulal Mishra":"Chhannulal Mishra","Dattatraya Vishnu Paluskar":"Dattatreya Vishnu Paluskar",
-  "Omakarnath Thakur":"Omkarnath Thakur","Narayan Rao Vyas":"Narayanrao Vyas","R. V Jadav":"R. V Jadhav","Zohra Bai":"Johra Bai"};
+const TITLES=/^((Pandit|Ustad|Vidushi|Smt|Shri|Janab|Ms|Dr)\b\.?\s*)+/, SPELLING={"Ajoy Chakraborty":"Ajoy Chakrabarty","Channulal Mishra":"Chhannulal Mishra","Dattatraya Vishnu Paluskar":"Dattatreya Vishnu Paluskar",
+  "Omakarnath Thakur":"Omkarnath Thakur","Narayan Rao Vyas":"Narayanrao Vyas","R. V Jadav":"R. V Jadhav","Zohra Bai":"Johra Bai","Padmaram Meghwal":"Padma Ram Meghwal"};
 const names=text=>[...new Set((text||"").replace(/\s*\([^)]*\)/g,"").split(/,|\sand\s+(?=(?:Pandit|Ustad|Vidushi|Smt|Begum|Dr)\b)|(?<=Begum),/)
   .map(n=>n.trim().replace(TITLES,"").trim()).filter(n=>n&&n!=="Not named").map(n=>SPELLING[n]||n))];
 const moods=text=>(text||"").split(",").map(m=>m.trim()).filter(Boolean).map(m=>m[0].toUpperCase()+m.slice(1));
 // Everything the page tells about a song, for the search box. The older spelling of Saam Ved finds the chants too.
-const wordsOf=t=>plain(inBoth(()=>[t.title,titleOf(t),t.artist,...t.artists.map(name=>lang==="hi"&&hindi["artist:"+name]),raagName(t),t.raag==="Saam Ved"&&"Sama Veda Samaveda सामवेद",tr(t.type),t.ras.map(name=>{const r=rasNamed(name);return [rasText(r),r.also,tr("ras")].join(" ")}).join(" "),tr(t.season||(t.hz?"":"All seasons")),formOf(t),t.year,chakraOf(t),layaOf(t),t.with,t.rights,tr(t.licence),t.nonCommercial&&tr("non-commercial"),
+const wordsOf=t=>plain(inBoth(()=>[t.title,titleOf(t),t.artist,...t.artists.map(name=>lang==="hi"&&hindi["artist:"+name]),raagName(t),t.raag==="Saam Ved"&&"Sama Veda Samaveda सामवेद",tr(t.type),t.title.includes("Kabir")&&tr("Kabir"),t.ras.map(name=>{const r=rasNamed(name);return [rasText(r),r.also,tr("ras")].join(" ")}).join(" "),tr(t.season||(t.hz?"":"All seasons")),formOf(t),t.year,chakraOf(t),layaOf(t),t.with,t.rights,tr(t.licence),t.nonCommercial&&tr("non-commercial"),
   t.source,tr(t.region),t.note,tr(t.clearance),t.added,t.hz&&t.hz.map(h=>h+" Hz").join(" "),length(t),t.raag?slotName(t.slot):"",t.hz?"":PARTS.filter(p=>p.slot===t.slot).map(partText).join(" "),
   t.hz?"":noTaal(t)?tr("No taal"):taalsOf(t),...(t.taal||[]).map(x=>taalNamed(x)?.also),each(t.kind),each(t.mood)].filter(Boolean).join(" ")));
 function useSongs(songs){
