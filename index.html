@@ -327,7 +327,6 @@ function clock(t,seconds){
 // One entry per three-hour watch, starting at midnight, and one for Pratihara: background, text, accent.
 const SKY=[["#141b3c","#f3ead2","#f0a35e"],["#3a2a5e","#f8e9dc","#ff9f80"],["#f7b98a","#33130a","#a3221c"],["#f9d56e","#2a1c05","#a8321a"],
            ["#8fcdea","#07263a","#a82a1c"],["#f2b544","#2e1604","#8f1d1d"],["#c4472d","#fff1de","#ffd27a"],["#46204f","#fbe6ea","#ffb35c"],["#a5d6c6","#0a2a24","#9c2a1c"]];
-const hour=n=>((n%12)||12)+(n%24<12?" am":" pm"), slotName=s=>tr(hour(s)+" to "+hour(s+3));
 // Sunrise and sunset for one day, in milliseconds, from the standard sunrise equation (within a few minutes).
 function sunTimes(date){
   const [lat,lon]=$("place").value.split(",").map(Number), rad=Math.PI/180, noon=new Date(date); noon.setHours(12,0,0,0);
@@ -697,6 +696,8 @@ function fadeTo(then){
 let partShown="";
 const capital=s=>s.replace(/^./,c=>c.toUpperCase());
 const span=(from,to)=>{if(lang==="hi")return tr("{from} to {to}",{from,to:to.split(" ")[0]===from.split(" ")[0]?to.split(" ")[1]:to});const half=s=>s.match(/\s*[ap]m$/i)?.[0];return `${half(from)&&half(from)===half(to)?from.replace(/\s*[ap]m$/i,""):from} to ${to}`}; // "6:15 to 8:56 AM"
+// The hours a raag's watch has on the clock today. Noon and after midday share one watch.
+const slotTime=slot=>{const parts=dayPlan().filter(p=>p.slot===slot);return span(clock(parts[0].from),clock(parts.at(-1).to))};
 function drawPart(){
   const f=frequencyChosen(); $("partName").hidden=$("partLead").hidden=f;
   $("partLead").textContent=tr(current&&!f&&!current.raag?"Time zone now - ":"Playing in time zone - ");
@@ -705,7 +706,7 @@ function drawPart(){
   partShown=part.name; $("partName").textContent=partText(part);
   const list=el("dl"), note=el("p",tr(part.night?"Chandogya Upanishad 2.9 ends at sunset and begins again before sunrise. These hours follow raag tradition alone."
     :"The passage gives this moment of the sun, not its length. The hours here are our own step, from the raag tradition of eight watches.")); note.className="fine"; note.style.marginTop="10px";
-  addFacts(list,[["In the chant",part.role&&capital(tr(part.role))],["Moment of the sun",capital(tr(part.when))],["Who the text ties to it",tr(part.beings)],["Raags played",tr("Those traditionally sung from {time}",{time:slotName(part.slot)})]]);
+  addFacts(list,[["In the chant",part.role&&capital(tr(part.role))],["Moment of the sun",capital(tr(part.when))],["Who the text ties to it",tr(part.beings)],["Raags played",tr("Those of this watch of the day, {time} today",{time:slotTime(part.slot)})]]);
   $("partCard").replaceChildren(el("h3",tr(part.name)),list,note,sourceLine(["https://www.sacred-texts.com/hin/sbe01/sbe01043.htm"]));
 }
 // The chakra whose share of the day's breaths is running now, counted from the last sunrise.
@@ -920,13 +921,13 @@ hoverCard($("rituName"),$("rituCard"),$("rituLine"),$("rituLine"));
 // The library as columns. They need more room than the screen has, so the table moves sideways, with its own slider.
 const length=t=>t.minutes?tr("{n} min",{n:Math.max(1,Math.round(t.minutes))}):"";
 const formOf=t=>each((t.form||"").split(", ").filter(Boolean));
-const COLUMNS=[["Artist",t=>tr(t.artist)],["Raag",t=>raagName(t)],["Ras",t=>each(t.ras)||(t.raag?tr("Not agreed"):"")],["Raag time",t=>t.raag&&slotName(t.slot)],["Saam Ved part",t=>each(t.part," / ")],["Ritu",t=>tr(t.season)],["Mood",t=>each(t.mood)],
+const COLUMNS=[["Artist",t=>tr(t.artist)],["Raag",t=>raagName(t)],["Ras",t=>each(t.ras)||(t.raag?tr("Not agreed"):"")],["Raag time",t=>t.raag&&slotTime(t.slot)],["Saam Ved part",t=>each(t.part," / ")],["Ritu",t=>tr(t.season)],["Mood",t=>each(t.mood)],
   ["Chakra",t=>chakraOf(t)],["Kind",t=>each([...new Set(t.kind)])],["Length",length],["Form",formOf],["Taal",t=>noTaal(t)?tr("No taal"):taalsOf(t)],["Laya",layaOf],["Year",t=>t.year],
   ["With",t=>t.with],["Copyright holder",t=>t.rights],["Licence",t=>licenceLink(t)],...(SITE.clearedOnly?[]:[["Public use",t=>tr(capital(t.clearance||""))]]),["Source",t=>t.source&&link(t.source,t.page)]];
 const SOUND_COLUMNS=[["Pitch",t=>[...new Set(t.hz)].join(" / ")+" Hz"],["Used for",t=>each(t.mood)],["Length",length]];
 let shown="";
 function drawList(songs){
-  const key=JSON.stringify([current?.id,songs.map(t=>t.id)]);
+  const key=JSON.stringify([current?.id,dayPlan()[0].from,songs.map(t=>t.id)]);
   if(key===shown)return; // leave the rows alone, so focus and scrolling stay put
   shown=key;
   const columns=frequencyChosen()?SOUND_COLUMNS:COLUMNS, head=el("tr"), body=el("tbody");
@@ -1039,6 +1040,7 @@ new IntersectionObserver(([e])=>{$("mini").hidden=e.isIntersecting}).observe($("
 for(const id of PICKS)$(id).onchange=()=>{
   try{localStorage.setItem("raagclock",JSON.stringify(Object.fromEntries(PICKS.map(p=>[p,$(p).value]))))}catch{}
   if(id==="chant")return;
+  if(id==="slots"||id==="place"){for(const t of tracks)t.words=wordsOf(t);partShown=""}
   part=activePart(); bag=[]; fading=false; audio.volume=1; fillPicks();
   if(!pool().songs.some(t=>t.id===current?.id)){if(wanted)next();else{current=null;audio.removeAttribute("src")}}
   draw();
@@ -1072,7 +1074,7 @@ const names=text=>[...new Set((text||"").replace(/\s*\([^)]*\)/g,"").split(/,|\s
 const moods=text=>(text||"").split(",").map(m=>m.trim()).filter(Boolean).map(m=>m[0].toUpperCase()+m.slice(1));
 // Everything the page tells about a song, for the search box. The older spelling of Saam Ved finds the chants too.
 const wordsOf=t=>plain(inBoth(()=>[t.title,titleOf(t),t.artist,...t.artists.map(name=>lang==="hi"&&hindi["artist:"+name]),raagName(t),t.raag==="Saam Ved"&&"Sama Veda Samaveda सामवेद",tr(t.type),t.title.includes("Kabir")&&tr("Kabir"),t.ras.map(name=>{const r=rasNamed(name);return [rasText(r),r.also,tr("ras")].join(" ")}).join(" "),tr(t.season||(t.hz?"":"All seasons")),formOf(t),t.year,chakraOf(t),layaOf(t),t.with,t.rights,tr(t.licence),t.nonCommercial&&tr("non-commercial"),
-  t.source,tr(t.region),t.note,tr(t.clearance),t.added,t.hz&&t.hz.map(h=>h+" Hz").join(" "),length(t),t.raag?slotName(t.slot):"",t.hz?"":PARTS.filter(p=>p.slot===t.slot).map(partText).join(" "),
+  t.source,tr(t.region),t.note,tr(t.clearance),t.added,t.hz&&t.hz.map(h=>h+" Hz").join(" "),length(t),t.raag?slotTime(t.slot):"",t.hz?"":PARTS.filter(p=>p.slot===t.slot).map(partText).join(" "),
   t.hz?"":noTaal(t)?tr("No taal"):taalsOf(t),...(t.taal||[]).map(x=>taalNamed(x)?.also),each(t.kind),each(t.mood)].filter(Boolean).join(" ")));
 function useSongs(songs){
   const safe=/^https:\/\/(archive\.org|upload\.wikimedia\.org)\//, ogg=!!audio.canPlayType('audio/ogg; codecs="vorbis"');
