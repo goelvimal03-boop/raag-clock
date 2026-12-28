@@ -107,6 +107,8 @@ tbody tr.listed{cursor:default}
 #welcome[open]{display:grid;place-items:center}
 #welcome>div{width:min(100%,620px);display:grid;gap:18px}
 #welcome h2{font-size:clamp(34px,9vw,52px)}
+#saying{margin:0;padding-left:16px;border-left:3px solid;font-size:18px}
+#saying [lang]{font-size:26px;line-height:1.35}
 #welcomeWords{display:grid;gap:10px;font-size:19px}
 .speaking #welcomeWords p{opacity:.6}
 .speaking #welcomeWords p.now{opacity:1}
@@ -166,6 +168,8 @@ tbody tr.listed{cursor:default}
   <h2 id="title">Tap play</h2>
   <p id="line"><button id="about" class="term" aria-expanded="false" aria-controls="card" hidden></button><span id="who"></span></p>
   <div id="card" class="card" role="region" aria-label="Definition" aria-live="off" hidden></div>
+  <p id="rasLine" hidden>Ras: <button id="rasName" class="term" aria-expanded="false" aria-controls="rasCard"></button></p>
+  <div id="rasCard" class="card" role="region" aria-label="Ras" aria-live="off" hidden></div>
   <div id="player" role="group" aria-label="Audio controls">
     <button id="barPlay" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path/></svg></button>
     <button id="barStop" aria-label="Stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12v12H6z"/></svg></button>
@@ -194,11 +198,12 @@ tbody tr.listed{cursor:default}
   <h2>Library</h2>
   <p id="listHead" role="status"></p>
   <p id="listNotes" class="fine"></p>
-  <details class="fold" open><summary>Choose raag, mood, artist and more</summary>
+  <details class="fold" open><summary>Choose raag, ras, artist and more</summary>
   <div id="picks">
     <label>Time of day (Saam Ved)<select id="time"></select></label>
     <label>Ritu (season)<select id="season"></select></label>
     <label>Raag<select id="raag"></select></label>
+    <label>Ras<select id="ras"></select></label>
     <label>Mood<select id="mood"></select></label>
     <label>Chakra<select id="chakra"></select></label>
     <label>Kind<select id="kind"></select></label>
@@ -211,6 +216,7 @@ tbody tr.listed{cursor:default}
   <div class="row"><button class="small" id="clear">Back to this moment</button></div>
   <p id="freqNote" class="fine" style="margin-top:14px" hidden>Your browser makes these sounds itself, so they play without internet. Each one repeats until you choose another. Beats need stereo headphones. Keep the volume low, and do not use them while driving. If you have epilepsy, ask a doctor first.</p>
   <p id="partNote" class="fine" style="margin-top:14px"><a href="https://www.sacred-texts.com/hin/sbe01/sbe01043.htm">Chandogya Upanishad 2.9</a>, of the Saam Ved, ties seven parts of a chant to the sun’s path. It gives moments, not hours, and names no raags. The length of each part, and its raags, follow the raag tradition of eight watches. The two late night watches have no part.</p>
+  <p id="rasNote" class="fine" style="margin-top:8px"></p>
   <p id="chakraNote" class="fine" style="margin-top:8px"></p>
   </details>
   <label id="sideways" hidden>Slide for more columns<input id="side2side" type="range" min="0" value="0"></label>
@@ -220,6 +226,7 @@ tbody tr.listed{cursor:default}
 <footer>
   <details><summary>About</summary>
     <p><span class="siteName">Adi Naad</span> plays Hindustani raags at the hour tradition gives them. Press play once. It shuffles the raags of this part of the day and moves to the next part by itself. The seven parts come from the Saam Ved and follow the sun.</p>
+    <p>A raag exists to wake a ras, a flavour of feeling. Each raag here shows its ras and where we found it. You can choose music by ras too.</p>
     <p>Rest the cursor on the raag's name, or tap it, to read where it comes from, how it is built, how it feels and what it is said to do. Raag times follow tradition. They are not medical advice, and no completed test shows that a raag works better at its own hour.</p>
     <p>This is a beta version, so expect changes.</p>
     <p><button class="small" id="welcomeAgain" hidden>Play the introduction again</button></p>
@@ -245,6 +252,7 @@ tbody tr.listed{cursor:default}
 <dialog id="welcome" aria-labelledby="welcomeTitle">
   <div>
     <h2 id="welcomeTitle"></h2>
+    <blockquote id="saying" hidden><p lang="sa"></p><p></p></blockquote>
     <div id="welcomeWords"></div>
     <p class="fine making" hidden></p>
     <div class="row"><button id="welcomeStart">Start</button><button id="welcomeSkip" class="small">Skip to the music</button></div>
@@ -308,17 +316,21 @@ const suits=(t,slot)=>t.slot===slot||(inSeason(t)&&/\b(Basant|Bahar|Malhar|Megh)
 const PLACES=[["28.61,77.21","New Delhi"],["19.08,72.88","Mumbai"],["22.57,88.36","Kolkata"],["13.08,80.27","Chennai"],["12.97,77.59","Bengaluru"],
               ["17.39,78.49","Hyderabad"],["23.02,72.57","Ahmedabad"],["18.52,73.86","Pune"],["26.91,75.79","Jaipur"],["26.85,80.95","Lucknow"],["25.32,82.97","Varanasi"],["23.26,77.41","Bhopal"]];
 const partsOf=slot=>PARTS.filter(p=>p.slot===slot&&!p.night).map(p=>p.name);
-const FILTERS=["time","season","raag","mood","chakra","kind","origin","length","added","artist"], PICKS=[...FILTERS,"slots","chant","place"];
+const FILTERS=["time","season","raag","ras","mood","chakra","kind","origin","length","added","artist"], PICKS=[...FILTERS,"slots","chant","place"];
 
 const SONGS=/*SONGS*/[];
-let raags=/*RAAGS*/{}, frequencies=/*FREQUENCIES*/[], chakraMap=/*CHAKRAS*/{}, intro=/*INTRO*/{}, making=/*MAKING*/{}; // definitions, the frequency library, raags matched to chakras, the welcome, and the time spent making the site
+let raags=/*RAAGS*/{}, frequencies=/*FREQUENCIES*/[], chakraMap=/*CHAKRAS*/{}, rasMap=/*RASAS*/{}, intro=/*INTRO*/{}, making=/*MAKING*/{}; // definitions, the frequency library, raags matched to chakras and to ras, the welcome, and the time spent making the site
 let tracks=[], current=null, wanted=false, bag=[], fails=0, part=PARTS[0], chanting=false, lastCheck=Date.now(), fading=false, began=0;
 let saved={}; try{saved=JSON.parse(localStorage.getItem("raagclock")||"{}")}catch{}
 
 function options(id,pairs){
   const el=$(id), keep=el.options.length?el.value:(saved[id]||"");
-  el.replaceChildren(...pairs.map(([v,t,n])=>{
-    const o=new Option(n===undefined?t:`${t} (${n})`,v); o.disabled=n===0&&v!==keep; return o;
+  const groups=new Map(); // a fourth value puts a choice under a heading
+  el.replaceChildren(...pairs.flatMap(([v,t,n,group])=>{
+    const o=new Option(n===undefined?t:`${t} (${n})`,v); o.disabled=n===0&&v!==keep;
+    if(!group)return [o];
+    if(groups.has(group)){groups.get(group).append(o);return []}
+    const g=document.createElement("optgroup"); g.label=group; g.append(o); groups.set(group,g); return [g];
   }));
   el.value=pairs.some(p=>p[0]===keep)?keep:pairs[0][0];
 }
@@ -329,7 +341,12 @@ const has=k=>(t,v)=>[t[k]].flat().includes(v);
 const FACETS={
   time:{test:(t,v)=>v==="any"||suits(t,PARTS.find(p=>p.name===v).slot),any:"All times",choices:()=>PARTS.map(p=>[p.name,partText(p)])},
   raag:{any:"All raags",test:has("raag"),choices:list("raag")},
-  mood:{any:"Any mood",test:has("mood"),choices:list("mood")},
+  ras:{any:"Any ras",test:has("ras"),choices:()=>(rasMap.rasas||[]).map(r=>[r.name,rasText(r)])},
+  // The mood words stand under the ras they belong to.
+  mood:{any:"Any mood",test:has("mood"),choices:()=>{
+    const order=m=>{const i=(rasMap.rasas||[]).indexOf(rasOfMood(m));return i<0?99:i};
+    return list("mood")().sort((a,b)=>order(a[0])-order(b[0])).map(([m])=>[m,m,rasOfMood(m)?rasText(rasOfMood(m)):"Other moods"]);
+  }},
   // Matched by the raag's main note. The crown stays in the list, empty, because no raag here has its note.
   chakra:{any:"Any chakra",test:has("chakra"),choices:()=>(chakraMap.chakras||[]).map(c=>[c.name,`${c.name}, ${c.plain}`])},
   kind:{any:"All raag music",test:has("kind"),choices:()=>[...new Set(["Sargam","Instrumental",...tracks.flatMap(t=>t.kind)])].sort().map(v=>[v,v])},
@@ -338,10 +355,11 @@ const FACETS={
   added:{first:"Any day",test:(t,v)=>!!t.added&&Date.now()-new Date(t.added+"T00:00")<v*DAY,choices:()=>[["7","Last 7 days"],["30","Last 30 days"]]},
   artist:{first:"All artists",test:has("artists"),choices:list("artists")},
 };
+const rasText=r=>`${r.name}, ${r.plain}`, rasOfMood=m=>rasMap.rasas?.find(r=>r.moods.includes(m)), rasNamed=name=>rasMap.rasas.find(r=>r.name===name);
 const plain=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 // Songs that pass every filter, leaving out the ones named in "except".
 // Frequency sounds have no raag, hour or origin. They appear only when Frequency is the chosen kind.
-const RAAG_ONLY=["time","raag","chakra","season","origin","added","artist"];
+const RAAG_ONLY=["time","raag","ras","chakra","season","origin","added","artist"];
 const frequencyChosen=()=>$("kind").value==="Frequency";
 function matching(...except){
   const words=plain($("search").value).split(/\s+/).filter(Boolean);
@@ -349,17 +367,18 @@ function matching(...except){
   return tracks.filter(t=>(except.includes("kind")||!!t.hz===frequencyChosen())&&on.every(k=>(t.hz&&RAAG_ONLY.includes(k))||FACETS[k].test(t,$(k).value))&&words.every(w=>t.words.includes(w)));
 }
 // Choices show how many songs they would give, with the other filters as they are.
-// The first choice of six filters is set for this moment by moment(), and says what it is set to.
+// The first choice of seven filters is set for this moment by moment(), and says what it is set to.
 function fillPicks(){
   const {wants={},dropped=[]}=pool(), now=k=>[["",!wants[k]?"Set for this moment":dropped.includes(k)?`${wants[k].text} first`:`Now: ${wants[k].text}`]];
   options("season",[["",`Now: ${todaysRitu()}`],["any","Any ritu"],...RITUS.map(([r,english],i)=>[r,`${r}, ${english}: ${period(i)}`])]);
   for(const k of Object.keys(FACETS)){
     const rest=matching(k), {first,any,test,choices}=FACETS[k];
     const top=first?[["",first]]:[...(k==="time"?[["",`Now: ${partText(partNow())}`]]:now(k)),["any",any]];
-    options(k,[...top,...choices().map(([v,text])=>[v,text,rest.filter(t=>test(t,v)).length])]);
+    options(k,[...top,...choices().map(([v,text,group])=>[v,text,rest.filter(t=>test(t,v)).length,group])]);
   }
   for(const k of RAAG_ONLY)$(k).closest("label").hidden=frequencyChosen();
-  $("freqNote").hidden=!frequencyChosen(); $("partNote").hidden=$("chakraNote").hidden=frequencyChosen();
+  $("freqNote").hidden=!frequencyChosen(); $("partNote").hidden=$("rasNote").hidden=$("chakraNote").hidden=frequencyChosen();
+  $("rasNote").textContent=rasMap.labels?`Ras filter: ${rasMap.labels.list} Each song's ras is that of its raag. The mood words were sorted under the ras by us.`:"";
   $("chakraNote").textContent=chakraMap.labels?`Chakra filter: ${chakraMap.labels.filter} ${chakraMap.labels.crown}`:"";
 }
 options("slots",[["","The sun, as in the Saam Ved"],["fixed","Fixed three-hour watches"]]);
@@ -369,7 +388,7 @@ options("place",PLACES); if(!$("place").value)$("place").value=PLACES[0][0];
 const chosenPart=()=>PARTS.find(p=>p.name===$("time").value);
 const activePart=()=>{const c=chosenPart();return c?dayPlan().find(p=>p.name===c.name):partNow()};
 // The choices for this moment. A raag of this part of the day leads, picked from the best ritu and kind there is, and the
-// mood and chakra are that raag's own, so all of them agree. "luck" keeps the lead steady while the page is open.
+// ras, mood and chakra are that raag's own, so all of them agree. "luck" keeps the lead steady while the page is open.
 const luck=Math.random();
 function moment(songs){
   const free=k=>!$(k).value, raaga=songs.filter(t=>t.raag!=="Saam Ved"), wants={}, missing=[];
@@ -383,10 +402,15 @@ function moment(songs){
     else missing.push("kind");
   }
   if(r6)narrow(inSeason);
+  if(free("ras"))narrow(t=>t.ras.length>0); // the ras is what a raag is for, so a raag with a known one leads
   const names=[...new Set(lead.map(t=>t.raag))].sort(), name=names[Math.floor(luck*names.length)], own=lead.find(t=>t.raag===name);
   if(!own)return {wants,missing};
   if(free("raag"))wants.raag={text:own.raag,test:t=>t.raag===own.raag};
-  if(free("mood")&&own.mood[0])wants.mood={text:own.mood[0],test:t=>t.mood.includes(own.mood[0])};
+  // Where the song has a mood word that belongs to one of the raag's rasas, that pair leads.
+  const rasas=free("ras")?own.ras:[$("ras").value], mood=own.mood.find(m=>rasas.includes(rasOfMood(m)?.name))||own.mood[0];
+  const ras=rasas.includes(rasOfMood(mood)?.name)?rasOfMood(mood).name:rasas[0];
+  if(free("ras")&&ras)wants.ras={text:rasText(rasNamed(ras)),test:t=>t.ras.includes(ras)};
+  if(free("mood")&&mood)wants.mood={text:mood,test:t=>t.mood.includes(mood)};
   if(free("chakra")&&own.chakra)wants.chakra={text:own.chakra,test:t=>t.chakra===own.chakra};
   return {wants,missing};
 }
@@ -398,7 +422,7 @@ const plays=t=>!!t.src||!!t.hz;
 // A raag of another ritu waits for its season, unless a raag, an artist, a search or "Any ritu" asks for it.
 const picked=k=>$(k).value&&$(k).value!=="any";
 const waits=t=>!!t.season&&!!ritu()&&!inSeason(t)&&!picked("raag")&&!picked("artist")&&!$("search").value.trim();
-const ENOUGH=5, GIVE_WAY=["mood","chakra","raag","kind"];
+const ENOUGH=5, GIVE_WAY=["mood","chakra","raag","ras","kind"];
 function pool(){
   if(frequencyChosen())return {songs:matching(),offSlot:false};
   const found=matching("time"), match=found.filter(t=>!waits(t)), time=$("time").value||($("search").value.trim()&&"any"), byHand=RITUS.some(r=>r[0]===$("season").value);
@@ -463,6 +487,8 @@ function makeTone([left,right]){
 }
 
 const chakraOf=t=>{const m=chakraMap.raags?.[t.raag],c=m&&chakraMap.chakras.find(c=>c.name===m.chakra);return c&&`${c.name}, ${c.plain}`};
+// A raag's ras, each with its meaning. Empty where the sources give none.
+const rasOf=t=>t.ras.map(name=>rasText(rasNamed(name))).join("; ");
 const raagName=t=>t.hz?"Frequency":t.raag==="Saam Ved"?"Saam Ved chant":"Raag "+t.raag;
 // Only a refusal by the browser stops the player. A song that will not load is left to failed(), which tries another.
 function sound(){
@@ -575,7 +601,7 @@ function draw(){
   if(current)$("about").textContent=current.hz?"About this frequency":raagName(current);
   $("who").textContent=current?[current.season&&`, ${current.season} ritu`,current.artist&&` · ${current.artist}`,current.hz&&current.hz[0]!==current.hz[1]&&" · needs stereo headphones"].filter(Boolean).join(""):songs.some(plays)?"":"Tap Back to this moment, in the library, to hear music again.";
   drawAbout();
-  const labels={season:"ritu",raag:"raag",mood:"mood",chakra:"chakra",kind:"kind"}, and=a=>a.length<2?a.join(""):a.slice(0,-1).join(", ")+" and "+a.at(-1);
+  const labels={season:"ritu",raag:"raag",ras:"ras",mood:"mood",chakra:"chakra",kind:"kind"}, and=a=>a.length<2?a.join(""):a.slice(0,-1).join(", ")+" and "+a.at(-1);
   const notes=[], count=`${songs.length} ${frequencyChosen()?"sound":"song"}${songs.length===1?"":"s"}`, zone=!frequencyChosen()&&!offSlot&&$("time").value!=="any"&&($("time").value||!$("search").value.trim()), open=songs.filter(plays).length;
   if(open<songs.length)notes.push(open?`${open} of these can play here. The rest are listed only, until their rights are cleared.`:"None of these can play here yet, because their rights are not cleared.");
   if(!songs.length)notes.push("Tap Back to this moment to see more.");
@@ -608,7 +634,7 @@ const licenceLink=t=>t.licence&&link(t.licence+(/NC/.test(t.licence)?", non-comm
 let about;
 function drawAbout(){
   if(about===current?.id)return;
-  about=current?.id; showCard(false);
+  about=current?.id; showCard(false); drawRas();
   const facts=$("details"), card=$("card"); facts.replaceChildren(); card.replaceChildren();
   $("credits").replaceChildren();
   if(!current)return;
@@ -622,6 +648,7 @@ function drawAbout(){
   else{
     fact("Year",t.year); fact("Form",t.form);
     fact("Beats",t.form==="Alap"?"None, an alap has no fixed beat":(t.taal||[]).map(x=>BEATS[x]?`${x}, ${BEATS[x]} beats`:x).join("; "));
+    fact(rasMap.raags?.[t.raag]?.basis==="read"?"Ras, our own reading":"Ras",rasOf(t)||"No agreed ras found");
     fact("Chakra, our own match",chakraOf(t));
     fact("Tempo",t.tempo); fact("With",t.with); fact("Copyright holder",t.rights);
     fact("Licence",licenceLink(t));
@@ -642,6 +669,16 @@ function drawAbout(){
   if(!t.hz&&t.raag!=="Saam Ved"){const key=el("p","Small letters r, g, d and n are flat notes. Small m is natural Ma and M is sharp Ma.");key.className="fine";key.style.marginTop="10px";card.append(key)}
   const vadi=match?.source; card.append(sourceLine([...new Set([...d.sources,...(/^https:/.test(vadi)?[vadi]:[])])]));
 }
+// The ras of the raag being played: what it means, where it comes from, and what the oldest book says of the raag's main note.
+function drawRas(){
+  const m=!current?.hz&&rasMap.raags?.[current?.raag]; showRas(false); $("rasLine").hidden=!m; if(!m)return;
+  const names=m.ras.map(rasNamed), list=el("dl"), vadi=chakraMap.raags?.[current.raag]?.vadi, byNote=rasMap.rasas.filter(r=>r.notes.includes(vadi)).map(r=>r.name), {sanskrit,roman,meaning}=rasMap.saying;
+  $("rasName").textContent=rasOf(current)||"no agreed ras found";
+  addFacts(list,[...names.map(r=>[r.name,`${r.plain.replace(/^./,c=>c.toUpperCase())}. The feeling behind it: ${r.feeling}.`]),["How we know",[rasMap.labels[m.basis],m.note].filter(Boolean).join(" ")],
+    ["By its main note",byNote.length&&`${vadi} goes with ${byNote.join(", ").replace(/, ([^,]*)$/," and $1")}. ${rasMap.labels.notes}`]]);
+  const saying=el("p",`${sanskrit}, ${roman}: \u201c${meaning}\u201d`); saying.style.margin="0 0 12px";
+  $("rasCard").replaceChildren(el("h3",`Ras of ${raagName(current)}`),saying,list,sourceLine([...m.sources,...rasMap.sources]));
+}
 // A card opens while the cursor rests on its name, and stays open after a tap or click.
 function hoverCard(name,card,line){
   let pinned=false, closing;
@@ -661,13 +698,14 @@ function hoverCard(name,card,line){
   return show;
 }
 const showCard=hoverCard($("about"),$("card"),$("line"));
+const showRas=hoverCard($("rasName"),$("rasCard"),$("rasLine"));
 hoverCard($("hourName"),$("hourCard"),$("hourLine"));
 hoverCard($("partName"),$("partCard"),$("partLine"));
 
 // The library as columns. They need more room than the screen has, so the table moves sideways, with its own slider.
 const beatsOf=t=>t.form==="Alap"?"No fixed beat":(t.taal||[]).map(x=>BEATS[x]?`${x} (${BEATS[x]})`:x).join(", ");
 const length=t=>t.minutes?Math.max(1,Math.round(t.minutes))+" min":"";
-const COLUMNS=[["Artist",t=>t.artist],["Raag",t=>raagName(t)],["Raag time",t=>slotName(t.slot)],["Saam Ved part",t=>t.part.join(" / ")],["Ritu",t=>t.season],["Mood",t=>t.mood.join(", ")],
+const COLUMNS=[["Artist",t=>t.artist],["Raag",t=>raagName(t)],["Ras",t=>t.ras.join(", ")||"Not agreed"],["Raag time",t=>slotName(t.slot)],["Saam Ved part",t=>t.part.join(" / ")],["Ritu",t=>t.season],["Mood",t=>t.mood.join(", ")],
   ["Chakra",t=>chakraOf(t)],["Kind",t=>[...new Set(t.kind)].join(", ")],["Length",length],["Form",t=>t.form],["Beats",beatsOf],["Tempo",t=>t.tempo],["Year",t=>t.year],
   ["With",t=>t.with],["Copyright holder",t=>t.rights],["Licence",t=>licenceLink(t)],...(SITE.clearedOnly?[]:[["Public use",t=>(t.clearance||"").replace(/^./,c=>c.toUpperCase())]]),["Source",t=>t.source&&link(t.source,t.page)]];
 const SOUND_COLUMNS=[["Pitch",t=>[...new Set(t.hz)].join(" / ")+" Hz"],["Used for",t=>t.mood.join(", ")],["Length",length]];
@@ -714,6 +752,8 @@ function openWelcome(){
   if(wanted)toggle();
   $("welcomeTitle").textContent=intro.title;
   $("welcomeWords").replaceChildren(...intro.lines.map(l=>el("p",l.text))); $("welcomeWords").lang=intro.lang||"en";
+  const {sanskrit,roman,meaning}=rasMap.saying||{}, [first,second]=$("saying").children;
+  $("saying").hidden=!sanskrit; if(sanskrit){first.textContent=sanskrit;second.textContent=`${roman}: \u201c${meaning}\u201d`}
   $("welcomeStart").textContent=intro.audio?"Listen":"Start the music"; $("welcomeStart").hidden=false;
   $("welcomeSkip").hidden=!intro.audio; $("welcome").classList.remove("speaking");
   $("welcome").showModal();
@@ -806,7 +846,7 @@ const names=text=>[...new Set((text||"").replace(/\s*\([^)]*\)/g,"").split(/,|\s
   .map(n=>n.trim().replace(TITLES,"").trim()).filter(n=>n&&n!=="Not named").map(n=>SPELLING[n]||n))];
 const moods=text=>(text||"").split(",").map(m=>m.trim()).filter(Boolean).map(m=>m[0].toUpperCase()+m.slice(1));
 // Everything the page tells about a song, for the search box. The older spelling of Saam Ved finds the chants too.
-const wordsOf=t=>plain([t.title,t.artist,raagName(t),t.raag==="Saam Ved"&&"Sama Veda Samaveda",t.type,t.season||(t.hz?"":"All seasons"),t.form,t.year,chakraOf(t),t.tempo,t.with,t.rights,t.licence,t.nonCommercial&&"non-commercial",
+const wordsOf=t=>plain([t.title,t.artist,raagName(t),t.raag==="Saam Ved"&&"Sama Veda Samaveda",t.type,t.ras.map(name=>{const r=rasNamed(name);return [r.name,r.also,r.plain,"ras"].join(" ")}).join(" "),t.season||(t.hz?"":"All seasons"),t.form,t.year,chakraOf(t),t.tempo,t.with,t.rights,t.licence,t.nonCommercial&&"non-commercial",
   t.source,t.region,t.note,t.clearance,t.added,t.hz&&t.hz.map(h=>h+" Hz").join(" "),length(t),t.hz?"":slotName(t.slot),t.hz?"":PARTS.filter(p=>p.slot===t.slot).map(partText).join(" "),
   beatsOf(t),...t.kind,...t.mood].filter(Boolean).join(" "));
 function useSongs(songs){
@@ -815,9 +855,9 @@ function useSongs(songs){
   // A song has a "src" only if it may play here: a safe link, cleared rights on the public site, and a format this browser knows.
   const src=t=>safe.test(t.audio||"")&&(!SITE.clearedOnly||t.clearance==="cleared")&&(ogg||!/\.(ogg|opus)$/.test(t.audio))?t.audio:"";
   tracks=[
-    ...listed.map(t=>({...t,id:t.id||t.audio,src:src(t),slot:+t.slot,part:partsOf(+t.slot),chakra:chakraMap.raags?.[t.raag]?.chakra,mood:moods(t.mood),
+    ...listed.map(t=>({...t,id:t.id||t.audio,src:src(t),slot:+t.slot,part:partsOf(+t.slot),chakra:chakraMap.raags?.[t.raag]?.chakra,ras:rasMap.raags?.[t.raag]?.ras||[],mood:moods(t.mood),
         artists:names(t.artist),kind:[t.type,t.type==="Vedic chant"&&"Devotional",t.sargam&&"Sargam"].filter(Boolean), region:t.region||"National"})),
-    ...frequencies.map(t=>({...t,id:t.title,mood:moods(t.mood),kind:["Frequency"],part:[],artists:[],minutes:10})),
+    ...frequencies.map(t=>({...t,id:t.title,mood:moods(t.mood),kind:["Frequency"],part:[],artists:[],ras:[],minutes:10})),
   ].map(t=>({...t,words:wordsOf(t)}));
   const open=tracks.filter(t=>t.src), nc=open.filter(t=>/NC/.test(t.licence)).length;
   $("ncNote").textContent=`${open.length} of the ${listed.length} recordings listed can play here.${SITE.clearedOnly?" The others are only listed, until their rights are cleared.":""} ${nc} of the ones that play are licensed for non-commercial use only, so this site is free and carries no adverts.`;
@@ -828,8 +868,8 @@ const online=location.protocol.startsWith("http");
 async function refresh(){
   try{
     const read=async name=>{const r=await fetch(name,{cache:"no-cache"});if(!r.ok)throw new Error(r.status);return r.json()};
-    const [songs,...rest]=await Promise.all(["songs.json","raags.json","frequencies.json","chakras.json","intro.json","making.json"].map(read));
-    [raags,frequencies,chakraMap,intro,making]=rest;
+    const [songs,...rest]=await Promise.all(["songs.json","raags.json","frequencies.json","chakras.json","rasas.json","intro.json","making.json"].map(read));
+    [raags,frequencies,chakraMap,rasMap,intro,making]=rest;
     showMaking();
     useSongs(songs);
   }catch{if(!tracks.length)say("The song list did not load. Check your connection and reload the page.")}
