@@ -149,7 +149,7 @@ tbody tr.listed{cursor:default}
   .row .small{flex:1}
   #player>div{gap:6px}
   #player .mode{width:76px}
-  #raagNotes{display:none}
+  #raagNotes,#rituPoem{display:none}
   #songLine{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
   th:first-child{width:44vw;min-width:44vw;max-width:44vw}
   .later{margin-top:12px}
@@ -191,6 +191,7 @@ tbody tr.listed{cursor:default}
   <div id="partCard" class="card" role="region" aria-label="Part of the day" aria-live="off" hidden></div>
   <p id="rituLine"><span data-t>Ritu: </span><button id="rituName" class="term" aria-expanded="false" aria-controls="rituCard"></button><span id="rituDates"></span></p>
   <div id="rituCard" class="card" role="region" aria-label="Ritu (season)" aria-live="off" hidden></div>
+  <p id="rituText" hidden><span id="rituNature"></span> <span id="rituPoem"></span></p>
   <p id="raagLine" hidden><span id="raagFeel"></span> <span id="raagNotes"></span></p>
   <p id="songLine"><b id="title"></b><span id="who"></span></p>
   <p id="rasLine" hidden><span data-t>Ras: </span><button id="rasName" class="term" aria-expanded="false" aria-controls="rasCard"></button></p>
@@ -644,6 +645,7 @@ let rituShown="";
 function drawRitu(i){
   const [name]=RITUS[i]||[], r=rituMap.ritus?.[name]; if(!r||rituShown===name)return;
   rituShown=name; $("rituName").textContent=named({name,plain:RITUS[i][1]});
+  $("rituNature").textContent=tr(r.nature); $("rituPoem").textContent=tr("Kalidasa in Ritusamhara: {poem}",{poem:tr(r.poem)});
   const list=el("dl"), own=[...new Set(tracks.filter(t=>t.season===name).map(t=>t.raag))].sort();
   addFacts(list,[["Dates",`${period(i)}${ends()}${tr(rituMap.labels.dates)}`],["Lunar months",r.months],["Nature",r.nature],["Raags of this ritu here",`${each(own)||tr("None yet")}${ends()}${tr(rituMap.labels.raags)}`],
     ["In the Saam Ved",r.chant],["In Kalidasa's poem Ritusamhara",r.poem],["Festivals",r.festivals]]);
@@ -679,7 +681,7 @@ function draw(){
   $("sun").textContent=tr("Sunrise {rise}, sunset {set}.",{rise:clock(rise),set:clock(set)});
   drawHour(); drawBar();
   const season=RITUS.findIndex(r=>r[0]===ritu());
-  $("rituLine").hidden=frequencyChosen(); $("rituName").hidden=season<0;
+  $("rituLine").hidden=frequencyChosen(); $("rituName").hidden=season<0; $("rituText").hidden=frequencyChosen()||!rituMap.ritus?.[RITUS[season]?.[0]];
   $("rituDates").textContent=season<0?tr("any, chosen by you"):`, ${period(season)}${ritu()===todaysRitu()?"":tr(", chosen by you")}`;
   drawRitu(season);
   const {songs,offSlot,missing,best,dropped,waiting}=pool();
