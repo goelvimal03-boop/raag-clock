@@ -121,13 +121,14 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "id": "6684f546d2da"
+  "id": "6684f546d2da",
+  "year": "1956"
  },
  {
   "note": "",
   "slot": 0,
   "raag": "Darbari Kanada",
-  "title": "Raga Darbari: Khayal Vilambit Jhoomra - Aeri Bir Ri Ja Ko Man Chahe",
+  "title": "Raga Darbari: Khayal Vilambit Jhoomra - Aeri Bir Ri Ja Ko Man Chahe, and Tarana Ektaal",
   "artist": "Ustad Amir Khan",
   "type": "Classical",
   "mood": "Grave, majestic",
@@ -140,9 +141,10 @@
   "page": "https://archive.org/details/dni.ncaa.SNA-16-ACD",
   "added": "2026-12-26",
   "rights": "Sangeet Natak Akademi, New Delhi",
-  "form": "Khayal",
+  "form": "Khayal, Tarana",
   "taal": [
-   "Jhoomra"
+   "Jhoomra",
+   "Ektaal"
   ],
   "tempo": "Slow",
   "clearance": "not allowed",
@@ -151,13 +153,13 @@
   "id": "b77b82d02a2e"
  },
  {
-  "note": "",
-  "slot": 0,
-  "raag": "Darbari Kanada",
-  "title": "Raga Darbari: Tarana Ektaal - Ya Re Man Biya Biya",
+  "note": "Late-morning raag; some hear it as a night raag",
+  "slot": 9,
+  "raag": "Suha",
+  "title": "Raga Suha: Khayal Ektaal - Piharva More Aaye, and Tarana Teentaal",
   "artist": "Ustad Amir Khan",
   "type": "Classical",
-  "mood": "Grave, majestic",
+  "mood": "Bright",
   "season": "",
   "region": "National",
   "minutes": 13.4,
@@ -167,9 +169,10 @@
   "page": "https://archive.org/details/dni.ncaa.SNA-16-ACD",
   "added": "2026-12-26",
   "rights": "Sangeet Natak Akademi, New Delhi",
-  "form": "Tarana",
+  "form": "Khayal, Tarana",
   "taal": [
-   "Ektaal"
+   "Ektaal",
+   "Teentaal"
   ],
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
@@ -1895,7 +1898,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "id": "11a9722bdd61"
+  "id": "11a9722bdd61",
+  "year": "1956"
  },
  {
   "note": "",
@@ -2125,7 +2129,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "id": "fa9e241296a3"
+  "id": "fa9e241296a3",
+  "year": "1956"
  },
  {
   "note": "",
@@ -3183,7 +3188,10 @@
   "clearance": "doubtful",
   "clearanceNote": "An old 78 rpm record. Its copyright may have ended in India, but no release date is given and the archive asks for permission.",
   "nonCommercial": true,
-  "id": "3839a6abbc55"
+  "id": "3839a6abbc55",
+  "taal": [
+   "Teentaal"
+  ]
  },
  {
   "note": "",
@@ -3433,13 +3441,13 @@
  },
  {
   "note": "",
-  "slot": 3,
-  "raag": "Basant",
-  "title": "Raga Basant",
+  "slot": 9,
+  "raag": "Basant Mukhari",
+  "title": "Raga Basant Mukhari",
   "artist": "Pandit Radhika Mohan Moitra",
   "type": "Instrumental",
-  "mood": "Joyful",
-  "season": "Vasant",
+  "mood": "Deep, meditative",
+  "season": "",
   "region": "National",
   "minutes": 25.2,
   "plays": 761,
@@ -3452,7 +3460,12 @@
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
   "added": "2026-12-28",
-  "id": "8c6dfc34da6a"
+  "id": "8c6dfc34da6a",
+  "year": "1956",
+  "taal": [
+   "Teentaal"
+  ],
+  "tempo": "Slow, Fast"
  },
  {
   "note": "",
@@ -3726,7 +3739,10 @@
   "clearanceNote": "An old 78 rpm record. Its copyright may have ended in India, but no release date is given and the archive asks for permission.",
   "nonCommercial": true,
   "added": "2026-12-28",
-  "id": "037fcbf6634b"
+  "id": "037fcbf6634b",
+  "taal": [
+   "Teentaal"
+  ]
  },
  {
   "note": "Monsoon raag; some traditions sing it in the evening or at any hour in the rains",
@@ -4151,7 +4167,12 @@
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
   "added": "2026-12-28",
-  "id": "481e77da64d0"
+  "id": "481e77da64d0",
+  "year": "1956",
+  "taal": [
+   "Teentaal"
+  ],
+  "tempo": "Slow, Fast"
  },
  {
   "note": "",
@@ -4219,7 +4240,8 @@
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
   "added": "2026-12-28",
-  "id": "92e7cbbda9f4"
+  "id": "92e7cbbda9f4",
+  "year": "1957"
  },
  {
   "note": "",

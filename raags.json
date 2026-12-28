@@ -722,5 +722,27 @@
    "https://tanarang.com/?p=965",
    "https://darbar.org/raga/keeravani/"
   ]
+ },
+ "Basant Mukhari": {
+  "origin": "Brought into the north in the 1950s from the southern raag Vakulabharanam. Despite the name, it is not the spring raag Basant.",
+  "structure": "Goes up S r G m P d n S and comes down S n d P m G r S. Flat Re, Dha and Ni with natural Ga. Main notes Pa and Sa.",
+  "texture": "The lower half has the notes of Bhairav and the upper half those of Bhairavi.",
+  "tradition": "A morning raag, 9 am to noon.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/basant-mukhari/",
+   "https://tanarang.com/?p=727"
+  ]
+ },
+ "Suha": {
+  "origin": "One of the few daytime raags of the Kanada family, drawing on Darbari, Megh and Sarang.",
+  "structure": "Goes up S g m P n P S and comes down S n P m P g m R S. Flat Ga and Ni, with Dha usually left out. Main notes Ma and Sa.",
+  "texture": "Leans on Ma and lives mostly in the upper half, with the Kanada turn g m R S.",
+  "tradition": "A raag for 9 am to noon, though some hear it at night.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/suha/",
+   "https://oceanofragas.com/march2014.aspx"
+  ]
  }
 }
