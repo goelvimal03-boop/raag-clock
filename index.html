@@ -1064,8 +1064,9 @@ document.addEventListener("visibilitychange",checkSlot);
 
 // The separate singers and players in a line such as "Pandit A and Ustad B, Pandit C (Tabla)", without their titles.
 // The sources spell some names in more than one way, so the variants are brought together for the Artist filter.
-const TITLES=/^((Pandit|Ustad|Vidushi|Smt|Shri|Janab|Ms|Dr)\b\.?\s*)+/, SPELLING={"Ajoy Chakraborty":"Ajoy Chakrabarty","Channulal Mishra":"Chhannulal Mishra","Dattatraya Vishnu Paluskar":"Dattatreya Vishnu Paluskar",
-  "Omakarnath Thakur":"Omkarnath Thakur","Narayan Rao Vyas":"Narayanrao Vyas","R. V Jadav":"R. V Jadhav","Zohra Bai":"Johra Bai","Padmaram Meghwal":"Padma Ram Meghwal"};
+const TITLES=/^((Pandit|Padit|Ustad|Vidushi|Smt|Shri|Janab|Ms|Dr)\b\.?\s*)+/, SPELLING={"Ajoy Chakraborty":"Ajoy Chakrabarty","Channulal Mishra":"Chhannulal Mishra","Dattatraya Vishnu Paluskar":"Dattatreya Vishnu Paluskar",
+  "Omakarnath Thakur":"Omkarnath Thakur","Narayan Rao Vyas":"Narayanrao Vyas","R. V Jadav":"R. V Jadhav","Zohra Bai":"Johra Bai","Padmaram Meghwal":"Padma Ram Meghwal","Kesar Bai Kerkar":"Kesarbai Kerkar",
+  "Rajabhau Kibje":"Rajabau Kibje","Satyasheel Deshpand":"Satyasheel Deshpande","Manjari Alegaonakar":"Manjari Alegaonkar","Shruti Sadolikar Katkar":"Shruti Sadolikar Katakar"};
 const names=text=>[...new Set((text||"").replace(/\s*\([^)]*\)/g,"").split(/,|\sand\s+(?=(?:Pandit|Ustad|Vidushi|Smt|Begum|Dr)\b)|(?<=Begum),/)
   .map(n=>n.trim().replace(TITLES,"").trim()).filter(n=>n&&n!=="Not named").map(n=>SPELLING[n]||n))];
 const moods=text=>(text||"").split(",").map(m=>m.trim()).filter(Boolean).map(m=>m[0].toUpperCase()+m.slice(1));
