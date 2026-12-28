@@ -38,6 +38,8 @@ def main():
                 sys.exit(f"Nothing added. {s.get('title')} has no {', '.join(missing)}")
             if s["slot"] not in range(0, 24, 3) or not s["audio"].startswith(ALLOWED):
                 sys.exit(f"Nothing added. Check the slot and audio link of {s['title']}")
+            for field in ("raag", "title"):  # the site's spelling
+                s[field] = s[field].replace("Sama Veda", "Saam Ved")
             if song_id(s["audio"]) not in known:
                 s.setdefault("added", today)
                 s["season"] = ritu(s["raag"])
