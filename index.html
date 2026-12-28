@@ -594,7 +594,6 @@ function draw(){
 }
 // Song details and the definition card, rebuilt only when the song changes so that reading is not disturbed.
 const BEATS={Teentaal:16,Ektaal:12,Jhaptaal:10,Rupak:7,Jhoomra:14,Tilwada:16,Keherwa:8,Dadra:6,Deepchandi:14,Jat:16,Addha:16,Dhamar:14,Chautaal:12};
-const LICENCES={"CC BY 3.0":"by/3.0","CC BY-NC 4.0":"by-nc/4.0","CC BY-NC 2.5":"by-nc/2.5","CC BY-NC-ND 4.0":"by-nc-nd/4.0","CC BY 4.0":"by/4.0","CC BY-SA 4.0":"by-sa/4.0","CC BY-SA 3.0":"by-sa/3.0"};
 const el=(tag,text,...inside)=>{const e=document.createElement(tag);if(text)e.textContent=text;e.append(...inside);return e};
 const link=(text,url)=>{if(!/^https?:\/\//.test(url||""))return text;const a=el("a",text);a.href=url;a.target="_blank";a.rel="noopener";return a};
 const addFacts=(list,facts)=>{for(const [name,text] of facts)if(text)list.append(el("div","",el("dt",name),el("dd",text)))};
@@ -605,7 +604,7 @@ function sourceLine(urls){
 }
 const chakraFacts=c=>[["Place",c.place.replace(/^./,x=>x.toUpperCase())],["Petals",c.petals.toLocaleString("en")],["Element",c.element.replace(/^./,x=>x.toUpperCase())],
   ["Seed sound",c.seed],["For music, in the Sangita Ratnakara",c.musicInSangitaRatnakara]];
-const licenceLink=t=>t.licence&&link(t.licence+(/NC/.test(t.licence)?", non-commercial":""),LICENCES[t.licence]&&`https://creativecommons.org/licenses/${LICENCES[t.licence]}/`);
+const licenceLink=t=>t.licence&&link(t.licence+(/NC/.test(t.licence)?", non-commercial":""),t.licence.replace(/^CC (BY[A-Z-]*) (\d\.\d)$/,(_,kind,version)=>`https://creativecommons.org/licenses/${kind.toLowerCase()}/${version}/`));
 let about;
 function drawAbout(){
   if(about===current?.id)return;
