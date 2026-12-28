@@ -138,10 +138,12 @@
   "origin": "In Kafi thaat and the Dhanashree family. It may join two older raags, Bheem and Palas.",
   "structure": "Goes up n S g m P n S and comes down S n D P m g R S. Main notes Ma and Sa. Five notes going up, all seven coming down.",
   "texture": "Direct and full-voiced, with Ma as the resting place, and Re and Dha used as soft slides.",
-  "tradition": "A late-afternoon raag of love and longing.",
+  "tradition": "An early-afternoon raag of love and longing. Some sources place it later, 3 to 6 pm.",
   "tested": "",
   "sources": [
-   "https://ragajunglism.org/ragas/bhimpalasi/"
+   "https://ragajunglism.org/ragas/bhimpalasi/",
+   "https://tanarang.com/?p=756",
+   "https://en.wikipedia.org/wiki/Bhimpalasi"
   ]
  },
  "Bihag": {
@@ -179,7 +181,7 @@
   "origin": "Usually placed with Kafi, though other versions use a flat Dha as in Asavari, or both Dhas.",
   "structure": "Goes up S R m P n S and comes down S P D m P, R g S R n S. Main resting notes are Re and Pa. Flat Ga and Ni.",
   "texture": "Winding, and centred in the middle octave, with Ma only passing.",
-  "tradition": "A late-morning raag. The source names no single mood.",
+  "tradition": "A late-morning raag, moving between pleading and play.",
   "tested": "",
   "sources": [
    "https://ragajunglism.org/ragas/desi/"
@@ -373,7 +375,7 @@
   "origin": "An offshoot of Lalit that adds Pa. It is known mostly through Jaipur-Atrauli singers.",
   "structure": "Goes up S r G m, M D N S and comes down S N d P, m M G r S. Flat Re, both Mas and an added Pa. The Dha varies.",
   "texture": "Keeps Lalit's slide between the two Mas, with Pa as an extra rest.",
-  "tradition": "A morning raag. The source gives no agreed mood.",
+  "tradition": "A morning raag, thoughtful and solemn.",
   "tested": "",
   "sources": [
    "https://ragajunglism.org/ragas/lalit-pancham/"
@@ -403,7 +405,7 @@
   "origin": "Made by Ravi Shankar in 1945 by joining Nat below with Bhairav above.",
   "structure": "Goes up S R G m P d N S and comes down S N d P m G R S. Natural Re with a very low flat Dha.",
   "texture": "Winding phrases in the middle octave that settle through Ga, Ma and Re.",
-  "tradition": "Morning. The source gives no agreed mood; the natural Re makes it brighter than Bhairav.",
+  "tradition": "Morning. The natural Re makes it brighter than Bhairav.",
   "tested": "",
   "sources": [
    "https://ragajunglism.org/ragas/nat-bhairav/"
@@ -596,7 +598,7 @@
   "origin": "A Kanada raag close to Suha, and sometimes sung together with it.",
   "structure": "Goes up S R m g m, P N S and comes down S n D n P, m P, g m R S. Both Nis. Dha is optional and Pa is the main rest.",
   "texture": "Mixes Kanada turns with straighter runs like Sarang.",
-  "tradition": "Late morning to afternoon. The source gives no agreed mood.",
+  "tradition": "Late morning to afternoon. Bright, yet dignified.",
   "tested": "",
   "sources": [
    "https://ragajunglism.org/ragas/sughrai/"
@@ -719,6 +721,28 @@
    "https://ragajunglism.org/ragas/kirwani/",
    "https://tanarang.com/?p=965",
    "https://darbar.org/raga/keeravani/"
+  ]
+ },
+ "Basant Mukhari": {
+  "origin": "Brought into the north in the 1950s from the southern raag Vakulabharanam. Despite the name, it is not the spring raag Basant.",
+  "structure": "Goes up S r G m P d n S and comes down S n d P m G r S. Flat Re, Dha and Ni with natural Ga. Main notes Pa and Sa.",
+  "texture": "The lower half has the notes of Bhairav and the upper half those of Bhairavi.",
+  "tradition": "A morning raag, 9 am to noon.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/basant-mukhari/",
+   "https://tanarang.com/?p=727"
+  ]
+ },
+ "Suha": {
+  "origin": "One of the few daytime raags of the Kanada family, drawing on Darbari, Megh and Sarang.",
+  "structure": "Goes up S g m P n P S and comes down S n P m P g m R S. Flat Ga and Ni, with Dha usually left out. Main notes Ma and Sa.",
+  "texture": "Leans on Ma and lives mostly in the upper half, with the Kanada turn g m R S.",
+  "tradition": "A raag for 9 am to noon, though some hear it at night.",
+  "tested": "",
+  "sources": [
+   "https://ragajunglism.org/ragas/suha/",
+   "https://oceanofragas.com/march2014.aspx"
   ]
  }
 }

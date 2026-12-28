@@ -1,0 +1,54 @@
+{
+ "labels": {
+  "dates": "These dates follow the sun. The lunar months begin some weeks later and shift from year to year.",
+  "raags": "Raags with no season in our sources may be sung in every ritu."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ritu_(season)",
+  "https://sacred-texts.com/hin/sha/sha18.htm",
+  "https://sacred-texts.com/hin/sbe01/sbe01039.htm"
+ ],
+ "ritus": {
+  "Vasant": {
+   "months": "Chaitra and Vaishakh",
+   "nature": "Mild days, blossom and the spring harvest.",
+   "festivals": "Ugadi and Baisakhi",
+   "poem": "Spring comes as a soldier with Love's bow. Its string is made of bees and its arrows are mango blossoms.",
+   "chant": "Chandogya Upanishad 2.5 makes this season the Himkara, the opening hum, of the chant of the year."
+  },
+  "Grishma": {
+   "months": "Jyeshtha and Ashadh",
+   "nature": "Great heat and the longest days of the year.",
+   "festivals": "Rath Yatra and Guru Purnima",
+   "poem": "Heat pours from the sky and the pools shrink to mud. The nights pass with songs, lutes and fans.",
+   "chant": "Chandogya Upanishad 2.5 makes this season the Prastava, the opening, of the chant of the year."
+  },
+  "Varsha": {
+   "months": "Shravan and Bhadrapad",
+   "nature": "Heavy rain and humid air.",
+   "festivals": "Raksha Bandhan, Janmashtami and Ganesh Chaturthi",
+   "poem": "The rains arrive like a king riding a cloud for an elephant, with thunder for drums. They pierce the hearts of lovers who are apart.",
+   "chant": "Chandogya Upanishad 2.5 makes this season the Udgitha, the main song, of the chant of the year."
+  },
+  "Sharad": {
+   "months": "Ashwin and Kartik",
+   "nature": "Mild days after the rains, and the first autumn harvest.",
+   "festivals": "Navaratri, Vijayadashami and Diwali",
+   "poem": "Autumn is a fair maiden with rice stems in her hair. The moon is her smiling face and the stars are her crown.",
+   "chant": "Chandogya Upanishad 2.5 makes this season the Pratihara, the response, of the chant of the year."
+  },
+  "Hemant": {
+   "months": "Margashirsha and Paush",
+   "nature": "The air turns cold, and the days shorten towards the winter solstice.",
+   "poem": "The lilies droop and the vines turn pale, like women who are lonely in love. Villages bring in the harvest.",
+   "chant": "Chandogya Upanishad 2.5 counts five seasons and makes winter the Nidhana, the ending of the chant. It does not divide winter into Hemant and Shishir."
+  },
+  "Shishir": {
+   "months": "Magh and Phalgun",
+   "nature": "The cold months. The season begins at the winter solstice, and the days grow longer.",
+   "festivals": "Maha Shivaratri",
+   "poem": "A time of fires, warm clothes and closed windows, when lovers stay close.",
+   "chant": "Chandogya Upanishad 2.5 counts five seasons and makes winter the Nidhana, the ending of the chant. It does not divide winter into Hemant and Shishir."
+  }
+ }
+}

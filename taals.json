@@ -1,0 +1,307 @@
+{
+ "labels": {
+  "taal": "A cycle of beats that comes round again and again. Each beat is a matra, and the first beat, sam, is where everyone meets.",
+  "laya": "The speed of the beat: vilambit is slow, madhya is medium and drut is fast.",
+  "none": "An alap or jod unfolds the raag before the taal begins, and a Saam Ved chant follows its verse. None of them has a taal."
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tala_(music)"
+ ],
+ "laya": {
+  "Slow": "vilambit",
+  "Medium": "madhya",
+  "Fast": "drut"
+ },
+ "taals": [
+  {
+   "name": "Teentaal",
+   "also": "Tintal Teental Trital",
+   "beats": 16,
+   "division": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "claps": [
+    1,
+    5,
+    13
+   ],
+   "waves": [
+    9
+   ],
+   "about": "Four equal parts.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tala_(music)",
+    "https://ragajunglism.org/ragas/talas"
+   ]
+  },
+  {
+   "name": "Tilwada",
+   "also": "Tilwara",
+   "beats": 16,
+   "division": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "claps": [
+    1,
+    5,
+    13
+   ],
+   "waves": [
+    9
+   ],
+   "about": "The same count as Teentaal, with different drum strokes.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tala_(music)",
+    "https://ragajunglism.org/ragas/talas"
+   ]
+  },
+  {
+   "name": "Ektaal",
+   "also": "Ektal",
+   "beats": 12,
+   "division": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "claps": [
+    1,
+    5,
+    9,
+    11
+   ],
+   "waves": [
+    3,
+    7
+   ],
+   "about": "Six short pairs.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tala_(music)",
+    "https://ragajunglism.org/ragas/talas"
+   ]
+  },
+  {
+   "name": "Jhaptaal",
+   "also": "Jhaptal",
+   "beats": 10,
+   "division": [
+    2,
+    3,
+    2,
+    3
+   ],
+   "claps": [
+    1,
+    3,
+    8
+   ],
+   "waves": [
+    6
+   ],
+   "about": "Short and long parts take turns.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tala_(music)",
+    "https://ragajunglism.org/ragas/talas"
+   ]
+  },
+  {
+   "name": "Rupak",
+   "also": "Roopak",
+   "beats": 7,
+   "division": [
+    3,
+    2,
+    2
+   ],
+   "claps": [
+    4,
+    6
+   ],
+   "waves": [
+    1
+   ],
+   "about": "Unusual, because its first beat is a wave and not a clap.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tala_(music)",
+    "https://ragajunglism.org/ragas/talas"
+   ]
+  },
+  {
+   "name": "Jhoomra",
+   "also": "Jhumra",
+   "beats": 14,
+   "division": [
+    3,
+    4,
+    3,
+    4
+   ],
+   "claps": [
+    1,
+    4,
+    11
+   ],
+   "waves": [
+    8
+   ],
+   "about": "Uneven parts of three and four.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tala_(music)",
+    "https://ragajunglism.org/ragas/talas"
+   ]
+  },
+  {
+   "name": "Deepchandi",
+   "also": "Dipchandi",
+   "beats": 14,
+   "division": [
+    3,
+    4,
+    3,
+    4
+   ],
+   "claps": [],
+   "waves": [],
+   "about": "Heard in thumri and in songs for Holi. A form with 16 beats exists too.",
+   "sources": [
+    "https://www.sahapedia.org/sites/default/files/The%20Concept%20of%20Tala%20in%20Semi-Classical%20Music.pdf",
+    "https://ragajunglism.org/ragas/talas"
+   ]
+  },
+  {
+   "name": "Jat",
+   "also": "Jat",
+   "beats": 16,
+   "division": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "claps": [],
+   "waves": [],
+   "about": "Very common in thumri today. Some older books count it as 14.",
+   "sources": [
+    "https://www.sahapedia.org/sites/default/files/The%20Concept%20of%20Tala%20in%20Semi-Classical%20Music.pdf"
+   ]
+  },
+  {
+   "name": "Addha",
+   "also": "Adha",
+   "beats": 16,
+   "division": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "claps": [],
+   "waves": [],
+   "about": "A swinging relative of Teentaal. The name is also used for a form with 8 beats.",
+   "sources": [
+    "https://www.sahapedia.org/sites/default/files/The%20Concept%20of%20Tala%20in%20Semi-Classical%20Music.pdf"
+   ]
+  },
+  {
+   "name": "Dadra",
+   "also": "Dadra",
+   "beats": 6,
+   "division": [
+    3,
+    3
+   ],
+   "claps": [
+    1
+   ],
+   "waves": [
+    4
+   ],
+   "about": "Grew from folk song and is light on its feet.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tala_(music)",
+    "https://www.sahapedia.org/sites/default/files/The%20Concept%20of%20Tala%20in%20Semi-Classical%20Music.pdf"
+   ]
+  },
+  {
+   "name": "Keherwa",
+   "also": "Kaharva Kaherva",
+   "beats": 8,
+   "division": [
+    4,
+    4
+   ],
+   "claps": [
+    1
+   ],
+   "waves": [
+    5
+   ],
+   "about": "The most common eight-beat taal of North Indian folk music.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tala_(music)",
+    "https://www.sahapedia.org/sites/default/files/The%20Concept%20of%20Tala%20in%20Semi-Classical%20Music.pdf"
+   ]
+  },
+  {
+   "name": "Dhamar",
+   "also": "Dhamar",
+   "beats": 14,
+   "division": [
+    5,
+    2,
+    3,
+    4
+   ],
+   "claps": [
+    1,
+    6,
+    11
+   ],
+   "waves": [
+    8
+   ],
+   "about": "A taal of dhrupad.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tala_(music)",
+    "https://ragajunglism.org/ragas/talas"
+   ]
+  },
+  {
+   "name": "Chautaal",
+   "also": "Chautal",
+   "beats": 12,
+   "division": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "claps": [
+    1,
+    5,
+    9,
+    11
+   ],
+   "waves": [
+    3,
+    7
+   ],
+   "about": "A taal of dhrupad, with the same count as Ektaal.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tala_(music)",
+    "https://ragajunglism.org/ragas/talas"
+   ]
+  }
+ ]
+}

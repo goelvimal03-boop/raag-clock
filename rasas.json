@@ -1,0 +1,866 @@
+{
+ "saying": {
+  "sanskrit": "रञ्जयति इति रागः",
+  "roman": "Ranjayati iti raagah",
+  "meaning": "That which colours the mind is a raag."
+ },
+ "labels": {
+  "named": "Named by the source.",
+  "read": "The source describes the feeling. The ras is our own reading of it.",
+  "none": "Our sources give no agreed ras for this raag.",
+  "list": "The Natyashastra names eight rasas. Shant was added later, and Bhakti later still.",
+  "notes": "Natyashastra, chapter 29, ties single notes to ras. It is older than today's raags, so using it here is our own step, and it often differs from how the raag is felt.",
+  "shared": "Musicians do not agree on one ras here. The moods and the reason were shared by Vimal Goel. Sorting them under these rasas is our own step.",
+  "artist": "Ras is not locked in the scale. It lives in how the artist shapes the music: Kalingada has the notes of Bhairav, yet it sounds light."
+ },
+ "sources": [
+  "https://vishvasa.github.io/kAvyam/laxaNam/kalAvisheShaH/nATyam/nATya-shAstram/manamohanAnuvAdaH/29",
+  "https://en.wikipedia.org/wiki/Navaras"
+ ],
+ "rasas": [
+  {
+   "name": "Shringar",
+   "also": "Shringara",
+   "plain": "love",
+   "feeling": "love, both in union and in separation",
+   "moods": [
+    "Romantic",
+    "Longing",
+    "Yearning",
+    "Tender",
+    "Sweet"
+   ],
+   "notes": [
+    "Ma",
+    "Pa"
+   ]
+  },
+  {
+   "name": "Hasya",
+   "also": "Hasya",
+   "plain": "joy and laughter",
+   "feeling": "mirth",
+   "moods": [
+    "Joyful",
+    "Playful",
+    "Bright",
+    "Light"
+   ],
+   "notes": [
+    "Ma",
+    "Pa"
+   ]
+  },
+  {
+   "name": "Karun",
+   "also": "Karuna",
+   "plain": "sorrow and compassion",
+   "feeling": "grief",
+   "moods": [],
+   "notes": [
+    "Ga",
+    "Ni"
+   ]
+  },
+  {
+   "name": "Raudra",
+   "also": "Raudra",
+   "plain": "fury",
+   "feeling": "anger",
+   "moods": [],
+   "notes": [
+    "Sa",
+    "Re"
+   ]
+  },
+  {
+   "name": "Veer",
+   "also": "Veera Vira",
+   "plain": "courage",
+   "feeling": "energy and resolve",
+   "moods": [
+    "Heroic",
+    "Spirited",
+    "Majestic"
+   ],
+   "notes": [
+    "Sa",
+    "Re"
+   ]
+  },
+  {
+   "name": "Bhayanak",
+   "also": "Bhayanaka",
+   "plain": "fear",
+   "feeling": "dread",
+   "moods": [],
+   "notes": [
+    "Dha"
+   ]
+  },
+  {
+   "name": "Bibhatsa",
+   "also": "Vibhatsa Bibhatsa",
+   "plain": "disgust",
+   "feeling": "aversion",
+   "moods": [],
+   "notes": [
+    "Dha"
+   ]
+  },
+  {
+   "name": "Adbhut",
+   "also": "Adbhuta",
+   "plain": "wonder",
+   "feeling": "amazement",
+   "moods": [],
+   "notes": [
+    "Sa",
+    "Re"
+   ]
+  },
+  {
+   "name": "Shant",
+   "also": "Shanta",
+   "plain": "peace",
+   "feeling": "calm",
+   "moods": [
+    "Calm",
+    "Serene",
+    "Meditative",
+    "Deep",
+    "Introspective",
+    "Relaxed",
+    "Serious",
+    "Grave"
+   ],
+   "notes": []
+  },
+  {
+   "name": "Bhakti",
+   "also": "Bhakti",
+   "plain": "devotion",
+   "feeling": "love of the divine",
+   "moods": [
+    "Devotional",
+    "Prayerful"
+   ],
+   "notes": []
+  }
+ ],
+ "raags": {
+  "Bhairavi": {
+   "ras": [
+    "Bhakti",
+    "Shringar"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/bhairavi/",
+    "https://tanarang.com/raag-bhairavi/"
+   ],
+   "note": "It is said to hold many moods."
+  },
+  "Malkauns": {
+   "ras": [
+    "Shant",
+    "Veer"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/malkauns/",
+    "https://tanarang.com/wordpress/raag-malkauns/",
+    "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
+   ],
+   "note": "One source feels a severe calm; old paintings show a heroic lord."
+  },
+  "Darbari Kanada": {
+   "ras": [
+    "Shant"
+   ],
+   "basis": "named",
+   "sources": [
+    "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol2"
+   ]
+  },
+  "Lalit": {
+   "ras": [
+    "Bhakti",
+    "Karun"
+   ],
+   "basis": "named",
+   "sources": [
+    "https://tanarang.com/wordpress/raag-lalit/"
+   ]
+  },
+  "Todi": {
+   "ras": [
+    "Bhakti",
+    "Karun"
+   ],
+   "basis": "named",
+   "sources": [
+    "https://tanarang.com/wordpress/raag-todi/"
+   ]
+  },
+  "Sohni": {
+   "ras": [
+    "Shringar"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/sohini/"
+   ]
+  },
+  "Bibhas": {
+   "ras": [
+    "Bhakti"
+   ],
+   "basis": "named",
+   "sources": [
+    "https://tanarang.com/wordpress/raag-vibhas/"
+   ]
+  },
+  "Bilaskhani Todi": {
+   "ras": [
+    "Karun",
+    "Bhakti"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/bilaskhani-todi/"
+   ]
+  },
+  "Madhuvanti": {
+   "ras": [
+    "Shringar"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/madhuvanti/"
+   ]
+  },
+  "Pilu": {
+   "ras": [
+    "Karun"
+   ],
+   "basis": "named",
+   "sources": [
+    "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol3",
+    "https://ragajunglism.org/ragas/pilu/"
+   ],
+   "note": "Other writers hear more love songs in it."
+  },
+  "Brindabani Sarang": {
+   "ras": [
+    "Shringar",
+    "Veer"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Brindavani_Sarang"
+   ]
+  },
+  "Gaud Sarang": {
+   "ras": [
+    "Shringar"
+   ],
+   "basis": "named",
+   "sources": [
+    "https://tanarang.com/raag-gaud-sarang/"
+   ]
+  },
+  "Multani": {
+   "ras": [
+    "Shringar",
+    "Karun"
+   ],
+   "basis": "named",
+   "sources": [
+    "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol3",
+    "https://tanarang.com/wordpress/raag-multani/"
+   ],
+   "note": "Another source calls it heavy and suited to devotion."
+  },
+  "Bhimpalasi": {
+   "ras": [
+    "Shringar",
+    "Shant"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/bhimpalasi/",
+    "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
+   ]
+  },
+  "Bihag": {
+   "ras": [
+    "Shringar"
+   ],
+   "basis": "named",
+   "sources": [
+    "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol1",
+    "https://tanarang.com/wordpress/raag-bihag/"
+   ],
+   "note": "A second source agrees."
+  },
+  "Khamaj": {
+   "ras": [
+    "Shringar"
+   ],
+   "basis": "named",
+   "sources": [
+    "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol3"
+   ]
+  },
+  "Tilak Kamod": {
+   "ras": [
+    "Shringar",
+    "Karun",
+    "Bhakti"
+   ],
+   "basis": "named",
+   "sources": [
+    "https://tanarang.com/raag-tilak-kamod/"
+   ]
+  },
+  "Desi": {
+   "ras": [
+    "Karun",
+    "Shringar"
+   ],
+   "basis": "shared",
+   "sources": [],
+   "note": "Its restless, zigzag phrases move between pleading and play. Heard as wistful, quietly longing, with a rustic charm."
+  },
+  "Bahar": {
+   "ras": [
+    "Shringar",
+    "Bhakti"
+   ],
+   "basis": "named",
+   "sources": [
+    "https://tanarang.com/raag-bahar/"
+   ]
+  },
+  "Bhatiyar": {
+   "ras": [
+    "Karun",
+    "Adbhut"
+   ],
+   "basis": "shared",
+   "sources": [],
+   "note": "It joins the unease of Marwa to the brightness of dawn. Heard as strange expectancy, a bittersweet dawn, gentle melancholy."
+  },
+  "Ahir Bhairav": {
+   "ras": [
+    "Bhakti"
+   ],
+   "basis": "named",
+   "sources": [
+    "https://tanarang.com/wordpress/raag-aheer-bhairav/"
+   ]
+  },
+  "Bhairav": {
+   "ras": [
+    "Bhakti",
+    "Shant"
+   ],
+   "basis": "named",
+   "sources": [
+    "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol1"
+   ]
+  },
+  "Jaunpuri": {
+   "ras": [
+    "Bhakti",
+    "Shringar"
+   ],
+   "basis": "named",
+   "sources": [
+    "https://tanarang.com/raag-jaunpuri/"
+   ]
+  },
+  "Shuddh Sarang": {
+   "ras": [
+    "Shringar"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/shuddha-sarang/"
+   ]
+  },
+  "Yaman": {
+   "ras": [
+    "Shant"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/yaman/"
+   ],
+   "note": "It has room for almost any feeling."
+  },
+  "Shree": {
+   "ras": [
+    "Bhakti",
+    "Veer"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/shree/",
+    "https://tanarang.com/raag-shree/"
+   ],
+   "note": "One source calls it deeply devotional and a little anxious; musicians call it warlike."
+  },
+  "Purvi": {
+   "ras": [
+    "Karun"
+   ],
+   "basis": "named",
+   "sources": [
+    "https://tanarang.com/wordpress/raag-poorvi/"
+   ]
+  },
+  "Kedar": {
+   "ras": [
+    "Bhakti",
+    "Shant"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/kedar/"
+   ]
+  },
+  "Hameer": {
+   "ras": [
+    "Veer"
+   ],
+   "basis": "named",
+   "sources": [
+    "https://tanarang.com/wordpress/raag-hameer/"
+   ]
+  },
+  "Hamsadhwani": {
+   "ras": [
+    "Hasya"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/hansadhwani/"
+   ]
+  },
+  "Yaman Kalyan": {
+   "ras": [
+    "Shant",
+    "Shringar"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/yaman-kalyan/"
+   ]
+  },
+  "Jog": {
+   "ras": [
+    "Shringar",
+    "Karun"
+   ],
+   "basis": "shared",
+   "sources": [],
+   "note": "Its two Gas, natural and flat, pull the feeling two ways. Heard as passionate and raw, now joyous, now aching with separation."
+  },
+  "Kafi": {
+   "ras": [
+    "Shringar"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/kafi/"
+   ]
+  },
+  "Durga": {
+   "ras": [
+    "Veer"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/durga/",
+    "https://tanarang.com/wordpress/raag-durga/"
+   ],
+   "note": "Another source finds it simply soothing."
+  },
+  "Miyan Malhar": {
+   "ras": [
+    "Adbhut",
+    "Shringar"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/miyan-ki-malhar/"
+   ]
+  },
+  "Kaunsi Kanada": {
+   "ras": [
+    "Shant",
+    "Veer"
+   ],
+   "basis": "shared",
+   "sources": [],
+   "note": "It joins the deep, heroic stillness of Malkauns to the brooding weight of Darbari. Heard as inward, noble and mysterious."
+  },
+  "Lalit Pancham": {
+   "ras": [
+    "Shant",
+    "Bhakti"
+   ],
+   "basis": "shared",
+   "sources": [],
+   "note": "The added Pa steadies the hanging tension of Lalit. Heard as thoughtful, solemn and quietly devotional."
+  },
+  "Jogiya": {
+   "ras": [
+    "Karun"
+   ],
+   "basis": "named",
+   "sources": [
+    "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol2",
+    "https://tanarang.com/wordpress/raag-jogiya/"
+   ],
+   "note": "The source says shoka, grief, the feeling behind Karun. Another hears devotion and detachment."
+  },
+  "Bairagi": {
+   "ras": [
+    "Bhakti",
+    "Shant"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/bairagi/",
+    "https://tanarang.com/wordpress/raag-bairagi/"
+   ]
+  },
+  "Nat Bhairav": {
+   "ras": [
+    "Veer",
+    "Shant",
+    "Bhakti"
+   ],
+   "basis": "shared",
+   "sources": [],
+   "note": "It begins with the energy of Nat and settles into the solemn dawn of Bhairav. Heard as heroic, then peaceful and devotional."
+  },
+  "Asavari": {
+   "ras": [
+    "Shant",
+    "Karun"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/asavari/",
+    "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
+   ]
+  },
+  "Dhani": {
+   "ras": [
+    "Hasya"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/dhani/"
+   ]
+  },
+  "Puriya Dhanashri": {
+   "ras": [
+    "Shringar",
+    "Karun",
+    "Bhakti"
+   ],
+   "basis": "shared",
+   "sources": [
+    "https://tanarang.com/wordpress/raag-puriya-dhanashree/"
+   ],
+   "note": "It belongs to sunset, neither day nor night. Heard as intense longing, twilight mystery, deep devotion and quiet restlessness. Another source hears compassion."
+  },
+  "Marwa": {
+   "ras": [
+    "Shant",
+    "Veer"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/marwa/",
+    "https://tanarang.com/wordpress/raag-marwa/",
+    "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
+   ],
+   "note": "One source feels letting go of the world; others also hear courage."
+  },
+  "Bhoopali": {
+   "ras": [
+    "Shant"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/bhupali/",
+    "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
+   ]
+  },
+  "Chhayanat": {
+   "ras": [
+    "Veer"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/chayanat/",
+    "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
+   ],
+   "note": "Another source calls it sweet and moving."
+  },
+  "Desh": {
+   "ras": [
+    "Shringar"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/desh/"
+   ]
+  },
+  "Maru Bihag": {
+   "ras": [
+    "Shringar"
+   ],
+   "basis": "named",
+   "sources": [
+    "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol3"
+   ]
+  },
+  "Adana": {
+   "ras": [
+    "Veer"
+   ],
+   "basis": "named",
+   "sources": [
+    "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol1"
+   ]
+  },
+  "Basant": {
+   "ras": [
+    "Shringar"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/basant/",
+    "https://tanarang.com/wordpress/raag-basant/"
+   ],
+   "note": "One source says love and separation are common in its songs."
+  },
+  "Gaud Malhar": {
+   "ras": [
+    "Shringar"
+   ],
+   "basis": "named",
+   "sources": [
+    "https://tanarang.com/wordpress/raag-gaud-malhar/"
+   ],
+   "note": "The source means the love of those who are apart."
+  },
+  "Hindol": {
+   "ras": [
+    "Shringar"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/hindol/",
+    "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
+   ]
+  },
+  "Jaijaiwanti": {
+   "ras": [
+    "Shringar"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/jaijaiwanti/"
+   ]
+  },
+  "Kalingada": {
+   "ras": [
+    "Hasya",
+    "Shringar"
+   ],
+   "basis": "shared",
+   "sources": [],
+   "note": "It has the notes of Bhairav without its slow, grave swing. Heard as playful, light-hearted, folk-like, at times romantic."
+  },
+  "Megh Malhar": {
+   "ras": [
+    "Veer"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/megh/",
+    "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
+   ]
+  },
+  "Paraj": {
+   "ras": [
+    "Bhakti",
+    "Shringar"
+   ],
+   "basis": "named",
+   "sources": [
+    "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol3"
+   ]
+  },
+  "Rageshri": {
+   "ras": [
+    "Shringar"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/rageshri/",
+    "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
+   ]
+  },
+  "Shankara": {
+   "ras": [
+    "Veer",
+    "Raudra"
+   ],
+   "basis": "named",
+   "sources": [
+    "https://tanarang.com/raag-shankara/"
+   ],
+   "note": "The source names Veer and ties the raag to Shiva's fierce dance."
+  },
+  "Sughrai": {
+   "ras": [
+    "Hasya",
+    "Shant"
+   ],
+   "basis": "shared",
+   "sources": [],
+   "note": "It sings a grave Kanada phrase in a bright, daytime way. Heard as bright yet dignified, pleasant, at times nostalgic."
+  },
+  "Tilang": {
+   "ras": [
+    "Shringar"
+   ],
+   "basis": "shared",
+   "sources": [],
+   "note": "Its light build leaves singers of thumri and ghazal free to colour it. Heard as flirtatious, romantic, breezy or softly heartbroken."
+  },
+  "Deshkar": {
+   "ras": [
+    "Veer"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/deshkar/"
+   ]
+  },
+  "Patdeep": {
+   "ras": [
+    "Shringar",
+    "Karun"
+   ],
+   "basis": "shared",
+   "sources": [],
+   "note": "Its flat Ga against natural Ni pulls toward both hope and sadness. Heard as bittersweet longing, solitude and gentle romance."
+  },
+  "Puriya Kalyan": {
+   "ras": [
+    "Bhakti",
+    "Shant"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/puriya-kalyan/"
+   ]
+  },
+  "Shuddh Kalyan": {
+   "ras": [
+    "Shant"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/shuddha-kalyan/"
+   ]
+  },
+  "Jhinjhoti": {
+   "ras": [
+    "Shringar"
+   ],
+   "basis": "named",
+   "sources": [
+    "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol2"
+   ]
+  },
+  "Saam Ved": {
+   "ras": [
+    "Bhakti"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://www.sacred-texts.com/hin/sbe01/sbe01043.htm"
+   ],
+   "note": "A chant for worship, not a raag."
+  },
+  "Bhupali Todi": {
+   "ras": [
+    "Bhakti"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/bhupali-todi/"
+   ]
+  },
+  "Ramdasi Malhar": {
+   "ras": [
+    "Shant"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://darbar.org/raga/raamdaasi-malhaar/"
+   ]
+  },
+  "Bageshri": {
+   "ras": [
+    "Shringar",
+    "Karun"
+   ],
+   "basis": "named",
+   "sources": [
+    "https://tanarang.com/wordpress/raag-bageshree/"
+   ],
+   "note": "The source means the love of those who are apart, and its pathos."
+  },
+  "Kirwani": {
+   "ras": [
+    "Shringar",
+    "Karun"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://ragajunglism.org/ragas/kirwani/"
+   ],
+   "note": "In the south it is also linked with courage and devotion."
+  },
+  "Basant Mukhari": {
+   "ras": [
+    "Bhakti",
+    "Karun"
+   ],
+   "basis": "shared",
+   "sources": [],
+   "note": "It is a young raag that joins the solemn dawn of Bhairav to the softer, more plaintive Bhairavi, so no old text fixes its ras. Heard as tender, reflective and devotional, with a wistful morning sadness."
+  },
+  "Suha": {
+   "ras": [
+    "Shant",
+    "Karun"
+   ],
+   "basis": "shared",
+   "sources": [],
+   "note": "It is one of the subtle daytime Kanadas, whose mood depends on how each gharana phrases them. Heard as calm, dignified and inward, lighter than midnight Darbari, with a touch of longing."
+  }
+ }
+}

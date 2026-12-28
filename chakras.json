@@ -2,7 +2,9 @@
  "labels": {
   "filter": "Our own match: the raag's main note (vadi), read off a modern note-to-chakra chart. Not from an old text.",
   "hour": "The Garuda Purana shares a day's 21,600 breaths among the chakras. Turning them into clock hours from sunrise is our own step.",
-  "crown": "No raag here has Ni as its main note, so the crown has no raags."
+  "crown": "No raag here has Ni as its main note, so the crown has no raags.",
+  "letters": "The letters and seed sounds are yogic tradition. They come from the Shat-Chakra-Nirupana by Purnananda (Bengal, 1577), translated in The Serpent Power. Swami Narayanananda's The Primal Power in Man or The Kundalini Shakti (Rishikesh, 1950), pages 34 to 36, gives the same ones and says that a letter uttered rightly strikes its own chakra. We know of no test of this.",
+  "noLetters": "None of its own. By tradition all the sounds rest here together."
  },
  "chakras": [
   {
@@ -12,6 +14,8 @@
    "petals": 4,
    "element": "earth",
    "seed": "Lam",
+   "seedLetter": "लं",
+   "letters": "व श ष स",
    "swaraModern": "Sa",
    "breaths": 600,
    "minutesAfterSunrise": [
@@ -32,6 +36,8 @@
    "petals": 6,
    "element": "water",
    "seed": "Vam",
+   "seedLetter": "वं",
+   "letters": "ब भ म य र ल",
    "swaraModern": "Re",
    "breaths": 6000,
    "minutesAfterSunrise": [
@@ -52,6 +58,8 @@
    "petals": 10,
    "element": "fire",
    "seed": "Ram",
+   "seedLetter": "रं",
+   "letters": "ड ढ ण त थ द ध न प फ",
    "swaraModern": "Ga",
    "breaths": 6000,
    "minutesAfterSunrise": [
@@ -72,6 +80,8 @@
    "petals": 12,
    "element": "air",
    "seed": "Yam",
+   "seedLetter": "यं",
+   "letters": "क ख ग घ ङ च छ ज झ ञ ट ठ",
    "swaraModern": "Ma",
    "breaths": 6000,
    "minutesAfterSunrise": [
@@ -92,6 +102,8 @@
    "petals": 16,
    "element": "space",
    "seed": "Ham",
+   "seedLetter": "हं",
+   "letters": "अ आ इ ई उ ऊ ऋ ॠ ऌ ॡ ए ऐ ओ औ अं अः",
    "swaraModern": "Pa",
    "breaths": 1000,
    "minutesAfterSunrise": [
@@ -111,7 +123,9 @@
    "place": "between the eyebrows",
    "petals": 2,
    "element": "mind",
-   "seed": "",
+   "seed": "Om",
+   "seedLetter": "ॐ",
+   "letters": "ह क्ष",
    "swaraModern": "Dha",
    "breaths": 1000,
    "minutesAfterSunrise": [
@@ -132,6 +146,8 @@
    "petals": 1000,
    "element": "",
    "seed": "",
+   "seedLetter": "",
+   "letters": "",
    "swaraModern": "Ni",
    "breaths": 1000,
    "minutesAfterSunrise": [
@@ -475,6 +491,16 @@
    "vadi": "Pa",
    "chakra": "Vishuddha",
    "source": "https://tanarang.com/?p=965"
+  },
+  "Basant Mukhari": {
+   "vadi": "Pa",
+   "chakra": "Vishuddha",
+   "source": "https://tanarang.com/?p=727"
+  },
+  "Suha": {
+   "vadi": "Ma",
+   "chakra": "Anahata",
+   "source": "https://oceanofragas.com/march2014.aspx"
   }
  },
  "noVadiFound": [
