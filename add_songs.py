@@ -7,7 +7,7 @@ as "season". A song may carry its own "ras" with a "rasSign" (see README.md); th
 songs.json is public, so it carries the audio link only of songs that are cleared for public use. The link of any other song
 goes in the links file, which is kept outside this repository, and songs.json keeps an "id" for it instead.
 """
-import argparse, datetime, hashlib, json, pathlib, sys
+import argparse, datetime, hashlib, json, pathlib, re, sys
 
 from ritu import ritu
 
@@ -40,6 +40,35 @@ def check_ras(s, rasas, hindi):
     if sign == "tempo" and any(n not in rasas["raags"][s["raag"]]["ras"] for n in names):
         return "tempo only chooses among the rasas the raag already has"
     return ""
+
+
+def people(text):
+    """The separate singers and players in a line of the source, without their titles, as index.html reads them."""
+    text = re.sub(r"\s*\([^)]*\)", "", text or "")
+    parts = re.split(r",|\sand\s+(?=(?:Pandit|Ustad|Vidushi|Smt|Begum|Dr)\b)", text)
+    return [n for n in (re.sub(r"^((Pandit|Padit|Ustad|Vidushi|Smt|Shri|Janab|Ms|Dr)\b\.?\s*)+", "", p.strip()).strip() for p in parts) if n and n != "Not named"]
+
+
+def in_hindi(title, words):
+    """The song's title in Devanagari, from title_words.json, and the words that file does not have."""
+    known = sorted(words, key=len, reverse=True)
+    low = {k.lower(): v for k, v in words.items()}
+    out = re.sub(r"(?<![A-Za-z])(" + "|".join(map(re.escape, known)) + r")(?![A-Za-z])", lambda m: low[m[0].lower()], title, flags=re.I)
+    return re.sub(r"\s+,", ",", out), re.findall(r"[A-Za-z]+", out)
+
+
+def name_in_hindi(songs, hindi, words):
+    """Gives every title its Devanagari in hindi.json, and stops at a title or an artist that has none."""
+    for s in songs:
+        if "title:" + s["title"] not in hindi:
+            text, unknown = in_hindi(s["title"], words)
+            if unknown:
+                sys.exit(f"Nothing added. Put these words of a title in title_words.json: {', '.join(unknown)} ({s['title']})")
+            hindi["title:" + s["title"]] = text
+        for line in (s.get("artist"), s.get("with")):
+            for name in people(line):
+                if line not in hindi and "artist:" + name not in hindi:
+                    sys.exit(f"Nothing added. hindi.json needs \"artist:{name}\" in Devanagari")
 
 
 def main():
@@ -87,6 +116,8 @@ def main():
         elif "audio" in s:
             s["id"] = song_id(s["audio"])
             links[s["id"]] = s.pop("audio")
+    name_in_hindi(songs, hindi, json.loads((path.parent / "title_words.json").read_text()))
+    (path.parent / "hindi.json").write_text(json.dumps(hindi, ensure_ascii=False, indent=1))
     args.links.write_text(json.dumps(links, indent=1) + "\n")
     path.write_text(json.dumps(songs, ensure_ascii=False, indent=1) + "\n")
     print(f"{added} added, {len(songs)} songs in all, {len(songs) - len(links)} of them cleared to play in public")
