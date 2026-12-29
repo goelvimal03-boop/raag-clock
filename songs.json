@@ -150,7 +150,11 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "id": "b77b82d02a2e"
+  "id": "b77b82d02a2e",
+  "ras": [
+   "Karun"
+  ],
+  "rasSign": "tempo"
  },
  {
   "note": "Late-morning raag; some hear it as a night raag",
@@ -177,7 +181,12 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "id": "8e136b005604"
+  "id": "8e136b005604",
+  "ras": [
+   "Shringar"
+  ],
+  "rasSign": "words",
+  "rasNote": "The words say that the beloved has come."
  },
  {
   "note": "Concert tape that also holds other songs and bhajans. The source names Malkauns for the recording but does not say where it begins",
@@ -559,7 +568,12 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "id": "677e6b7811cf"
+  "id": "677e6b7811cf",
+  "ras": [
+   "Shringar"
+  ],
+  "rasSign": "words",
+  "rasNote": "The words ask the beloved why he picks a quarrel."
  },
  {
   "note": "",
@@ -602,7 +616,11 @@
   "added": "2026-12-26",
   "clearance": "cleared",
   "clearanceNote": "The reciter's own recording, shared by the reciter. Non-commercial use only, unchanged.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "chant"
  },
  {
   "note": "",
@@ -760,7 +778,11 @@
   "with": "Chaitanya Joshi (Violin), Siddhesh Bicholkar (Harmonium), Prasad Padhye (Tabla)",
   "clearance": "cleared",
   "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "ras": [
+   "Shringar"
+  ],
+  "rasSign": "thumri"
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -785,7 +807,11 @@
   "form": "Dadra",
   "clearance": "cleared",
   "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "ras": [
+   "Shringar"
+  ],
+  "rasSign": "thumri"
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -810,7 +836,11 @@
   "with": "Gourab Chatterjee (Harmonium), Indranil Bhaduri (Tabla)",
   "clearance": "cleared",
   "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "ras": [
+   "Shringar"
+  ],
+  "rasSign": "thumri"
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -835,7 +865,11 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "id": "d586d985013d"
+  "id": "d586d985013d",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -858,7 +892,11 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "id": "e6442952fd5b"
+  "id": "e6442952fd5b",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -923,7 +961,11 @@
   "added": "2026-12-26",
   "clearance": "cleared",
   "clearanceNote": "The reciter's own recording, shared by the reciter. Non-commercial use only, unchanged.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "chant"
  },
  {
   "note": "",
@@ -972,7 +1014,11 @@
   "with": "Paromita Mukherjee (Harmonium), Indranil Bhaduri (Tabla)",
   "clearance": "cleared",
   "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "ras": [
+   "Karun"
+  ],
+  "rasSign": "tempo"
  },
  {
   "note": "",
@@ -1000,7 +1046,11 @@
   "with": "Paromita Mukherjee (Harmonium), Indranil Bhaduri (Tabla)",
   "clearance": "cleared",
   "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "ras": [
+   "Karun"
+  ],
+  "rasSign": "tempo"
  },
  {
   "note": "",
@@ -1333,7 +1383,11 @@
   "clearance": "doubtful",
   "clearanceNote": "An old 78 rpm record. Its copyright may have ended in India, but no release date is given and the archive asks for permission.",
   "nonCommercial": true,
-  "id": "1b247300ec0a"
+  "id": "1b247300ec0a",
+  "ras": [
+   "Shringar"
+  ],
+  "rasSign": "hori"
  },
  {
   "note": "",
@@ -1360,7 +1414,11 @@
   "with": "Paromita Mukherjee (Harmonium), Indranil Bhaduri (Tabla)",
   "clearance": "cleared",
   "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "ras": [
+   "Karun"
+  ],
+  "rasSign": "tempo"
  },
  {
   "note": "",
@@ -1499,7 +1557,13 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "id": "71a74d7d4248"
+  "id": "71a74d7d4248",
+  "ras": [
+   "Karun",
+   "Shringar"
+  ],
+  "rasSign": "words",
+  "rasNote": "The words ask how to stay patient while apart."
  },
  {
   "note": "",
@@ -1593,7 +1657,13 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "id": "04a38820789e"
+  "id": "04a38820789e",
+  "ras": [
+   "Karun",
+   "Shringar"
+  ],
+  "rasSign": "words",
+  "rasNote": "The words ask in what land the beloved now is."
  },
  {
   "note": "",
@@ -1764,7 +1834,11 @@
   "form": "Khayal",
   "clearance": "cleared",
   "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "ras": [
+   "Shringar"
+  ],
+  "rasSign": "tempo"
  },
  {
   "note": "",
@@ -1875,7 +1949,12 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "id": "94de5c463e81"
+  "id": "94de5c463e81",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "words",
+  "rasNote": "The words praise the goddess Durga."
  },
  {
   "note": "",
@@ -2081,7 +2160,11 @@
   "with": "Gourab Chatterjee (Harmonium), Sandip Ghosh (Tabla)",
   "clearance": "cleared",
   "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "ras": [
+   "Karun"
+  ],
+  "rasSign": "tempo"
  },
  {
   "note": "",
@@ -2106,7 +2189,11 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "id": "5cd2be18dd9f"
+  "id": "5cd2be18dd9f",
+  "ras": [
+   "Shringar"
+  ],
+  "rasSign": "thumri"
  },
  {
   "note": "Some sources place it at midnight or allow any hour",
@@ -2221,7 +2308,12 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "id": "ab3faa369e01"
+  "id": "ab3faa369e01",
+  "ras": [
+   "Shringar"
+  ],
+  "rasSign": "words",
+  "rasNote": "The words ask the beloved where the whole night was spent."
  },
  {
   "slot": 0,
@@ -2983,7 +3075,11 @@
   "added": "2026-12-27",
   "clearance": "cleared",
   "clearanceNote": "The reciter's own recording, shared by the reciter. Non-commercial use only, unchanged.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "chant"
  },
  {
   "note": "",
@@ -3033,7 +3129,12 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "id": "bbb61ab622f5"
+  "id": "bbb61ab622f5",
+  "ras": [
+   "Karun"
+  ],
+  "rasSign": "words",
+  "rasNote": "The words say farewell to the father's home."
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -3056,7 +3157,11 @@
   "clearance": "doubtful",
   "clearanceNote": "An old 78 rpm record. Its copyright may have ended in India, but no release date is given and the archive asks for permission.",
   "nonCommercial": true,
-  "id": "3f46713d2736"
+  "id": "3f46713d2736",
+  "ras": [
+   "Shringar"
+  ],
+  "rasSign": "thumri"
  },
  {
   "note": "Vedic chant, older than raags, so no raag is given. Time of day is our choice",
@@ -3077,7 +3182,11 @@
   "added": "2026-12-27",
   "clearance": "cleared",
   "clearanceNote": "The reciter's own recording, shared by the reciter. Non-commercial use only, unchanged.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "chant"
  },
  {
   "note": "",
@@ -3165,7 +3274,11 @@
   "added": "2026-12-27",
   "clearance": "cleared",
   "clearanceNote": "The reciter's own recording, shared by the reciter. Non-commercial use only, unchanged.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "chant"
  },
  {
   "note": "",
@@ -3300,7 +3413,11 @@
   "added": "2026-12-27",
   "clearance": "cleared",
   "clearanceNote": "The reciter's own recording, shared by the reciter. Non-commercial use only, unchanged.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "chant"
  },
  {
   "note": "",
@@ -3325,7 +3442,12 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "id": "fed01b522e5a"
+  "id": "fed01b522e5a",
+  "ras": [
+   "Shringar"
+  ],
+  "rasSign": "words",
+  "rasNote": "The words ask the dark one, Krishna, why he teases."
  },
  {
   "note": "Some sources place it at midnight or allow any hour",
@@ -3348,7 +3470,11 @@
   "clearance": "doubtful",
   "clearanceNote": "An old 78 rpm record. Its copyright may have ended in India, but no release date is given and the archive asks for permission.",
   "nonCommercial": true,
-  "id": "d2b05a6a3d0d"
+  "id": "d2b05a6a3d0d",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "",
@@ -3532,7 +3658,11 @@
   "clearance": "cleared",
   "clearanceNote": "The reciter's own recording, shared by the reciter. Non-commercial use only, unchanged.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "chant"
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -3621,7 +3751,11 @@
   "clearance": "cleared",
   "clearanceNote": "The reciter's own recording, shared by the reciter. Non-commercial use only, unchanged.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "chant"
  },
  {
   "note": "",
@@ -3787,7 +3921,11 @@
   "clearance": "cleared",
   "clearanceNote": "The reciter's own recording, shared by the reciter. Non-commercial use only, unchanged.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "chant"
  },
  {
   "note": "",
@@ -3888,7 +4026,11 @@
   "clearance": "cleared",
   "clearanceNote": "The reciter's own recording, shared by the reciter. Non-commercial use only, unchanged.",
   "nonCommercial": true,
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "chant"
  },
  {
   "note": "",
@@ -3960,7 +4102,11 @@
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
   "added": "2026-12-28",
-  "id": "2eb683878176"
+  "id": "2eb683878176",
+  "ras": [
+   "Shringar"
+  ],
+  "rasSign": "thumri"
  },
  {
   "note": "",
@@ -4720,7 +4866,11 @@
   "nonCommercial": true,
   "raag": "",
   "added": "2026-12-28",
-  "id": "5ebce06059d1"
+  "id": "5ebce06059d1",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "Folk singing with spoken explanations between the songs",
@@ -4744,7 +4894,11 @@
   "nonCommercial": true,
   "raag": "",
   "added": "2026-12-28",
-  "id": "02ed87f6a2ca"
+  "id": "02ed87f6a2ca",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "",
@@ -4768,7 +4922,11 @@
   "nonCommercial": true,
   "raag": "",
   "added": "2026-12-28",
-  "id": "2548f82b086e"
+  "id": "2548f82b086e",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "",
@@ -4792,7 +4950,11 @@
   "nonCommercial": true,
   "raag": "",
   "added": "2026-12-28",
-  "id": "43b692c42f77"
+  "id": "43b692c42f77",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "",
@@ -4816,7 +4978,11 @@
   "nonCommercial": true,
   "raag": "",
   "added": "2026-12-28",
-  "id": "b711798a8192"
+  "id": "b711798a8192",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "",
@@ -4840,7 +5006,11 @@
   "nonCommercial": true,
   "raag": "",
   "added": "2026-12-28",
-  "id": "e8f276ffdaed"
+  "id": "e8f276ffdaed",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "",
@@ -4864,7 +5034,11 @@
   "nonCommercial": true,
   "raag": "",
   "added": "2026-12-28",
-  "id": "1b95ebe0349f"
+  "id": "1b95ebe0349f",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "",
@@ -4888,7 +5062,11 @@
   "nonCommercial": true,
   "raag": "",
   "added": "2026-12-28",
-  "id": "26ace3c0c2ab"
+  "id": "26ace3c0c2ab",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "",
@@ -4912,7 +5090,11 @@
   "nonCommercial": true,
   "raag": "",
   "added": "2026-12-28",
-  "id": "74e0328674de"
+  "id": "74e0328674de",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "",
@@ -4936,7 +5118,11 @@
   "nonCommercial": true,
   "raag": "",
   "added": "2026-12-28",
-  "id": "a7f498bea943"
+  "id": "a7f498bea943",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "",
@@ -4959,7 +5145,11 @@
   "nonCommercial": true,
   "raag": "",
   "added": "2026-12-28",
-  "id": "7ed4ad528557"
+  "id": "7ed4ad528557",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "",
@@ -4982,7 +5172,11 @@
   "nonCommercial": true,
   "raag": "",
   "added": "2026-12-28",
-  "id": "5e426a600cd1"
+  "id": "5e426a600cd1",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "Folk singing with spoken explanations between the songs",
@@ -5007,7 +5201,11 @@
   "nonCommercial": true,
   "raag": "",
   "added": "2026-12-28",
-  "id": "91d87990c406"
+  "id": "91d87990c406",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "Folk singing with spoken explanations between the songs",
@@ -5032,7 +5230,11 @@
   "nonCommercial": true,
   "raag": "",
   "added": "2026-12-28",
-  "id": "d0a69a00ad9f"
+  "id": "d0a69a00ad9f",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "Folk singing with spoken explanations between the songs",
@@ -5057,7 +5259,11 @@
   "nonCommercial": true,
   "raag": "",
   "added": "2026-12-28",
-  "id": "836e1a965037"
+  "id": "836e1a965037",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "Folk singing with spoken explanations between the songs",
@@ -5082,7 +5288,11 @@
   "nonCommercial": true,
   "raag": "",
   "added": "2026-12-28",
-  "id": "e8e640919622"
+  "id": "e8e640919622",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "Folk singing with spoken explanations between the songs",
@@ -5106,7 +5316,11 @@
   "nonCommercial": true,
   "raag": "",
   "added": "2026-12-28",
-  "id": "f42c7d8d6949"
+  "id": "f42c7d8d6949",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "Folk singing with spoken explanations between the songs",
@@ -5130,7 +5344,11 @@
   "nonCommercial": true,
   "raag": "",
   "added": "2026-12-28",
-  "id": "db97f2dc7277"
+  "id": "db97f2dc7277",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "",
@@ -5154,7 +5372,11 @@
   "nonCommercial": true,
   "raag": "",
   "added": "2026-12-28",
-  "id": "8ce99ee8a3ec"
+  "id": "8ce99ee8a3ec",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "",
@@ -5178,7 +5400,11 @@
   "nonCommercial": true,
   "raag": "",
   "added": "2026-12-28",
-  "id": "20d26ab8866a"
+  "id": "20d26ab8866a",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "",
@@ -5201,7 +5427,11 @@
   "nonCommercial": true,
   "raag": "",
   "added": "2026-12-28",
-  "id": "856da6db20ee"
+  "id": "856da6db20ee",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "Concert tape: the Nirgun songs are by Prahlad Tippanya; Sindhi Sufi songs by Sawan Khan are on it too",
@@ -5224,7 +5454,11 @@
   "nonCommercial": true,
   "raag": "",
   "added": "2026-12-28",
-  "id": "6286ebf3a626"
+  "id": "6286ebf3a626",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "",
@@ -5246,7 +5480,11 @@
   "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
   "nonCommercial": true,
   "raag": "",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "Folk song of eastern Uttar Pradesh",
@@ -5269,7 +5507,11 @@
   "year": "2012",
   "raag": "",
   "added": "2026-12-28",
-  "id": "0970571c921d"
+  "id": "0970571c921d",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "The programme holds both sagun and nirgun songs",
@@ -5292,7 +5534,11 @@
   "year": "2011",
   "raag": "",
   "added": "2026-12-28",
-  "id": "f8a4f0aa7090"
+  "id": "f8a4f0aa7090",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "The programme holds both sagun and nirgun songs",
@@ -5315,7 +5561,11 @@
   "year": "2011",
   "raag": "",
   "added": "2026-12-28",
-  "id": "ce1e8afba43c"
+  "id": "ce1e8afba43c",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "",
@@ -5337,7 +5587,11 @@
   "nonCommercial": false,
   "raag": "",
   "added": "2026-12-28",
-  "id": "1a193e8c1299"
+  "id": "1a193e8c1299",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "",
@@ -5359,7 +5613,11 @@
   "nonCommercial": false,
   "raag": "",
   "added": "2026-12-28",
-  "id": "64354d9d4c34"
+  "id": "64354d9d4c34",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "Spring raag; sung at any hour in spring",
@@ -5494,7 +5752,11 @@
   "clearance": "cleared",
   "clearanceNote": "The reciter's own recording, shared by the reciter. Non-commercial use only, unchanged.",
   "nonCommercial": true,
-  "added": "2026-12-29"
+  "added": "2026-12-29",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "chant"
  },
  {
   "note": "",
@@ -5583,7 +5845,11 @@
   "clearance": "cleared",
   "clearanceNote": "The reciter's own recording, shared by the reciter. Non-commercial use only, unchanged.",
   "nonCommercial": true,
-  "added": "2026-12-29"
+  "added": "2026-12-29",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "chant"
  },
  {
   "note": "",
@@ -5762,7 +6028,11 @@
   "clearance": "cleared",
   "clearanceNote": "The reciter's own recording, shared by the reciter. Non-commercial use only, unchanged.",
   "nonCommercial": true,
-  "added": "2026-12-29"
+  "added": "2026-12-29",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "chant"
  },
  {
   "note": "Some traditions place it later in the evening",
@@ -5873,7 +6143,11 @@
   "clearance": "cleared",
   "clearanceNote": "The reciter's own recording, shared by the reciter. Non-commercial use only, unchanged.",
   "nonCommercial": true,
-  "added": "2026-12-29"
+  "added": "2026-12-29",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "chant"
  },
  {
   "note": "",
@@ -5901,7 +6175,13 @@
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
   "added": "2026-12-29",
-  "id": "e15ce5c6be85"
+  "id": "e15ce5c6be85",
+  "ras": [
+   "Karun",
+   "Shringar"
+  ],
+  "rasSign": "words",
+  "rasNote": "The words say that without Shyam the heart cannot be still."
  },
  {
   "note": "Some sources place it at midnight or allow any hour",
@@ -5929,7 +6209,11 @@
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
   "added": "2026-12-29",
-  "id": "656fb0aa5fbf"
+  "id": "656fb0aa5fbf",
+  "ras": [
+   "Shringar"
+  ],
+  "rasSign": "hori"
  },
  {
   "note": "",
@@ -5980,7 +6264,11 @@
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
   "added": "2026-12-29",
-  "id": "f7009752fbfe"
+  "id": "f7009752fbfe",
+  "ras": [
+   "Shringar"
+  ],
+  "rasSign": "thumri"
  },
  {
   "note": "",
@@ -6188,7 +6476,11 @@
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
   "added": "2026-12-29",
-  "id": "ba73cdff8fd0"
+  "id": "ba73cdff8fd0",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "",
@@ -6211,7 +6503,11 @@
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
   "added": "2026-12-29",
-  "id": "f9198a27d5df"
+  "id": "f9198a27d5df",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "",
@@ -6234,7 +6530,11 @@
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
   "added": "2026-12-29",
-  "id": "33f47e54d5b3"
+  "id": "33f47e54d5b3",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  },
  {
   "note": "",
@@ -6257,6 +6557,10 @@
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
   "added": "2026-12-29",
-  "id": "574a7280684f"
+  "id": "574a7280684f",
+  "ras": [
+   "Bhakti"
+  ],
+  "rasSign": "bhajan"
  }
 ]

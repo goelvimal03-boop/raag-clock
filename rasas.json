@@ -11,7 +11,23 @@
   "list": "The Natyashastra names eight rasas. Shant was added later, and Bhakti later still.",
   "notes": "Natyashastra, chapter 29, ties single notes to ras. It is older than today's raags, so using it here is our own step, and it often differs from how the raag is felt.",
   "shared": "Musicians do not agree on one ras here. The moods and the reason were shared by Vimal Goel. Sorting them under these rasas is our own step.",
-  "artist": "Ras is not locked in the scale. It lives in how the artist shapes the music: Kalingada has the notes of Bhairav, yet it sounds light."
+  "artist": "Ras is not locked in the scale. It lives in how the artist shapes the music: Kalingada has the notes of Bhairav, yet it sounds light.",
+  "prakriti": "The temperament of a raag: how heavily or lightly it carries a feeling. It is not a ras. Ras is the emotion tasted, and prakriti is the depth at which it is held.",
+  "prakritiFrom": "This distinction was given by Vimal Goel. The earliest book we found that uses the word for raags is Bhatkhande's Lakshya Sangita, from the early 1900s.",
+  "prakritiNamed": "The source uses this word for the raag.",
+  "prakritiRead": "The source describes the raag this way. Choosing this word for it is our own step.",
+  "prakritiNone": "Our sources give this raag no clear temperament.",
+  "signs": {
+   "ear": "This is how Vimal Goel hears it.",
+   "words": "Marked from the words of this song.",
+   "bhajan": "This is a devotional song.",
+   "chant": "This is a chant for worship.",
+   "hori": "This is a hori, a song of the play of Holi.",
+   "thumri": "This is a thumri or dadra, a form made for songs of love.",
+   "tempo": "Of this raag's rasas, the speed of this song points here. The Natyashastra, on speaking verse, gives slow to Karun, medium to Shringar and Hasya, and fast to Veer. Using it for music is our own step."
+  },
+  "fromRaag": "Neither the words, the form nor the speed of this song points to one ras, as far as its source tells. So it shows the ras of its raag.",
+  "firstMark": "A first marking, made by us from what the source says. The ear has the last word."
  },
  "sources": [
   "https://vishvasa.github.io/kAvyam/laxaNam/kalAvisheShaH/nATyam/nATya-shAstram/manamohanAnuvAdaH/29",
@@ -152,14 +168,26 @@
   "Bhairavi": {
    "ras": [
     "Bhakti",
-    "Shringar"
+    "Shringar",
+    "Karun"
    ],
    "basis": "read",
    "sources": [
     "https://ragajunglism.org/ragas/bhairavi/",
     "https://tanarang.com/raag-bhairavi/"
    ],
-   "note": "It is said to hold many moods."
+   "note": "It is said to hold many moods.",
+   "prakriti": {
+    "is": "Chanchal",
+    "basis": "named",
+    "sources": [
+     "https://archive.org/details/YSVO_rag-parichay-part-1-harischandra-shrivastava"
+    ],
+    "note": "The book means that short, lively songs suit it. Its ras can still be deep."
+   },
+   "by": {
+    "Karun": "Given by Vimal Goel: heartbreaking in one singer's hands, devotional or playful in another's."
+   }
   },
   "Malkauns": {
    "ras": [
@@ -172,16 +200,38 @@
     "https://tanarang.com/wordpress/raag-malkauns/",
     "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
    ],
-   "note": "One source feels a severe calm; old paintings show a heroic lord."
+   "note": "One source feels a severe calm; old paintings show a heroic lord.",
+   "prakriti": {
+    "is": "Gambhir",
+    "basis": "named",
+    "sources": [
+     "https://sanskritdocuments.org/doc_z_misc_major_works/lakShyasangItam.html"
+    ],
+    "note": "Vimal Goel: not loud, charging excitement, but quiet, stoic majesty."
+   }
   },
   "Darbari Kanada": {
    "ras": [
-    "Shant"
+    "Shant",
+    "Karun"
    ],
    "basis": "named",
    "sources": [
     "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol2"
-   ]
+   ],
+   "prakriti": {
+    "is": "Gambhir",
+    "basis": "named",
+    "sources": [
+     "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol2",
+     "https://archive.org/details/axzo-a-comparative-study-of-selected-hindustani-ragas-b"
+    ],
+    "note": "Vimal Goel: not tearful grief, but a heavy, dignified, brooding stillness."
+   },
+   "by": {
+    "Shant": "Named in the book Raga Nidhi.",
+    "Karun": "As Vimal Goel hears it."
+   }
   },
   "Lalit": {
    "ras": [
@@ -191,7 +241,14 @@
    "basis": "named",
    "sources": [
     "https://tanarang.com/wordpress/raag-lalit/"
-   ]
+   ],
+   "prakriti": {
+    "is": "Sushant",
+    "basis": "read",
+    "sources": [
+     "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
+    ]
+   }
   },
   "Todi": {
    "ras": [
@@ -201,7 +258,14 @@
    "basis": "named",
    "sources": [
     "https://tanarang.com/wordpress/raag-todi/"
-   ]
+   ],
+   "prakriti": {
+    "is": "Gambhir",
+    "basis": "named",
+    "sources": [
+     "https://sanskritdocuments.org/doc_z_misc_major_works/lakShyasangItam.html"
+    ]
+   }
   },
   "Sohni": {
    "ras": [
@@ -210,7 +274,14 @@
    "basis": "read",
    "sources": [
     "https://ragajunglism.org/ragas/sohini/"
-   ]
+   ],
+   "prakriti": {
+    "is": "Chanchal",
+    "basis": "read",
+    "sources": [
+     "https://ragajunglism.org/ragas/sohini/"
+    ]
+   }
   },
   "Bibhas": {
    "ras": [
@@ -219,7 +290,14 @@
    "basis": "named",
    "sources": [
     "https://tanarang.com/wordpress/raag-vibhas/"
-   ]
+   ],
+   "prakriti": {
+    "is": "Sushant",
+    "basis": "named",
+    "sources": [
+     "https://sanskritdocuments.org/doc_z_misc_major_works/lakShyasangItam.html"
+    ]
+   }
   },
   "Bilaskhani Todi": {
    "ras": [
@@ -229,7 +307,12 @@
    "basis": "read",
    "sources": [
     "https://ragajunglism.org/ragas/bilaskhani-todi/"
-   ]
+   ],
+   "prakriti": {
+    "is": "",
+    "basis": "none",
+    "sources": []
+   }
   },
   "Madhuvanti": {
    "ras": [
@@ -238,7 +321,14 @@
    "basis": "read",
    "sources": [
     "https://ragajunglism.org/ragas/madhuvanti/"
-   ]
+   ],
+   "prakriti": {
+    "is": "Madhur",
+    "basis": "read",
+    "sources": [
+     "https://ragajunglism.org/ragas/madhuvanti/"
+    ]
+   }
   },
   "Pilu": {
    "ras": [
@@ -249,7 +339,15 @@
     "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol3",
     "https://ragajunglism.org/ragas/pilu/"
    ],
-   "note": "Other writers hear more love songs in it."
+   "note": "Other writers hear more love songs in it.",
+   "prakriti": {
+    "is": "Kshudra",
+    "basis": "named",
+    "sources": [
+     "https://archive.org/details/YSVO_rag-parichay-part-1-harischandra-shrivastava",
+     "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol3"
+    ]
+   }
   },
   "Brindabani Sarang": {
    "ras": [
@@ -259,7 +357,15 @@
    "basis": "read",
    "sources": [
     "https://en.wikipedia.org/wiki/Brindavani_Sarang"
-   ]
+   ],
+   "prakriti": {
+    "is": "Madhur",
+    "basis": "named",
+    "sources": [
+     "https://sanskritdocuments.org/doc_z_misc_major_works/lakShyasangItam.html"
+    ],
+    "note": "Said there of Sarang."
+   }
   },
   "Gaud Sarang": {
    "ras": [
@@ -268,7 +374,16 @@
    "basis": "named",
    "sources": [
     "https://tanarang.com/raag-gaud-sarang/"
-   ]
+   ],
+   "prakriti": {
+    "is": "",
+    "basis": "none",
+    "sources": [
+     "https://ragajunglism.org/ragas/gaud-sarang/",
+     "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
+    ],
+    "note": "Slow, it is serious. Faster, it turns lively. So no single word is given."
+   }
   },
   "Multani": {
    "ras": [
@@ -280,7 +395,14 @@
     "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol3",
     "https://tanarang.com/wordpress/raag-multani/"
    ],
-   "note": "Another source calls it heavy and suited to devotion."
+   "note": "Another source calls it heavy and suited to devotion.",
+   "prakriti": {
+    "is": "Gambhir",
+    "basis": "read",
+    "sources": [
+     "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
+    ]
+   }
   },
   "Bhimpalasi": {
    "ras": [
@@ -291,7 +413,15 @@
    "sources": [
     "https://ragajunglism.org/ragas/bhimpalasi/",
     "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
-   ]
+   ],
+   "prakriti": {
+    "is": "Gambhir",
+    "basis": "named",
+    "sources": [
+     "https://archive.org/details/YSVO_rag-parichay-part-1-harischandra-shrivastava",
+     "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol2"
+    ]
+   }
   },
   "Bihag": {
    "ras": [
@@ -302,7 +432,14 @@
     "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol1",
     "https://tanarang.com/wordpress/raag-bihag/"
    ],
-   "note": "A second source agrees."
+   "note": "A second source agrees.",
+   "prakriti": {
+    "is": "Gambhir",
+    "basis": "named",
+    "sources": [
+     "https://archive.org/details/YSVO_rag-parichay-part-1-harischandra-shrivastava"
+    ]
+   }
   },
   "Khamaj": {
    "ras": [
@@ -311,7 +448,14 @@
    "basis": "named",
    "sources": [
     "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol3"
-   ]
+   ],
+   "prakriti": {
+    "is": "Chanchal",
+    "basis": "named",
+    "sources": [
+     "https://archive.org/details/YSVO_rag-parichay-part-1-harischandra-shrivastava"
+    ]
+   }
   },
   "Tilak Kamod": {
    "ras": [
@@ -322,7 +466,14 @@
    "basis": "named",
    "sources": [
     "https://tanarang.com/raag-tilak-kamod/"
-   ]
+   ],
+   "prakriti": {
+    "is": "Madhur",
+    "basis": "read",
+    "sources": [
+     "https://tanarang.com/raag-tilak-kamod/"
+    ]
+   }
   },
   "Desi": {
    "ras": [
@@ -331,7 +482,12 @@
    ],
    "basis": "shared",
    "sources": [],
-   "note": "Its restless, zigzag phrases move between pleading and play. Heard as wistful, quietly longing, with a rustic charm."
+   "note": "Its restless, zigzag phrases move between pleading and play. Heard as wistful, quietly longing, with a rustic charm.",
+   "prakriti": {
+    "is": "",
+    "basis": "none",
+    "sources": []
+   }
   },
   "Bahar": {
    "ras": [
@@ -341,7 +497,14 @@
    "basis": "named",
    "sources": [
     "https://tanarang.com/raag-bahar/"
-   ]
+   ],
+   "prakriti": {
+    "is": "Chanchal",
+    "basis": "read",
+    "sources": [
+     "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
+    ]
+   }
   },
   "Bhatiyar": {
    "ras": [
@@ -350,7 +513,12 @@
    ],
    "basis": "shared",
    "sources": [],
-   "note": "It joins the unease of Marwa to the brightness of dawn. Heard as strange expectancy, a bittersweet dawn, gentle melancholy."
+   "note": "It joins the unease of Marwa to the brightness of dawn. Heard as strange expectancy, a bittersweet dawn, gentle melancholy.",
+   "prakriti": {
+    "is": "",
+    "basis": "none",
+    "sources": []
+   }
   },
   "Ahir Bhairav": {
    "ras": [
@@ -359,7 +527,12 @@
    "basis": "named",
    "sources": [
     "https://tanarang.com/wordpress/raag-aheer-bhairav/"
-   ]
+   ],
+   "prakriti": {
+    "is": "",
+    "basis": "none",
+    "sources": []
+   }
   },
   "Bhairav": {
    "ras": [
@@ -369,7 +542,16 @@
    "basis": "named",
    "sources": [
     "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol1"
-   ]
+   ],
+   "prakriti": {
+    "is": "Gambhir",
+    "basis": "named",
+    "sources": [
+     "https://archive.org/details/YSVO_rag-parichay-part-1-harischandra-shrivastava",
+     "https://archive.org/details/axzo-a-comparative-study-of-selected-hindustani-ragas-b"
+    ],
+    "note": "Vimal Goel: not airy, floating calm, but monumental, grounded peace."
+   }
   },
   "Jaunpuri": {
    "ras": [
@@ -379,7 +561,14 @@
    "basis": "named",
    "sources": [
     "https://tanarang.com/raag-jaunpuri/"
-   ]
+   ],
+   "prakriti": {
+    "is": "Gambhir",
+    "basis": "read",
+    "sources": [
+     "https://tanarang.com/raag-jaunpuri/"
+    ]
+   }
   },
   "Shuddh Sarang": {
    "ras": [
@@ -388,17 +577,34 @@
    "basis": "read",
    "sources": [
     "https://ragajunglism.org/ragas/shuddha-sarang/"
-   ]
+   ],
+   "prakriti": {
+    "is": "",
+    "basis": "none",
+    "sources": []
+   }
   },
   "Yaman": {
    "ras": [
-    "Shant"
+    "Shant",
+    "Shringar"
    ],
    "basis": "read",
    "sources": [
     "https://ragajunglism.org/ragas/yaman/"
    ],
-   "note": "It has room for almost any feeling."
+   "note": "It has room for almost any feeling.",
+   "prakriti": {
+    "is": "Gambhir",
+    "basis": "named",
+    "sources": [
+     "https://archive.org/details/YSVO_rag-parichay-part-1-harischandra-shrivastava"
+    ],
+    "note": "The book calls the raag Kalyan."
+   },
+   "by": {
+    "Shringar": "Given by Vimal Goel."
+   }
   },
   "Shree": {
    "ras": [
@@ -410,7 +616,15 @@
     "https://ragajunglism.org/ragas/shree/",
     "https://tanarang.com/raag-shree/"
    ],
-   "note": "One source calls it deeply devotional and a little anxious; musicians call it warlike."
+   "note": "One source calls it deeply devotional and a little anxious; musicians call it warlike.",
+   "prakriti": {
+    "is": "Gambhir",
+    "basis": "named",
+    "sources": [
+     "https://sanskritdocuments.org/doc_z_misc_major_works/lakShyasangItam.html",
+     "https://archive.org/details/in.ernet.dli.2015.442381"
+    ]
+   }
   },
   "Purvi": {
    "ras": [
@@ -419,7 +633,15 @@
    "basis": "named",
    "sources": [
     "https://tanarang.com/wordpress/raag-poorvi/"
-   ]
+   ],
+   "prakriti": {
+    "is": "Gambhir",
+    "basis": "read",
+    "sources": [
+     "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar",
+     "https://ragajunglism.org/ragas/poorvi/"
+    ]
+   }
   },
   "Kedar": {
    "ras": [
@@ -429,7 +651,14 @@
    "basis": "read",
    "sources": [
     "https://ragajunglism.org/ragas/kedar/"
-   ]
+   ],
+   "prakriti": {
+    "is": "Gambhir",
+    "basis": "read",
+    "sources": [
+     "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
+    ]
+   }
   },
   "Hameer": {
    "ras": [
@@ -438,7 +667,12 @@
    "basis": "named",
    "sources": [
     "https://tanarang.com/wordpress/raag-hameer/"
-   ]
+   ],
+   "prakriti": {
+    "is": "",
+    "basis": "none",
+    "sources": []
+   }
   },
   "Hamsadhwani": {
    "ras": [
@@ -447,7 +681,14 @@
    "basis": "read",
    "sources": [
     "https://ragajunglism.org/ragas/hansadhwani/"
-   ]
+   ],
+   "prakriti": {
+    "is": "Chanchal",
+    "basis": "read",
+    "sources": [
+     "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
+    ]
+   }
   },
   "Yaman Kalyan": {
    "ras": [
@@ -457,7 +698,12 @@
    "basis": "read",
    "sources": [
     "https://ragajunglism.org/ragas/yaman-kalyan/"
-   ]
+   ],
+   "prakriti": {
+    "is": "",
+    "basis": "none",
+    "sources": []
+   }
   },
   "Jog": {
    "ras": [
@@ -466,7 +712,14 @@
    ],
    "basis": "shared",
    "sources": [],
-   "note": "Its two Gas, natural and flat, pull the feeling two ways. Heard as passionate and raw, now joyous, now aching with separation."
+   "note": "Its two Gas, natural and flat, pull the feeling two ways. Heard as passionate and raw, now joyous, now aching with separation.",
+   "prakriti": {
+    "is": "Chanchal",
+    "basis": "read",
+    "sources": [
+     "https://ragajunglism.org/ragas/jog/"
+    ]
+   }
   },
   "Kafi": {
    "ras": [
@@ -475,7 +728,14 @@
    "basis": "read",
    "sources": [
     "https://ragajunglism.org/ragas/kafi/"
-   ]
+   ],
+   "prakriti": {
+    "is": "Chanchal",
+    "basis": "named",
+    "sources": [
+     "https://archive.org/details/YSVO_rag-parichay-part-1-harischandra-shrivastava"
+    ]
+   }
   },
   "Durga": {
    "ras": [
@@ -486,7 +746,15 @@
     "https://ragajunglism.org/ragas/durga/",
     "https://tanarang.com/wordpress/raag-durga/"
    ],
-   "note": "Another source finds it simply soothing."
+   "note": "Another source finds it simply soothing.",
+   "prakriti": {
+    "is": "Madhur",
+    "basis": "read",
+    "sources": [
+     "https://tanarang.com/wordpress/raag-durga/"
+    ],
+    "note": "The source hears it as sweet, neither very deep nor very playful."
+   }
   },
   "Miyan Malhar": {
    "ras": [
@@ -496,7 +764,15 @@
    "basis": "read",
    "sources": [
     "https://ragajunglism.org/ragas/miyan-ki-malhar/"
-   ]
+   ],
+   "prakriti": {
+    "is": "Gambhir",
+    "basis": "read",
+    "sources": [
+     "https://ragajunglism.org/ragas/miyan-ki-malhar/",
+     "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
+    ]
+   }
   },
   "Kaunsi Kanada": {
    "ras": [
@@ -505,7 +781,14 @@
    ],
    "basis": "shared",
    "sources": [],
-   "note": "It joins the deep, heroic stillness of Malkauns to the brooding weight of Darbari. Heard as inward, noble and mysterious."
+   "note": "It joins the deep, heroic stillness of Malkauns to the brooding weight of Darbari. Heard as inward, noble and mysterious.",
+   "prakriti": {
+    "is": "Gambhir",
+    "basis": "named",
+    "sources": [
+     "https://archive.org/details/axzo-a-comparative-study-of-selected-hindustani-ragas-b"
+    ]
+   }
   },
   "Lalit Pancham": {
    "ras": [
@@ -514,7 +797,14 @@
    ],
    "basis": "shared",
    "sources": [],
-   "note": "The added Pa steadies the hanging tension of Lalit. Heard as thoughtful, solemn and quietly devotional."
+   "note": "The added Pa steadies the hanging tension of Lalit. Heard as thoughtful, solemn and quietly devotional.",
+   "prakriti": {
+    "is": "Gambhir",
+    "basis": "read",
+    "sources": [
+     "https://ragajunglism.org/ragas/lalit-pancham/"
+    ]
+   }
   },
   "Jogiya": {
    "ras": [
@@ -525,7 +815,15 @@
     "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol2",
     "https://tanarang.com/wordpress/raag-jogiya/"
    ],
-   "note": "The source says shoka, grief, the feeling behind Karun. Another hears devotion and detachment."
+   "note": "The source says shoka, grief, the feeling behind Karun. Another hears devotion and detachment.",
+   "prakriti": {
+    "is": "Gambhir",
+    "basis": "read",
+    "sources": [
+     "https://tanarang.com/wordpress/raag-jogiya/"
+    ],
+    "note": "Thumri, bhajan and dadra are sung in it all the same."
+   }
   },
   "Bairagi": {
    "ras": [
@@ -536,7 +834,12 @@
    "sources": [
     "https://ragajunglism.org/ragas/bairagi/",
     "https://tanarang.com/wordpress/raag-bairagi/"
-   ]
+   ],
+   "prakriti": {
+    "is": "",
+    "basis": "none",
+    "sources": []
+   }
   },
   "Nat Bhairav": {
    "ras": [
@@ -546,7 +849,12 @@
    ],
    "basis": "shared",
    "sources": [],
-   "note": "It begins with the energy of Nat and settles into the solemn dawn of Bhairav. Heard as heroic, then peaceful and devotional."
+   "note": "It begins with the energy of Nat and settles into the solemn dawn of Bhairav. Heard as heroic, then peaceful and devotional.",
+   "prakriti": {
+    "is": "",
+    "basis": "none",
+    "sources": []
+   }
   },
   "Asavari": {
    "ras": [
@@ -557,7 +865,14 @@
    "sources": [
     "https://ragajunglism.org/ragas/asavari/",
     "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
-   ]
+   ],
+   "prakriti": {
+    "is": "Gambhir",
+    "basis": "read",
+    "sources": [
+     "https://ragajunglism.org/ragas/asavari/"
+    ]
+   }
   },
   "Dhani": {
    "ras": [
@@ -566,7 +881,14 @@
    "basis": "read",
    "sources": [
     "https://ragajunglism.org/ragas/dhani/"
-   ]
+   ],
+   "prakriti": {
+    "is": "Chanchal",
+    "basis": "named",
+    "sources": [
+     "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol2"
+    ]
+   }
   },
   "Puriya Dhanashri": {
    "ras": [
@@ -578,7 +900,12 @@
    "sources": [
     "https://tanarang.com/wordpress/raag-puriya-dhanashree/"
    ],
-   "note": "It belongs to sunset, neither day nor night. Heard as intense longing, twilight mystery, deep devotion and quiet restlessness. Another source hears compassion."
+   "note": "It belongs to sunset, neither day nor night. Heard as intense longing, twilight mystery, deep devotion and quiet restlessness. Another source hears compassion.",
+   "prakriti": {
+    "is": "",
+    "basis": "none",
+    "sources": []
+   }
   },
   "Marwa": {
    "ras": [
@@ -591,7 +918,14 @@
     "https://tanarang.com/wordpress/raag-marwa/",
     "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
    ],
-   "note": "One source feels letting go of the world; others also hear courage."
+   "note": "One source feels letting go of the world; others also hear courage.",
+   "prakriti": {
+    "is": "Gambhir",
+    "basis": "read",
+    "sources": [
+     "https://ragajunglism.org/ragas/marwa/"
+    ]
+   }
   },
   "Bhoopali": {
    "ras": [
@@ -601,7 +935,15 @@
    "sources": [
     "https://ragajunglism.org/ragas/bhupali/",
     "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
-   ]
+   ],
+   "prakriti": {
+    "is": "Gambhir",
+    "basis": "named",
+    "sources": [
+     "https://archive.org/details/axzo-a-comparative-study-of-selected-hindustani-ragas-b"
+    ],
+    "note": "Another book hears it as lively at a faster pace."
+   }
   },
   "Chhayanat": {
    "ras": [
@@ -612,7 +954,14 @@
     "https://ragajunglism.org/ragas/chayanat/",
     "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
    ],
-   "note": "Another source calls it sweet and moving."
+   "note": "Another source calls it sweet and moving.",
+   "prakriti": {
+    "is": "Madhur",
+    "basis": "read",
+    "sources": [
+     "https://ragajunglism.org/ragas/chayanat/"
+    ]
+   }
   },
   "Desh": {
    "ras": [
@@ -621,7 +970,14 @@
    "basis": "read",
    "sources": [
     "https://ragajunglism.org/ragas/desh/"
-   ]
+   ],
+   "prakriti": {
+    "is": "Chanchal",
+    "basis": "named",
+    "sources": [
+     "https://archive.org/details/YSVO_rag-parichay-part-1-harischandra-shrivastava"
+    ]
+   }
   },
   "Maru Bihag": {
    "ras": [
@@ -630,7 +986,12 @@
    "basis": "named",
    "sources": [
     "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol3"
-   ]
+   ],
+   "prakriti": {
+    "is": "",
+    "basis": "none",
+    "sources": []
+   }
   },
   "Adana": {
    "ras": [
@@ -639,7 +1000,14 @@
    "basis": "named",
    "sources": [
     "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol1"
-   ]
+   ],
+   "prakriti": {
+    "is": "Chanchal",
+    "basis": "named",
+    "sources": [
+     "https://archive.org/details/axzo-a-comparative-study-of-selected-hindustani-ragas-b"
+    ]
+   }
   },
   "Basant": {
    "ras": [
@@ -650,7 +1018,15 @@
     "https://ragajunglism.org/ragas/basant/",
     "https://tanarang.com/wordpress/raag-basant/"
    ],
-   "note": "One source says love and separation are common in its songs."
+   "note": "One source says love and separation are common in its songs.",
+   "prakriti": {
+    "is": "Gambhir",
+    "basis": "read",
+    "sources": [
+     "https://tanarang.com/wordpress/raag-basant/",
+     "https://ragajunglism.org/ragas/basant/"
+    ]
+   }
   },
   "Gaud Malhar": {
    "ras": [
@@ -660,7 +1036,14 @@
    "sources": [
     "https://tanarang.com/wordpress/raag-gaud-malhar/"
    ],
-   "note": "The source means the love of those who are apart."
+   "note": "The source means the love of those who are apart.",
+   "prakriti": {
+    "is": "Gambhir",
+    "basis": "read",
+    "sources": [
+     "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
+    ]
+   }
   },
   "Hindol": {
    "ras": [
@@ -670,7 +1053,14 @@
    "sources": [
     "https://ragajunglism.org/ragas/hindol/",
     "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
-   ]
+   ],
+   "prakriti": {
+    "is": "Gambhir",
+    "basis": "named",
+    "sources": [
+     "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol2"
+    ]
+   }
   },
   "Jaijaiwanti": {
    "ras": [
@@ -679,7 +1069,12 @@
    "basis": "read",
    "sources": [
     "https://ragajunglism.org/ragas/jaijaiwanti/"
-   ]
+   ],
+   "prakriti": {
+    "is": "",
+    "basis": "none",
+    "sources": []
+   }
   },
   "Kalingada": {
    "ras": [
@@ -688,7 +1083,16 @@
    ],
    "basis": "shared",
    "sources": [],
-   "note": "It has the notes of Bhairav without its slow, grave swing. Heard as playful, light-hearted, folk-like, at times romantic."
+   "note": "It has the notes of Bhairav without its slow, grave swing. Heard as playful, light-hearted, folk-like, at times romantic.",
+   "prakriti": {
+    "is": "Chanchal",
+    "basis": "named",
+    "sources": [
+     "https://sanskritdocuments.org/doc_z_misc_major_works/lakShyasangItam.html",
+     "https://archive.org/details/axzo-a-comparative-study-of-selected-hindustani-ragas-b"
+    ],
+    "note": "Raga Nidhi counts it among the kshudra raags."
+   }
   },
   "Megh Malhar": {
    "ras": [
@@ -698,7 +1102,12 @@
    "sources": [
     "https://ragajunglism.org/ragas/megh/",
     "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
-   ]
+   ],
+   "prakriti": {
+    "is": "",
+    "basis": "none",
+    "sources": []
+   }
   },
   "Paraj": {
    "ras": [
@@ -708,7 +1117,14 @@
    "basis": "named",
    "sources": [
     "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol3"
-   ]
+   ],
+   "prakriti": {
+    "is": "Chanchal",
+    "basis": "named",
+    "sources": [
+     "https://archive.org/details/in.ernet.dli.2015.442381"
+    ]
+   }
   },
   "Rageshri": {
    "ras": [
@@ -718,7 +1134,14 @@
    "sources": [
     "https://ragajunglism.org/ragas/rageshri/",
     "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
-   ]
+   ],
+   "prakriti": {
+    "is": "Madhur",
+    "basis": "read",
+    "sources": [
+     "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
+    ]
+   }
   },
   "Shankara": {
    "ras": [
@@ -729,7 +1152,14 @@
    "sources": [
     "https://tanarang.com/raag-shankara/"
    ],
-   "note": "The source names Veer and ties the raag to Shiva's fierce dance."
+   "note": "The source names Veer and ties the raag to Shiva's fierce dance.",
+   "prakriti": {
+    "is": "Gambhir",
+    "basis": "read",
+    "sources": [
+     "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
+    ]
+   }
   },
   "Sughrai": {
    "ras": [
@@ -738,7 +1168,12 @@
    ],
    "basis": "shared",
    "sources": [],
-   "note": "It sings a grave Kanada phrase in a bright, daytime way. Heard as bright yet dignified, pleasant, at times nostalgic."
+   "note": "It sings a grave Kanada phrase in a bright, daytime way. Heard as bright yet dignified, pleasant, at times nostalgic.",
+   "prakriti": {
+    "is": "",
+    "basis": "none",
+    "sources": []
+   }
   },
   "Tilang": {
    "ras": [
@@ -746,7 +1181,14 @@
    ],
    "basis": "shared",
    "sources": [],
-   "note": "Its light build leaves singers of thumri and ghazal free to colour it. Heard as flirtatious, romantic, breezy or softly heartbroken."
+   "note": "Its light build leaves singers of thumri and ghazal free to colour it. Heard as flirtatious, romantic, breezy or softly heartbroken.",
+   "prakriti": {
+    "is": "Chanchal",
+    "basis": "named",
+    "sources": [
+     "https://archive.org/details/YSVO_rag-parichay-part-1-harischandra-shrivastava"
+    ]
+   }
   },
   "Deshkar": {
    "ras": [
@@ -755,7 +1197,14 @@
    "basis": "read",
    "sources": [
     "https://ragajunglism.org/ragas/deshkar/"
-   ]
+   ],
+   "prakriti": {
+    "is": "Chanchal",
+    "basis": "read",
+    "sources": [
+     "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar"
+    ]
+   }
   },
   "Patdeep": {
    "ras": [
@@ -764,7 +1213,12 @@
    ],
    "basis": "shared",
    "sources": [],
-   "note": "Its flat Ga against natural Ni pulls toward both hope and sadness. Heard as bittersweet longing, solitude and gentle romance."
+   "note": "Its flat Ga against natural Ni pulls toward both hope and sadness. Heard as bittersweet longing, solitude and gentle romance.",
+   "prakriti": {
+    "is": "",
+    "basis": "none",
+    "sources": []
+   }
   },
   "Puriya Kalyan": {
    "ras": [
@@ -774,7 +1228,12 @@
    "basis": "read",
    "sources": [
     "https://ragajunglism.org/ragas/puriya-kalyan/"
-   ]
+   ],
+   "prakriti": {
+    "is": "",
+    "basis": "none",
+    "sources": []
+   }
   },
   "Shuddh Kalyan": {
    "ras": [
@@ -783,7 +1242,14 @@
    "basis": "read",
    "sources": [
     "https://ragajunglism.org/ragas/shuddha-kalyan/"
-   ]
+   ],
+   "prakriti": {
+    "is": "Gambhir",
+    "basis": "read",
+    "sources": [
+     "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol4"
+    ]
+   }
   },
   "Jhinjhoti": {
    "ras": [
@@ -792,7 +1258,14 @@
    "basis": "named",
    "sources": [
     "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol2"
-   ]
+   ],
+   "prakriti": {
+    "is": "Kshudra",
+    "basis": "named",
+    "sources": [
+     "https://sanskritdocuments.org/doc_z_misc_major_works/lakShyasangItam.html"
+    ]
+   }
   },
   "Saam Ved": {
    "ras": [
@@ -802,7 +1275,12 @@
    "sources": [
     "https://www.sacred-texts.com/hin/sbe01/sbe01043.htm"
    ],
-   "note": "A chant for worship, not a raag."
+   "note": "A chant for worship, not a raag.",
+   "prakriti": {
+    "is": "",
+    "basis": "none",
+    "sources": []
+   }
   },
   "Bhupali Todi": {
    "ras": [
@@ -811,7 +1289,12 @@
    "basis": "read",
    "sources": [
     "https://ragajunglism.org/ragas/bhupali-todi/"
-   ]
+   ],
+   "prakriti": {
+    "is": "",
+    "basis": "none",
+    "sources": []
+   }
   },
   "Ramdasi Malhar": {
    "ras": [
@@ -820,7 +1303,14 @@
    "basis": "read",
    "sources": [
     "https://darbar.org/raga/raamdaasi-malhaar/"
-   ]
+   ],
+   "prakriti": {
+    "is": "Gambhir",
+    "basis": "read",
+    "sources": [
+     "https://darbar.org/raga/raamdaasi-malhaar/"
+    ]
+   }
   },
   "Bageshri": {
    "ras": [
@@ -831,7 +1321,12 @@
    "sources": [
     "https://tanarang.com/wordpress/raag-bageshree/"
    ],
-   "note": "The source means the love of those who are apart, and its pathos."
+   "note": "The source means the love of those who are apart, and its pathos.",
+   "prakriti": {
+    "is": "",
+    "basis": "none",
+    "sources": []
+   }
   },
   "Kirwani": {
    "ras": [
@@ -842,7 +1337,12 @@
    "sources": [
     "https://ragajunglism.org/ragas/kirwani/"
    ],
-   "note": "In the south it is also linked with courage and devotion."
+   "note": "In the south it is also linked with courage and devotion.",
+   "prakriti": {
+    "is": "",
+    "basis": "none",
+    "sources": []
+   }
   },
   "Basant Mukhari": {
    "ras": [
@@ -851,7 +1351,12 @@
    ],
    "basis": "shared",
    "sources": [],
-   "note": "It is a young raag that joins the solemn dawn of Bhairav to the softer, more plaintive Bhairavi, so no old text fixes its ras. Heard as tender, reflective and devotional, with a wistful morning sadness."
+   "note": "It is a young raag that joins the solemn dawn of Bhairav to the softer, more plaintive Bhairavi, so no old text fixes its ras. Heard as tender, reflective and devotional, with a wistful morning sadness.",
+   "prakriti": {
+    "is": "",
+    "basis": "none",
+    "sources": []
+   }
   },
   "Suha": {
    "ras": [
@@ -860,7 +1365,12 @@
    ],
    "basis": "shared",
    "sources": [],
-   "note": "It is one of the subtle daytime Kanadas, whose mood depends on how each gharana phrases them. Heard as calm, dignified and inward, lighter than midnight Darbari, with a touch of longing."
+   "note": "It is one of the subtle daytime Kanadas, whose mood depends on how each gharana phrases them. Heard as calm, dignified and inward, lighter than midnight Darbari, with a touch of longing.",
+   "prakriti": {
+    "is": "",
+    "basis": "none",
+    "sources": []
+   }
   },
   "Ramkali": {
    "ras": [],
@@ -869,7 +1379,39 @@
     "https://ragajunglism.org/ragas/ramkali/",
     "https://tanarang.com/wordpress/raag-ramkali/"
    ],
-   "note": "The sources agree on no single ras."
+   "note": "The sources agree on no single ras.",
+   "prakriti": {
+    "is": "",
+    "basis": "none",
+    "sources": []
+   }
   }
- }
+ },
+ "prakritis": [
+  {
+   "name": "Gambhir",
+   "also": "Gambhira Gambheer",
+   "plain": "deep and weighty"
+  },
+  {
+   "name": "Sushant",
+   "also": "Sushanta",
+   "plain": "very calm"
+  },
+  {
+   "name": "Madhur",
+   "also": "Madhura",
+   "plain": "sweet"
+  },
+  {
+   "name": "Chanchal",
+   "also": "Chanchala",
+   "plain": "restless and lively"
+  },
+  {
+   "name": "Kshudra",
+   "also": "Kshudra",
+   "plain": "light, for small songs"
+  }
+ ]
 }

@@ -2,7 +2,7 @@
 
 The batch is a JSON list of songs with the same fields as songs.json, each with its "audio" link and "clearance".
 Songs already listed are skipped. New songs get today's date in India as "added" and their ritu, worked out from the raag,
-as "season". Every song needs a raag and a slot, except a Nirgun song whose source names no raag: leave both out.
+as "season". A song may carry its own "ras" with a "rasSign" (see README.md); the raag needs an entry with a prakriti in rasas.json. Every song needs a raag and a slot, except a Nirgun song whose source names no raag: leave both out.
 
 songs.json is public, so it carries the audio link only of songs that are cleared for public use. The link of any other song
 goes in the links file, which is kept outside this repository, and songs.json keeps an "id" for it instead.
@@ -19,6 +19,29 @@ def song_id(audio):
     return hashlib.sha256(audio.encode()).hexdigest()[:12]
 
 
+def check_ras(s, rasas, hindi):
+    """Says what is wrong with the song's own ras, or with its raag's entry in rasas.json."""
+    if s["raag"] and "prakriti" not in rasas["raags"].get(s["raag"], {}):
+        return f"rasas.json has no entry with a prakriti for {s['raag']}"
+    if s.get("type") == "Vedic chant" and "ras" not in s:
+        s["ras"], s["rasSign"] = ["Bhakti"], "chant"
+    names, sign, note = s.get("ras"), s.get("rasSign"), s.get("rasNote")
+    if not names and not sign and not note:
+        return ""
+    known = [r["name"] for r in rasas["rasas"]]
+    if not isinstance(names, list) or not names or any(n not in known for n in names):
+        return "ras must be a list of names from rasas.json"
+    if sign not in rasas["labels"]["signs"]:
+        return "rasSign must be one of " + ", ".join(rasas["labels"]["signs"])
+    if sign == "words" and not note:
+        return "rasSign words needs a rasNote that says what the words mean"
+    if note and note not in hindi:
+        return "rasNote needs its Hindi in hindi.json"
+    if sign == "tempo" and any(n not in rasas["raags"][s["raag"]]["ras"] for n in names):
+        return "tempo only chooses among the rasas the raag already has"
+    return ""
+
+
 def main():
     args = argparse.ArgumentParser()
     args.add_argument("batches", nargs="*")
@@ -26,6 +49,8 @@ def main():
     args = args.parse_args()
     path = pathlib.Path(__file__).resolve().parent / "songs.json"
     songs = json.loads(path.read_text())
+    rasas = json.loads((path.parent / "rasas.json").read_text())
+    hindi = json.loads((path.parent / "hindi.json").read_text())
     links = json.loads(args.links.read_text()) if args.links.exists() else {}
     known = {s.get("id") or song_id(s["audio"]) for s in songs}
     added = 0
@@ -44,6 +69,9 @@ def main():
                 sys.exit(f"Nothing added. Check the slot and audio link of {s['title']}")
             for field in ("raag", "title"):  # the site's spelling
                 s[field] = s[field].replace("Sama Veda", "Saam Ved")
+            wrong = check_ras(s, rasas, hindi)
+            if wrong:
+                sys.exit(f"Nothing added. {s['title']}: {wrong}")
             if song_id(s["audio"]) not in known:
                 s.setdefault("added", today)
                 s["season"] = ritu(s["raag"])

@@ -52,6 +52,11 @@ header{display:flex;justify-content:space-between;align-items:center;gap:8px}
 #play{position:absolute;inset:29%;border:0;border-radius:50%;background:var(--ink);color:var(--bg);font:400 clamp(22px,6vw,30px)/1.1 "Rozha One",Georgia,serif;cursor:pointer}
 #now{position:relative;display:grid;gap:6px;align-content:start}
 .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.ear{margin:0 0 14px;padding-bottom:14px;border-bottom:1px solid currentColor}.ear p{margin:0}.ear .fine:empty{display:none}.ear .fine{margin-top:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chips button{min-height:44px;padding:0 14px;border:2px solid currentColor;border-radius:22px;background:none;color:inherit;font:600 16px Mukta,system-ui,sans-serif;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--bg);border-color:var(--bg);color:var(--ink)}
+.card button.small{border-color:currentColor}.ear textarea{width:100%;height:90px;margin-top:8px}
 button.small{min-height:44px;padding:0 20px;border:2px solid var(--ink);border-radius:22px;background:none;color:inherit;font:600 16px Mukta,system-ui,sans-serif;cursor:pointer}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 #picks,#settings{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
@@ -199,6 +204,8 @@ tbody tr.listed{cursor:default}
   <p id="songLine"><b id="title"></b><span id="who"></span></p>
   <p id="rasLine" hidden><span data-t>Ras: </span><button id="rasName" class="term" aria-expanded="false" aria-controls="rasCard"></button></p>
   <div id="rasCard" class="card" role="region" aria-label="Ras" aria-live="off" hidden></div>
+  <p id="prakritiLine" hidden><span data-t>Prakriti: </span><button id="prakritiName" class="term" aria-expanded="false" aria-controls="prakritiCard"></button></p>
+  <div id="prakritiCard" class="card" role="region" aria-label="Prakriti" aria-live="off" hidden></div>
   <p id="taalLine" hidden><span data-t>Taal: </span><button id="taalName" class="term" aria-expanded="false" aria-controls="taalCard"></button></p>
   <div id="taalCard" class="card" role="region" aria-label="Taal" aria-live="off" hidden></div>
   <p id="hourLine" hidden><span data-t>Chakra of the hour: </span><button id="hourName" class="term" aria-expanded="false" aria-controls="hourCard"></button><span id="hourEnd"></span></p>
@@ -242,6 +249,7 @@ tbody tr.listed{cursor:default}
     <label><span data-t>Ritu (season)</span><select id="season"></select></label>
     <label><span data-t>Raag</span><select id="raag"></select></label>
     <label><span data-t>Ras</span><select id="ras"></select></label>
+    <label><span data-t>Prakriti (temperament)</span><select id="prakriti"></select></label>
     <label><span data-t>Taal (beat cycle)</span><select id="taal"></select></label>
     <label><span data-t>Laya (speed)</span><select id="laya"></select></label>
     <label><span data-t>Mood</span><select id="mood"></select></label>
@@ -268,7 +276,7 @@ tbody tr.listed{cursor:default}
 <footer>
   <details><summary data-t>About</summary>
     <p data-t><span class="siteName">Adi Naad</span> plays Hindustani raags at the hour tradition gives them. Press play once. It shuffles the raags of this part of the day and moves to the next part by itself. Turn Shuffle off to hear them in the order of the list. Turn Loop on to stay with one song. The seven parts come from the Saam Ved and follow the sun.</p>
-    <p data-t>A raag exists to wake a ras, a flavour of feeling. Each raag here shows its ras and where we found it. You can choose music by ras too. Ras is not in the notes alone. It lives in how the artist shapes them.</p>
+    <p data-t>A raag exists to wake a ras, a flavour of feeling. Each raag here shows its ras and where we found it, and a song shows its own where its words, form or speed tell it. You can choose music by ras too. Ras is not in the notes alone. It lives in how the artist shapes them.</p>
     <p data-t>Rest the cursor on the raag's name, or tap it, to read where it comes from, how it is built, how it feels and what it is said to do. Raag times follow tradition. They are not medical advice, and no completed test shows that a raag works better at its own hour.</p>
     <p data-t>This is version <span class="version">Beta 1.0</span>, still being tested, so expect changes.</p>
     <p><button data-t class="small" id="welcomeAgain" hidden>Play the introduction again</button></p>
@@ -420,7 +428,7 @@ const suits=(t,slot)=>t.slot===slot||(inSeason(t)&&/\b(Basant|Bahar|Malhar|Megh)
 const PLACES=[["28.61,77.21","New Delhi"],["19.08,72.88","Mumbai"],["22.57,88.36","Kolkata"],["13.08,80.27","Chennai"],["12.97,77.59","Bengaluru"],
               ["17.39,78.49","Hyderabad"],["23.02,72.57","Ahmedabad"],["18.52,73.86","Pune"],["26.91,75.79","Jaipur"],["26.85,80.95","Lucknow"],["25.32,82.97","Varanasi"],["23.26,77.41","Bhopal"]];
 const partsOf=slot=>PARTS.filter(p=>p.slot===slot&&!p.night).map(p=>p.name);
-const FILTERS=["time","season","raag","ras","taal","laya","mood","chakra","kind","origin","length","added","artist"], PICKS=[...FILTERS,"slots","moon","chant","place"];
+const FILTERS=["time","season","raag","ras","prakriti","taal","laya","mood","chakra","kind","origin","length","added","artist"], PICKS=[...FILTERS,"slots","moon","chant","place"];
 
 const SONGS=/*SONGS*/[];
 let raags=/*RAAGS*/{}, frequencies=/*FREQUENCIES*/[], chakraMap=/*CHAKRAS*/{}, rasMap=/*RASAS*/{}, taalMap=/*TAALS*/{}, rituMap=/*RITUS*/{}, intro=/*INTRO*/{}, making=/*MAKING*/{}; // definitions, the frequency library, raags matched to chakras and to ras, the taals, the welcome, and the time spent making the site
@@ -446,6 +454,8 @@ const FACETS={
   time:{test:(t,v)=>v==="any"||suits(t,PARTS.find(p=>p.name===v).slot),any:"All times",choices:()=>PARTS.map(p=>[p.name,partText(p)])},
   raag:{any:"All raags",test:has("raag"),choices:list("raag")},
   ras:{any:"Any ras",test:has("ras"),choices:()=>(rasMap.rasas||[]).map(r=>[r.name,rasText(r)])},
+  // Prakriti is the raag's temperament, kept apart from ras. It never narrows the music by itself.
+  prakriti:{first:"Any prakriti",test:has("prakriti"),choices:()=>[...(rasMap.prakritis||[]).map(p=>[p.name,named(p)]),["unknown",tr("Not known yet")]]},
   // Taal and laya never narrow the music by themselves, because the sources name them for few songs. A song in two taals counts under both.
   taal:{first:"Any taal",test:has("taals"),choices:()=>[...(taalMap.taals||[]).map(t=>[t.name,taalText(t)]),["none",tr("No taal (alap, jod or chant)")],["unknown",tr("Not known yet")]]},
   laya:{first:"Any laya",test:has("layas"),choices:()=>[...Object.entries(taalMap.laya||{}).map(([name,term])=>[name,`${tr(name)}, ${tr(term)}`]),["none",tr("No taal, so no laya")],["unknown",tr("Not known yet")]]},
@@ -467,7 +477,7 @@ const rasOfMood=m=>rasMap.rasas?.find(r=>r.moods.includes(m)), rasNamed=name=>ra
 const plain=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 // Songs that pass every filter, leaving out the ones named in "except".
 // Frequency sounds have no raag, hour or origin. They appear only when Frequency is the chosen kind.
-const RAAG_ONLY=["time","raag","ras","taal","laya","chakra","season","origin","added","artist"];
+const RAAG_ONLY=["time","raag","ras","prakriti","taal","laya","chakra","season","origin","added","artist"];
 const frequencyChosen=()=>$("kind").value==="Frequency";
 function matching(...except){
   const words=plain($("search").value).split(/\s+/).filter(Boolean);
@@ -486,7 +496,7 @@ function fillPicks(){
   }
   for(const k of RAAG_ONLY)$(k).closest("label").hidden=frequencyChosen();
   $("freqNote").hidden=!frequencyChosen(); $("partNote").hidden=$("rasNote").hidden=$("chakraNote").hidden=frequencyChosen();
-  $("rasNote").textContent=rasMap.labels?`${tr("Ras filter:")} ${tr(rasMap.labels.list)} ${tr("Each song's ras is that of its raag. The mood words were sorted under the ras by us.")}`:"";
+  $("rasNote").textContent=rasMap.labels?`${tr("Ras filter:")} ${tr(rasMap.labels.list)} ${tr("Each song's ras comes from its words, form or speed where they tell it, and otherwise from its raag. The mood words were sorted under the ras by us.")}`:"";
   $("chakraNote").textContent=chakraMap.labels?`${tr("Chakra filter:")} ${tr(chakraMap.labels.filter)} ${tr(chakraMap.labels.crown)}`:"";
 }
 function fillSettings(){
@@ -556,8 +566,10 @@ function pool(){
   let give=0; while(give<order.length&&count(give)<ENOUGH)give++;
   // A search or an artist picked by hand shows everything found, and the choices only set the order.
   const all=$("search").value.trim()||$("artist").value||nirgunChosen()||time==="any", best=count(0);
+  // For a ras picked by hand, songs marked with it themselves come before those that only have it from their raag.
+  const marked=picked("ras")?songs.filter(t=>t.sign):[]; for(const t of marked)rank.set(t.id,-1);
   songs=songs.filter(t=>all||rank.get(t.id)<=give).sort((a,b)=>rank.get(a.id)-rank.get(b.id));
-  return {songs,offSlot,wants,missing,best,rank,dropped:order.slice(0,give),waiting};
+  return {songs,offSlot,wants,missing,best,rank,marked:marked.filter(plays).length,dropped:order.slice(0,give),waiting};
 }
 // Shuffle on: every song once in a mixed order, best matches first. Shuffle off: down the list, then from the top again.
 let shuffling=true, looping=false, spot="";
@@ -623,6 +635,11 @@ const taalNamed=name=>taalMap.taals?.find(t=>t.name===name), taalsOf=t=>(t.taal|
 const layaOf=t=>(t.tempo||"").split(", ").filter(Boolean).map(x=>taalMap.laya?.[x]?`${tr(x)} (${tr(taalMap.laya[x])})`:tr(x)).join(", ");
 // A raag's ras, each with its meaning. Empty where the sources give none.
 const rasOf=t=>t.ras.map(name=>rasText(rasNamed(name))).join("; ");
+// A song's own ras: what this listener marked by ear, else what songs.json marks, else that of its raag.
+let ear={}; try{ear=JSON.parse(localStorage.getItem("adinaad-ear")||"{}")||{}}catch{}
+const raagRas=t=>rasMap.raags?.[t.raag]?.ras||[];
+function giveRas(t){const mine=ear[t.id]?.filter(rasNamed);return {ras:mine?.length?mine:t.marked?.length?t.marked:raagRas(t),sign:mine?.length?"mine":t.marked?.length?t.rasSign:""}}
+const prakritiOf=t=>rasMap.prakritis?.find(p=>p.name===rasMap.raags?.[t?.raag]?.prakriti?.is);
 const raagName=t=>t.hz?tr("Frequency"):!t.raag?tr("Raag not named by the source"):t.raag==="Saam Ved"?tr("Saam Ved chant"):tr("Raag {name}",{name:tr(t.raag)});
 // The panel already shows the raag in bold, so a title that begins with it gives only the rest: "Raga Todi (part 1)" becomes "Part 1".
 // Sources spell raags in their own ways, so a bare name counts as the raag's if its last word starts alike: "Nat Bhairon" for Nat Bhairav.
@@ -777,7 +794,7 @@ function draw(){
   $("rituLine").hidden=frequencyChosen(); $("rituName").hidden=season<0;
   $("rituDates").textContent=season<0?tr("any, chosen by you"):`, ${period(season)}${ritu()===todaysRitu()?"":tr(", chosen by you")}`;
   drawRitu(season);
-  const {songs,offSlot,missing,best,dropped,waiting}=pool();
+  const {songs,offSlot,missing,best,dropped,waiting,marked}=pool();
   $("miniPlay").textContent=$("play").textContent; $("miniTitle").textContent=current?`${titleOf(current)}${current.hz||current.title.includes(current.raag)?"":" · "+raagName(current)}`:$("partName").textContent;
   $("title").textContent=current?.raag?besideRaag(current):"";
   $("idle").textContent=current?"":tr(songs.some(plays)?"Tap play":songs.length?"Listed, not playable yet":"No songs match");
@@ -798,7 +815,8 @@ function draw(){
     if(chantsOnly)note("No raag here belongs to {ritu} ritu or to every season, so Saam Ved chants play.",{ritu:tr(ritu())});
     if(waiting)note(waiting===1?"One song of another ritu waits for the season. Choose Any ritu to hear it now.":"{waiting} songs of other ritus wait for the season. Choose Any ritu to hear them now.",{waiting});
     if(missing.includes("kind")&&!chantsOnly&&!search)note("No instrumental or sargam recording fits this moment yet, so other kinds play.");
-    if(dropped.length&&!search){
+    if(marked&&marked<open)note(marked===1?"One song carries this ras itself and plays first. The others have it from their raag.":"{marked} songs carry this ras themselves and play first. The others have it from their raag.",{marked});
+    else if(dropped.length&&!search){
       note(best===1?"One song fits every choice set for this moment and plays first.":"{best} songs fit every choice set for this moment and play first.",{best});
       note(dropped.length>1?"To keep the music going, {choices} then open up.":"To keep the music going, {choices} then opens up.",{choices:and(dropped.map(k=>tr(k)))});
     }
@@ -821,7 +839,7 @@ const seedOf=c=>c.seed&&(lang==="hi"?tr(c.seed):`${c.seed} (${c.seedLetter})`);
 const chakraFacts=c=>[["Place",capital(tr(c.place))],["Petals",c.petals.toLocaleString("en")],["Element",capital(tr(c.element))],
   ["Sanskrit letters",c.letters||tr(chakraMap.labels.noLetters)],["Seed sound",seedOf(c)],["For music, in the Sangita Ratnakara",c.musicInSangitaRatnakara]];
 const licenceLink=t=>t.licence&&link(tr(t.licence)+(/NC/.test(t.licence)?tr(", non-commercial"):""),t.licence.replace(/^CC (BY[A-Z-]*) (\d\.\d)$/,(_,kind,version)=>`https://creativecommons.org/licenses/${kind.toLowerCase()}/${version}/`));
-let about;
+let about, rasFact=null;
 function drawAbout(){
   if(about===current?.id)return;
   about=current?.id; showCard(false); drawRas(); drawTaal();
@@ -838,7 +856,10 @@ function drawAbout(){
   else{
     fact("Year",t.year); fact("Form",formOf(t));
     fact("Taal",noTaal(t)?tr("None"):taalsOf(t));
-    if(t.raag)fact(rasMap.raags?.[t.raag]?.basis==="read"?"Ras, our own reading":rasMap.raags?.[t.raag]?.basis==="shared"&&t.ras.length>1?"Mixed ras":"Ras",rasOf(t)||tr("No agreed ras found"));
+    if(t.raag)fact(t.sign?"Ras of this song":rasMap.raags?.[t.raag]?.basis==="read"?"Ras, our own reading":rasMap.raags?.[t.raag]?.basis==="shared"&&t.ras.length>1?"Mixed ras":"Ras",rasOf(t)||tr("No agreed ras found"));
+    if(!t.raag&&t.ras.length)fact("Ras of this song",rasOf(t));
+    rasFact=t.ras.length||t.raag?facts.lastChild:null;
+    if(prakritiOf(t))fact("Prakriti",named(prakritiOf(t)));
     fact("Chakra, our own match",chakraOf(t));
     fact("Laya",layaOf(t)); fact("With",t.with); fact("Copyright holder",t.rights);
     fact("Licence",licenceLink(t));
@@ -849,7 +870,7 @@ function drawAbout(){
   }
   const d=t.hz?t:raags[t.raag];
   card.append(el("h3",t.raag?raagName(t):titleOf(t)));
-  if(!d&&!t.raag)return card.append(el("p",`${raagName(t)}${ends()}${tr("So its ras, chakra and time of day are left out, not guessed.")}`),...nirgunFacts());
+  if(!d&&!t.raag)return card.append(el("p",`${raagName(t)}${ends()}${tr("So its chakra and time of day are left out, not guessed.")}`),...nirgunFacts());
   if(!d)return card.append(el("p",tr("No definition has been written for this raag yet.")));
   const list=el("dl");
   addFacts(list,[["Origin",d.origin],["Face of Shiva",d.face],["Structure",d.structure],["Texture",d.texture],["Effect on living beings, by tradition",d.tradition],
@@ -860,15 +881,52 @@ function drawAbout(){
   if(!t.hz&&t.raag!=="Saam Ved"){const key=el("p",tr("Small letters r, g, d and n are flat notes. Small m is natural Ma and M is sharp Ma."));key.className="fine";key.style.marginTop="10px";card.append(key)}
   const vadi=match?.source; card.append(sourceLine([...new Set([...d.sources,...(/^https:/.test(vadi)?[vadi]:[])])]));
 }
-// The ras of the raag being played: what it means, where it comes from, and what the oldest book says of the raag's main note.
+// The ras of the song being played: what told us, what each ras means and where it comes from, and a place to mark it by ear.
 function drawRas(){
-  const m=!current?.hz&&rasMap.raags?.[current?.raag]; showRas(false); $("rasLine").hidden=!m; if(!m)return;
-  const names=m.ras.map(rasNamed), list=el("dl"), vadi=chakraMap.raags?.[current.raag]?.vadi, byNote=rasMap.rasas.filter(r=>r.notes.includes(vadi)).map(r=>r.name), {sanskrit,roman,meaning}=rasMap.saying;
-  $("rasName").textContent=rasOf(current)?rasOf(current)+(names.length>1&&m.basis==="shared"?tr(" (mixed)"):""):tr("no agreed ras found");
-  addFacts(list,[...names.map(r=>[r.name,`${capital(tr(r.plain))}${ends()}${tr("The feeling behind it: {feeling}.",{feeling:tr(r.feeling)})}`]),["How we know",m.basis!=="shared"&&each([rasMap.labels[m.basis],m.note].filter(Boolean)," ")],["Why it is mixed",m.basis==="shared"&&each([m.note,rasMap.labels.shared]," ")],
-    ["By its main note",byNote.length&&`${tr("{note} goes with {rasas}.",{note:tr(vadi),rasas:each(byNote).replace(/, ([^,]*)$/,tr(" and ")+"$1")})} ${tr(rasMap.labels.notes)}`],["In the artist's hands",rasMap.labels.artist]]);
+  const t=current, m=!t?.hz&&rasMap.raags?.[t?.raag]; showRas(false); drawPrakriti();
+  $("rasLine").hidden=!t||!!t.hz||!(m||t.ras.length); if($("rasLine").hidden)return;
+  const vadi=chakraMap.raags?.[t.raag]?.vadi, byNote=m?rasMap.rasas.filter(r=>r.notes.includes(vadi)).map(r=>r.name):[], {sanskrit,roman,meaning}=rasMap.saying, L=rasMap.labels;
+  const build=()=>{
+  const list=el("dl"); $("rasName").textContent=rasOf(t)?rasOf(t)+(!t.sign&&t.ras.length>1&&m?.basis==="shared"?tr(" (mixed)"):""):tr("no agreed ras found");
+  const others=t.sign&&m?m.ras.filter(name=>!t.ras.includes(name)):[], meanings=name=>{const r=rasNamed(name);return [name,`${capital(tr(r.plain))}${ends()}${[tr("The feeling behind it: {feeling}.",{feeling:tr(r.feeling)}),!t.sign&&tr(m?.by?.[name]||"")].filter(Boolean).join(" ")}`]};
+  addFacts(list,[["This song",t.sign==="mine"?"Marked by you.":t.sign?each([L.signs[t.sign],t.rasNote,t.sign!=="ear"&&L.firstMark].filter(Boolean)," "):t.raag&&t.ras.length>0&&L.fromRaag],
+    ...t.ras.map(meanings),["Its raag also carries",others.length&&each(others)],
+    [t.sign?"How we know the ras of the raag":"How we know",m&&m.basis!=="shared"&&each([L[m.basis],m.note].filter(Boolean)," ")],["Why it is mixed",m?.basis==="shared"&&each([m.note,L.shared]," ")],
+    ["By its main note",byNote.length&&`${tr("{note} goes with {rasas}.",{note:tr(vadi),rasas:each(byNote).replace(/, ([^,]*)$/,tr(" and ")+"$1")})} ${tr(L.notes)}`],["In the artist's hands",L.artist]]);
+  return list};
+  let list=build();
   const saying=el("p",`${sanskrit}${lang==="hi"?"":", "+roman}: \u201c${tr(meaning)}\u201d`); saying.style.margin="0 0 12px";
-  $("rasCard").replaceChildren(el("h3",tr("Ras of {raag}",{raag:raagName(current)})),saying,list,sourceLine([...m.sources,...rasMap.sources]));
+  $("rasCard").replaceChildren(el("h3",t.raag?tr("Ras of {raag}",{raag:raagName(t)}):tr("Ras")),saying,earBox(t,()=>{const fresh=build();list.replaceWith(fresh);list=fresh}),list,sourceLine([...new Set([...(m?.sources||[]),...rasMap.sources,...(t.sign==="tempo"?["https://www.wisdomlib.org/hinduism/book/the-natyashastra/d/doc210090.html"]:[])])]));
+}
+// "What do you hear?" The answer counts at once in the list and the filters, and stays in this browser.
+function earBox(t,redraw){
+  const box=el("div","",el("p",tr("What do you hear in this song? Tap one ras, or more."))), row=el("div"), said=el("p"), foot=el("div"), undo=el("button",tr("Back to the first marking")), copy=el("button",tr("Copy all my markings"));
+  box.className="ear"; row.className="chips"; said.className="fine"; said.setAttribute("role","status"); foot.className="row"; undo.className=copy.className="small";
+  const chips=rasMap.rasas.map(r=>{const b=el("button",tr(r.name));b.onclick=()=>{const mine=new Set(ear[t.id]||[]);mine.has(r.name)?mine.delete(r.name):mine.add(r.name);mark([...mine])};row.append(b);return [r.name,b]});
+  const show=()=>{for(const [name,b] of chips)b.setAttribute("aria-pressed",!!ear[t.id]?.includes(name));undo.hidden=!ear[t.id];copy.hidden=SITE.clearedOnly||!Object.keys(ear).length;foot.hidden=undo.hidden&&copy.hidden};
+  function mark(names){
+    if(names.length)ear[t.id]=names; else delete ear[t.id];
+    let kept=true; try{localStorage.setItem("adinaad-ear",JSON.stringify(ear))}catch{kept=false}
+    for(const x of tracks)if(x.id===t.id){Object.assign(x,giveRas(x));x.words=wordsOf(x)}
+    Object.assign(t,giveRas(t)); redraw();
+    if(rasFact){rasFact.firstChild.textContent=tr("Ras of this song");rasFact.lastChild.textContent=rasOf(t)}
+    said.textContent=tr(!names.length?"The first marking is back.":kept?"Saved in this browser.":"Your browser did not save this, so it lasts until you close the page.");
+    shown=""; fillPicks(); draw(); show();
+  }
+  undo.onclick=()=>mark([]);
+  copy.onclick=async()=>{
+    const text=tracks.filter(x=>ear[x.id]).map(x=>[x.title,x.raag,x.artist,ear[x.id].join(", "),x.id].join(" | ")).join("\n");
+    let done=true; try{await navigator.clipboard.writeText(text)}catch{const box=el("textarea");box.value=text;foot.after(box);box.select();try{done=document.execCommand("copy")}catch{done=false}if(done)box.remove();}
+    said.textContent=tr(done?"Copied. Paste it in the chat, and the markings will go into the list for good.":"Copy the text in the box and paste it in the chat.");
+  };
+  foot.append(undo,copy); box.append(row,said,foot); show(); return box;
+}
+// The prakriti of the raag being played. It has a line only where a source tells it.
+function drawPrakriti(){
+  const t=current, p=!t?.hz&&prakritiOf(t), x=p&&rasMap.raags[t.raag].prakriti, L=rasMap.labels; showPrakriti(false); $("prakritiLine").hidden=!p; if(!p)return;
+  $("prakritiName").textContent=named(p); const list=el("dl");
+  addFacts(list,[["What prakriti is",each([L.prakriti,L.prakritiFrom]," ")],["How we know",each([x.basis==="named"?L.prakritiNamed:L.prakritiRead,x.note].filter(Boolean)," ")]]);
+  $("prakritiCard").replaceChildren(el("h3",tr("Prakriti of {raag}",{raag:raagName(t)})),list,sourceLine(x.sources));
 }
 // The taal of the song being played. Songs whose taal is not known have no line; the details say so.
 function drawTaal(){
@@ -911,6 +969,7 @@ function hoverCard(name,card,line,area=name){
 }
 const showCard=hoverCard($("about"),$("card"),$("line"));
 const showRas=hoverCard($("rasName"),$("rasCard"),$("rasLine"));
+const showPrakriti=hoverCard($("prakritiName"),$("prakritiCard"),$("prakritiLine"));
 const showTaal=hoverCard($("taalName"),$("taalCard"),$("taalLine"));
 hoverCard($("nirgunName"),$("nirgunCard"),$("nirgunLine"));
 hoverCard($("moonName"),$("moonCard"),$("moonLine"),$("moonLine"));
@@ -921,7 +980,7 @@ hoverCard($("rituName"),$("rituCard"),$("rituLine"),$("rituLine"));
 // The library as columns. They need more room than the screen has, so the table moves sideways, with its own slider.
 const length=t=>t.minutes?tr("{n} min",{n:Math.max(1,Math.round(t.minutes))}):"";
 const formOf=t=>each((t.form||"").split(", ").filter(Boolean));
-const COLUMNS=[["Artist",t=>tr(t.artist)],["Raag",t=>raagName(t)],["Ras",t=>each(t.ras)||(t.raag?tr("Not agreed"):"")],["Raag time",t=>t.raag&&slotTime(t.slot)],["Saam Ved part",t=>each(t.part," / ")],["Ritu",t=>tr(t.season)],["Mood",t=>each(t.mood)],
+const COLUMNS=[["Artist",t=>tr(t.artist)],["Raag",t=>raagName(t)],["Ras",t=>t.ras.length?each(t.ras)+(t.sign?"":" "+tr("(of the raag)")):t.raag?tr("Not agreed"):""],["Prakriti",t=>tr(prakritiOf(t)?.name||"")],["Raag time",t=>t.raag&&slotTime(t.slot)],["Saam Ved part",t=>each(t.part," / ")],["Ritu",t=>tr(t.season)],["Mood",t=>each(t.mood)],
   ["Chakra",t=>chakraOf(t)],["Kind",t=>each([...new Set(t.kind)])],["Length",length],["Form",formOf],["Taal",t=>noTaal(t)?tr("No taal"):taalsOf(t)],["Laya",layaOf],["Year",t=>t.year],
   ["With",t=>t.with],["Copyright holder",t=>t.rights],["Licence",t=>licenceLink(t)],...(SITE.clearedOnly?[]:[["Public use",t=>tr(capital(t.clearance||""))]]),["Source",t=>t.source&&link(t.source,t.page)]];
 const SOUND_COLUMNS=[["Pitch",t=>[...new Set(t.hz)].join(" / ")+" Hz"],["Used for",t=>each(t.mood)],["Length",length]];
@@ -1073,7 +1132,7 @@ const names=text=>[...new Set((text||"").replace(/\s*\([^)]*\)/g,"").split(/,|\s
   .map(n=>n.trim().replace(TITLES,"").trim()).filter(n=>n&&n!=="Not named").map(n=>SPELLING[n]||n))];
 const moods=text=>(text||"").split(",").map(m=>m.trim()).filter(Boolean).map(m=>m[0].toUpperCase()+m.slice(1));
 // Everything the page tells about a song, for the search box. The older spelling of Saam Ved finds the chants too.
-const wordsOf=t=>plain(inBoth(()=>[t.title,titleOf(t),t.artist,...t.artists.map(name=>lang==="hi"&&hindi["artist:"+name]),raagName(t),t.raag==="Saam Ved"&&"Sama Veda Samaveda सामवेद",tr(t.type),t.title.includes("Kabir")&&tr("Kabir"),t.ras.map(name=>{const r=rasNamed(name);return [rasText(r),r.also,tr("ras")].join(" ")}).join(" "),tr(t.season||(t.hz?"":"All seasons")),formOf(t),t.year,chakraOf(t),layaOf(t),t.with,t.rights,tr(t.licence),t.nonCommercial&&tr("non-commercial"),
+const wordsOf=t=>plain(inBoth(()=>[t.title,titleOf(t),t.artist,...t.artists.map(name=>lang==="hi"&&hindi["artist:"+name]),raagName(t),t.raag==="Saam Ved"&&"Sama Veda Samaveda सामवेद",tr(t.type),t.title.includes("Kabir")&&tr("Kabir"),t.ras.map(name=>{const r=rasNamed(name);return [rasText(r),r.also,tr("ras")].join(" ")}).join(" "),prakritiOf(t)&&[named(prakritiOf(t)),prakritiOf(t).also,tr("prakriti")].join(" "),tr(t.season||(t.hz?"":"All seasons")),formOf(t),t.year,chakraOf(t),layaOf(t),t.with,t.rights,tr(t.licence),t.nonCommercial&&tr("non-commercial"),
   t.source,tr(t.region),t.note,tr(t.clearance),t.added,t.hz&&t.hz.map(h=>h+" Hz").join(" "),length(t),t.raag?slotTime(t.slot):"",t.hz?"":PARTS.filter(p=>p.slot===t.slot).map(partText).join(" "),
   t.hz?"":noTaal(t)?tr("No taal"):taalsOf(t),...(t.taal||[]).map(x=>taalNamed(x)?.also),each(t.kind),each(t.mood)].filter(Boolean).join(" ")));
 function useSongs(songs){
@@ -1082,10 +1141,10 @@ function useSongs(songs){
   // A song has a "src" only if it may play here: a safe link, cleared rights on the public site, and a format this browser knows.
   const src=t=>safe.test(t.audio||"")&&(!SITE.clearedOnly||t.clearance==="cleared")&&(ogg||!/\.(ogg|opus)$/.test(t.audio))?t.audio:"";
   tracks=[
-    ...listed.map(t=>({...t,id:t.id||t.audio,src:src(t),slot:t.raag?+t.slot:NaN,part:t.raag?partsOf(+t.slot):[],chakra:chakraMap.raags?.[t.raag]?.chakra,ras:rasMap.raags?.[t.raag]?.ras||[],mood:moods(t.mood),
+    ...listed.map(t=>({...t,id:t.id||t.audio,src:src(t),slot:t.raag?+t.slot:NaN,part:t.raag?partsOf(+t.slot):[],chakra:chakraMap.raags?.[t.raag]?.chakra,marked:t.ras,ras:[],prakriti:[rasMap.raags?.[t.raag]?.prakriti?.is||"unknown"],mood:moods(t.mood),
         taals:noTaal(t)?["none"]:t.taal||["unknown"],layas:noTaal(t)?["none"]:t.tempo?.split(", ")||["unknown"],artists:names(t.artist),kind:[t.type,t.type==="Vedic chant"&&"Devotional",t.sargam&&"Sargam",t.nirgun&&"Nirgun"].filter(Boolean), region:t.region||"National"})),
-    ...frequencies.map(t=>({...t,id:t.title,mood:moods(t.mood),kind:["Frequency"],part:[],artists:[],ras:[],taals:[],layas:[],minutes:10})),
-  ].map(t=>({...t,words:wordsOf(t)}));
+    ...frequencies.map(t=>({...t,id:t.title,mood:moods(t.mood),kind:["Frequency"],part:[],artists:[],ras:[],prakriti:[],taals:[],layas:[],minutes:10})),
+  ].map(t=>t.hz?t:{...t,...giveRas(t)}).map(t=>({...t,words:wordsOf(t)}));
   showRights(); rituShown=""; part=activePart(); fillPicks(); draw();
 }
 function showRights(){
