@@ -21,6 +21,8 @@ data = {"/*SONGS*/[]": json.dumps(songs, ensure_ascii=False)}
 intro = json.loads((here / "intro.json").read_text())
 if intro["audio"]:
     intro["audio"] = "data:audio/mpeg;base64," + base64.b64encode((here / intro["audio"]).read_bytes()).decode()
+# The words about bhavna, spoken. The files bhavna-en.mp3 and bhavna-hi.mp3 are kept outside this repository; without them the page hides the button.
+data["/*BHAVNA*/{}"] = json.dumps({lang: "data:audio/mpeg;base64," + base64.b64encode(f.read_bytes()).decode() for lang in ("en", "hi") if (f := here / f"bhavna-{lang}.mp3").exists()})
 data["/*INTRO*/{}"] = json.dumps(intro, ensure_ascii=False)
 for mark, name in (("/*RAAGS*/{}", "raags.json"), ("/*FREQUENCIES*/[]", "frequencies.json"), ("/*CHAKRAS*/{}", "chakras.json"), ("/*RASAS*/{}", "rasas.json"), ("/*TAALS*/{}", "taals.json"), ("/*MAKING*/{}", "making.json"), ("/*HINDI*/{}", "hindi.json"), ("/*RITUS*/{}", "ritus.json"), ("/*ARTISTS*/{}", "artists.json")):
     data[mark] = (here / name).read_text().strip()

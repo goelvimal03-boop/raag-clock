@@ -37,9 +37,9 @@ p{margin:0}
 #dial path{stroke:var(--bg);stroke-width:3}#dial path[style]{stroke-width:4}
 header{display:flex;justify-content:space-between;align-items:center;gap:8px}
 .langs{flex:none;justify-self:end;display:flex;border:2px solid;border-radius:22px;overflow:hidden}
-.langs button,#welcome .langs button{min-height:44px;padding:0 14px;border:0;border-radius:0;background:none;color:inherit;font:600 16px Mukta,system-ui,sans-serif;cursor:pointer}
+.langs button,:is(#welcome,#bhavna) .langs button{min-height:44px;padding:0 14px;border:0;border-radius:0;background:none;color:inherit;font:600 16px Mukta,system-ui,sans-serif;cursor:pointer}
 .langs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-#welcome .langs button[aria-pressed=true]{background:var(--bg);color:var(--ink)}
+:is(#welcome,#bhavna) .langs button[aria-pressed=true]{background:var(--bg);color:var(--ink)}
 .langs :focus-visible{outline-offset:-5px}
 .langs span+span{display:none}
 #tagline{text-wrap:balance;font-weight:600;margin-top:6px}
@@ -141,18 +141,18 @@ tbody b{display:block;padding-top:4px;line-height:1.35}
 th small{display:block;font-weight:400;font-size:13px;padding-bottom:4px}
 tbody tr.listed{cursor:default}
 .fold>summary,.close,#mini{display:none}
-#welcome{width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:24px;border:0;background:var(--ink);color:var(--bg);overflow:auto}
-#welcome[open]{display:grid;place-items:center}
-#welcome>div{width:min(100%,620px);display:grid;gap:18px}
-#welcome h2{font-size:clamp(34px,9vw,52px)}
+:is(#welcome,#bhavna){width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:24px;border:0;background:var(--ink);color:var(--bg);overflow:auto}
+:is(#welcome,#bhavna)[open]{display:grid;place-items:center}
+:is(#welcome,#bhavna)>div{width:min(100%,620px);display:grid;gap:18px}
+:is(#welcome,#bhavna) h2{font-size:clamp(34px,9vw,52px)}
 #saying{margin:0;padding-left:16px;border-left:3px solid;font-size:18px}
 #saying [lang]{font-size:26px;line-height:1.35}
-#welcomeWords{display:grid;gap:10px;font-size:19px}
+#welcomeWords,#bhavnaWords{display:grid;gap:10px;font-size:19px}.hear{margin-top:12px}.hear .fine{margin:8px 0 0}#bhavnaWords{gap:20px;font-size:clamp(21px,5.4vw,27px);line-height:1.5}
 .speaking #welcomeWords p{opacity:.6}
 .speaking #welcomeWords p.now{opacity:1}
-#welcome button{min-height:52px;padding:0 26px;border:2px solid var(--bg);border-radius:26px;font:600 18px Mukta,system-ui,sans-serif;cursor:pointer}
-#welcomeStart{background:var(--bg);color:var(--ink)}
-#welcome :focus-visible{outline-color:var(--bg)}
+:is(#welcome,#bhavna) button{min-height:52px;padding:0 26px;border:2px solid var(--bg);border-radius:26px;font:600 18px Mukta,system-ui,sans-serif;cursor:pointer}
+#welcomeStart,#bhavnaPlay{background:var(--bg);color:var(--ink)}
+:is(#welcome,#bhavna) :focus-visible{outline-color:var(--bg)}
 /* Phones: Play first, everything else folded away, definitions as a sheet from the bottom, and Play and Next in reach of the thumb. */
 @media(max-width:700px){
   main{gap:20px;padding-top:14px}
@@ -183,7 +183,7 @@ tbody tr.listed{cursor:default}
   .card{position:fixed;top:auto!important;bottom:0;max-height:75svh;border-radius:18px 18px 0 0;padding:16px 18px calc(24px + env(safe-area-inset-bottom));box-shadow:0 0 0 100vmax #0007;z-index:9;overscroll-behavior:contain}
   .close{display:block;position:sticky;top:0;margin:0 0 -44px auto;height:44px;padding:0 18px;border:0;border-radius:22px;background:var(--bg);color:var(--ink);font:600 16px Mukta,system-ui,sans-serif}
   #welcomeWords{gap:6px;font-size:17px}
-  #welcome{padding:14px 20px}#welcome>div{gap:12px}:lang(hi) #welcomeTitle{font-size:clamp(24px,7.4vw,34px)}
+  :is(#welcome,#bhavna){padding:14px 20px}:is(#welcome,#bhavna)>div{gap:12px}:lang(hi) #welcomeTitle{font-size:clamp(24px,7.4vw,34px)}
   footer{padding-bottom:calc(100px + env(safe-area-inset-bottom))}
   #mini:not([hidden]){display:flex;gap:10px;align-items:center;position:fixed;z-index:8;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--ink);color:var(--bg)}
   #miniTitle{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-weight:600}
@@ -219,6 +219,8 @@ tbody tr.listed{cursor:default}
   <div id="artistCard" class="card" role="region" aria-label="Artist" aria-live="off" hidden><div></div></div>
   <p id="rasLine" hidden><span data-t>Ras: </span><button id="rasName" class="term" aria-expanded="false" aria-controls="rasCard"></button></p>
   <div id="rasCard" class="card" role="region" aria-label="Ras" aria-live="off" hidden></div>
+  <p id="bhavnaLine"><span data-t>Bhavna: </span><button data-t id="bhavnaName" class="term" aria-expanded="false" aria-controls="bhavnaCard">the singer's and your own</button></p>
+  <div id="bhavnaCard" class="card" role="region" aria-label="Bhavna" aria-live="off" hidden><h3 data-t>Bhavna</h3><p data-t>A raag begins in the singer's bhavna, the feeling held within. It reaches you as bhav, in the sound. What you taste is ras. Your own bhavna completes it.</p><p data-t>Take one quiet breath, and receive the song.</p><div class="hear" hidden><button class="small"></button><p class="fine" data-t>Claude's words in a computer-made voice, with a quiet tone of 432 Hz.</p></div></div>
   <p id="prakritiLine" hidden><span data-t>Prakriti: </span><button id="prakritiName" class="term" aria-expanded="false" aria-controls="prakritiCard"></button></p>
   <div id="prakritiCard" class="card" role="region" aria-label="Prakriti" aria-live="off" hidden></div>
   <p id="taalLine" hidden><span data-t>Taal: </span><button id="taalName" class="term" aria-expanded="false" aria-controls="taalCard"></button></p>
@@ -325,6 +327,15 @@ tbody tr.listed{cursor:default}
     <div id="welcomeWords"></div>
     <p class="fine making" hidden></p>
     <div class="row"><button id="welcomeStart">Start</button><button data-t id="welcomeSkip" class="small">Skip to the music</button></div>
+  </div>
+</dialog>
+<dialog id="bhavna" aria-labelledby="bhavnaTitle">
+  <div>
+    <div class="langs" role="group" aria-label="Language"><button value="en" lang="en"><span>English</span><span>EN</span></button><button value="hi" lang="hi"><span>हिन्दी</span><span>हिं</span></button></div>
+    <h2 data-t id="bhavnaTitle">Bhavna</h2>
+    <div id="bhavnaWords"><p data-t>A raag begins in the singer's bhavna, the feeling held within. It reaches you as bhav, in the sound. What you taste is ras. Your own bhavna completes it.</p><p data-t>Take one quiet breath, and receive the song.</p></div>
+    <div class="hear" hidden><button class="small"></button><p class="fine" data-t>Claude's words in a computer-made voice, with a quiet tone of 432 Hz.</p></div>
+    <div class="row"><button data-t id="bhavnaPlay">Play</button><button data-t id="bhavnaSkip" class="small">Skip</button></div>
   </div>
 </dialog>
 <div id="tour" hidden>
@@ -472,7 +483,7 @@ const partsOf=slot=>PARTS.filter(p=>p.slot===slot&&!p.night).map(p=>p.name);
 const FILTERS=["time","season","raag","ras","prakriti","taal","laya","mood","chakra","kind","origin","length","added","artist"], PICKS=[...FILTERS,"slots","moon","chant","tanpura","place"];
 
 const SONGS=/*SONGS*/[];
-let raags=/*RAAGS*/{}, frequencies=/*FREQUENCIES*/[], chakraMap=/*CHAKRAS*/{}, rasMap=/*RASAS*/{}, taalMap=/*TAALS*/{}, rituMap=/*RITUS*/{}, artists=/*ARTISTS*/{}, intro=/*INTRO*/{}, making=/*MAKING*/{}; // definitions, the frequency library, raags matched to chakras and to ras, the taals, the welcome, and the time spent making the site
+let raags=/*RAAGS*/{}, frequencies=/*FREQUENCIES*/[], chakraMap=/*CHAKRAS*/{}, rasMap=/*RASAS*/{}, taalMap=/*TAALS*/{}, rituMap=/*RITUS*/{}, artists=/*ARTISTS*/{}, intro=/*INTRO*/{}, making=/*MAKING*/{}, bhavnaVoice=/*BHAVNA*/{}; // definitions, the frequency library, raags matched to chakras and to ras, the taals, the welcome, and the time spent making the site
 let tracks=[], current=null, wanted=false, bag=[], fails=0, part=PARTS[0], chanting=false, lastCheck=Date.now(), fading=false, began=0;
 let saved={}; try{saved=JSON.parse(localStorage.getItem("raagclock")||"{}")}catch{}
 
@@ -708,9 +719,10 @@ function makeTanpura(sa,withPa){
 }
 // Plays the tanpura, then the song chosen to follow. It uses the same audio element, because a locked phone lets no other one begin.
 let upNext=null;
-function rest(){
-  const song=pickNext(); if(!song||song.hz||$("tanpura").value==="off")return start(song);
-  upNext=song; fading=false; audio.volume=1; audio.src=makeTanpura(song.sa,/\bP\b/.test(raags[song.raag]?.structure?.split(". ")[0]||""));
+const hasPa=song=>/\bP\b/.test(raags[song.raag]?.structure?.split(". ")[0]||"");
+function rest(song=pickNext()){
+  if(!song||song.hz||$("tanpura").value==="off")return start(song);
+  wanted=true; upNext=song; fading=false; audio.volume=1; audio.src=makeTanpura(song.sa,hasPa(song));
   audio.play().catch(e=>{if(e.name!=="AbortError"&&upNext)afterRest()}); draw();
 }
 function afterRest(){const song=upNext;upNext=null;start(playing().songs.some(t=>t.id===song.id)?song:pickNext())}
@@ -758,6 +770,7 @@ function sound(){
   });
 }
 function start(track){
+  if(voice.getAttribute("src")){resume=false;hush()}
   if(blocked&&!track?.hz)return stop(PREVIEW);
   if(!track){wanted=false;audio.pause();current=null;draw();return}
   current=track; spot=track.id; wanted=true; fading=false; chanting=false; upNext=null; began=Date.now();
@@ -767,7 +780,29 @@ function start(track){
   draw();
 }
 function next(){if(introducing)return endWelcome();say("");start(pickNext())}
+// Before a listener's first song a short introduction to bhavna stays until Play or Skip. Play goes in over the tanpura, Skip goes straight to the song.
+// Until then nothing starts by itself. The same words open again from the Bhavna line beside the ras.
+let bhavnaSeen=false; try{bhavnaSeen=!!localStorage.getItem("adinaad-bhavna")}catch{}
+function openBhavna(){if(bhavnaSeen||blocked||!tracks.length)return false;$("bhavna").showModal();return true}
+function closeBhavna(slowly){
+  bhavnaSeen=true; try{localStorage.setItem("adinaad-bhavna","seen")}catch{}
+  hush(); $("bhavna").close(); if(slowly&&!spoken)rest(); else next(); offerTour();
+}
+// The same words spoken, only when asked for. The song waits meanwhile and goes on afterwards. Play goes straight to the song then, so that two tunings do not follow each other.
+const voice=new Audio(); let resume=false, spoken=false;
+function hush(){voice.pause();voice.removeAttribute("src");dressHear();if(resume){resume=false;if(current&&!wanted)toggle()}}
+function hear(){
+  if(voice.getAttribute("src"))return hush();
+  resume=wanted&&!$("bhavna").open; if(resume)toggle();
+  spoken=true; voice.src=bhavnaVoice[lang]; voice.play().catch(e=>{if(e.name!=="AbortError")hush()}); dressHear();
+}
+function dressHear(){for(const box of document.querySelectorAll(".hear")){box.hidden=!bhavnaVoice[lang];box.firstChild.textContent=tr(voice.getAttribute("src")?"Stop the voice":"Hear these words")}}
+voice.onended=voice.onerror=()=>{if(voice.getAttribute("src"))hush()};
+for(const box of document.querySelectorAll(".hear"))box.firstChild.onclick=hear;
+$("bhavnaPlay").onclick=()=>closeBhavna(true); $("bhavnaSkip").onclick=()=>closeBhavna(false);
+$("bhavna").oncancel=e=>{e.preventDefault();closeBhavna(false)};
 function toggle(){
+  if(voice.getAttribute("src")&&!$("bhavna").open){resume=false;hush()}
   if(introducing)return audio.paused?audio.play():audio.pause();
   say("");
   if(wanted&&!heard)sound(); // still loading its first song, so this tap means play, not pause
@@ -1073,14 +1108,16 @@ function drawNirgun(){$("nirgunCard").replaceChildren(el("h3",tr("Nirgun")),...n
 function hoverCard(name,card,line,area=name){
   let pinned=false, closing, opening;
   const show=on=>{
-    clearTimeout(closing); clearTimeout(opening); if(!on)pinned=false;
+    clearTimeout(closing); clearTimeout(opening); opening=0; if(!on)pinned=false;
     if(on&&!card.querySelector(".close")){const x=el("button",tr("Close"));x.className="close";x.onclick=()=>{show(false);name.focus()};card.prepend(x)}
     card.hidden=!on; name.setAttribute("aria-expanded",on);
     if(on)card.style.top=line.offsetTop+line.offsetHeight+4+"px";
   };
   for(const e of [area,card]){
-    e.onpointerenter=x=>{if(x.pointerType==="mouse"){clearTimeout(closing);if(card.hidden&&!name.hidden)opening=setTimeout(show,150,true)}}; // a cursor only passing by opens nothing
-    e.onpointerleave=x=>{clearTimeout(opening);if(x.pointerType==="mouse"&&!pinned)closing=setTimeout(show,300,false)};
+    e.onpointerenter=x=>{if(x.pointerType==="mouse")clearTimeout(closing)};
+    // Opens for a moving cursor that stays, not for one passing by, nor for a still one when the page shifts under it.
+    e.onpointermove=x=>{if(x.pointerType==="mouse"&&card.hidden&&!name.hidden&&!opening)opening=setTimeout(show,150,true)};
+    e.onpointerleave=x=>{clearTimeout(opening);opening=0;if(x.pointerType==="mouse"&&!pinned)closing=setTimeout(show,300,false)};
   }
   area.onclick=()=>{if(name.hidden)return;if(pinned)show(false);else{show(true);pinned=true}};
   document.addEventListener("keydown",e=>{if(e.key==="Escape")show(false)});
@@ -1091,6 +1128,7 @@ const showCard=hoverCard($("about"),$("card"),$("line"));
 // One card serves all the names on the artist line; "held" is the name it was opened from by a tap or click.
 const showArtists=hoverCard({hidden:false,focus:()=>named1?.focus(),setAttribute(k,on){if(!on)held=null;for(const b of $("artistNames").querySelectorAll("button"))b.setAttribute(k,on&&b===named1)}},$("artistCard"),$("artistLine"),$("artistNames"));
 const showRas=hoverCard($("rasName"),$("rasCard"),$("rasLine"));
+hoverCard($("bhavnaName"),$("bhavnaCard"),$("bhavnaLine"));
 const showPrakriti=hoverCard($("prakritiName"),$("prakritiCard"),$("prakritiLine"));
 const showTaal=hoverCard($("taalName"),$("taalCard"),$("taalLine"));
 hoverCard($("nirgunName"),$("nirgunCard"),$("nirgunLine"));
@@ -1179,7 +1217,7 @@ function followWords(){
 }
 function endWelcome(){
   introducing=false; try{localStorage.setItem("adinaad-welcome",intro.version)}catch{}
-  audio.pause(); $("welcome").close(); next(); offerTour();
+  audio.pause(); $("welcome").close(); if(openBhavna())return; next(); offerTour();
 }
 $("welcomeStart").onclick=speak; $("welcomeSkip").onclick=endWelcome; $("welcomeAgain").onclick=openWelcome;
 $("welcome").oncancel=e=>{e.preventDefault();endWelcome()};
@@ -1208,13 +1246,13 @@ function drawBar(){
   $("total").textContent=known?minutes(audio.duration):upNext?tr("Tanpura"):current?.minutes?tr("about {time}",{time:minutes(current.minutes*60)}):"0:00";
   const playing=wanted&&!audio.paused;
   $("barPlay").setAttribute("aria-label",tr(playing?"Pause":"Play")); $("barPlay").querySelector("path").setAttribute("d",playing?"M6 5h4v14H6zM14 5h4v14h-4z":"M7 4l13 8-13 8z");
-  $("barStop").disabled=!current;
+  $("barStop").disabled=!current&&!upNext;
   $("shuffle").setAttribute("aria-pressed",shuffling); $("loop").setAttribute("aria-pressed",looping||!!current?.hz); $("loop").disabled=!!current?.hz;
 }
 function jump(seconds){if(upNext||!isFinite(audio.duration))return;began=Date.now();audio.currentTime=Math.min(Math.max(0,seconds),audio.duration-.5);drawBar()}
 $("seek").oninput=()=>{dragging=true;drawBar()};
 $("seek").onchange=()=>{const to=$("seek").value/1000*audio.duration;dragging=false;jump(to)};
-function halt(){if(!current)return;if(upNext){upNext=null;audio.src=current.src}wanted=false;fading=false;audio.volume=1;audio.pause();audio.currentTime=0;say("");draw()}
+function halt(){if(!current&&!upNext)return;if(upNext){upNext=null;current?audio.src=current.src:audio.removeAttribute("src")}wanted=false;fading=false;audio.volume=1;audio.pause();audio.currentTime=0;say("");draw()}
 $("barPlay").onclick=toggle; $("barStop").onclick=halt;
 $("shuffle").onclick=()=>{shuffling=!shuffling;bag=[];try{localStorage.setItem("adinaad-shuffle",shuffling?"on":"off")}catch{}draw()};
 $("loop").onclick=()=>{looping=!looping;fading=false;audio.volume=1;drawBar()};
@@ -1308,7 +1346,7 @@ async function refresh(){
 }
 // Everything on the page that does not change with the music, in the language chosen.
 function dressPage(){
-  drawNirgun(); setQuiet(quiet);
+  drawNirgun(); setQuiet(quiet); if(voice.getAttribute("src"))hush(); dressHear();
   document.documentElement.lang=lang;
   for(const e of document.querySelectorAll("[data-t]")){e.english??=e.innerHTML;e.innerHTML=tr(e.english)}
   for(const e of document.querySelectorAll("[aria-label]:not(#barPlay)")){e.label??=e.getAttribute("aria-label");e.setAttribute("aria-label",tr(e.label))}
@@ -1358,6 +1396,7 @@ const TOUR=[
   ["#partLine","The hour","The part of the day whose raags are playing now. Any underlined word on this side opens a card about itself."],
   ["#artistLine","Artist","Who is singing or playing. Rest the cursor on a name, or tap it, for a short introduction."],
   ["#rasLine","Ras","The feeling this song or its raag wakes. In its card you can mark what you hear yourself."],
+  ["#bhavnaLine","Bhavna","The feeling held within, by the singer and by you. It opens the few words from the beginning again."],
   ["#line","The raag","The raag now playing. Its card tells where it comes from, how it is built, how it feels and what tradition says of it."],
   ["#player","Audio bar","Drag the line to move within a song. Shuffle mixes the order and Loop stays with one song. A soft tanpura plays between songs."],
   ["#settings","Settings","Your city, for the true sunrise. How the clock counts the day. And the moon, the Saam Ved chant and the tanpura, on or off."],
@@ -1422,6 +1461,7 @@ function endTour(){
 }
 function startTour(){setQuiet(false);for(const c of document.querySelectorAll(".card"))c.hidden=true;tourOpened=[];tour=TOUR.filter(([at])=>document.querySelector(at)&&!document.querySelector(at).closest("[hidden]"));tourGo(0)}
 function offerTour(){
+  if(!$("tour").hidden)return;
   let seen=true; try{seen=!!localStorage.getItem("adinaad-tour")}catch{} if(seen)return;
   tourAt=-1; $("tour").hidden=false; $("tour").classList.add("offer"); $("tourMenu").hidden=true; dressTour(); $("tourBox").removeAttribute("style");
 }
@@ -1443,6 +1483,7 @@ async function boot(){
   if(online){await refresh();setInterval(refresh,36e5)}
   $("welcomeAgain").hidden=!intro.lines?.length;
   if(intro.lines?.length&&!heardWelcome())return openWelcome();
+  if(openBhavna())return;
   offerTour();
   if(tracks.length&&!current)next(); // starts by itself where the browser allows sound; otherwise Play is one tap
 }
