@@ -21,8 +21,18 @@ data = {"/*SONGS*/[]": json.dumps(songs, ensure_ascii=False)}
 intro = json.loads((here / "intro.json").read_text())
 if intro["audio"]:
     intro["audio"] = "data:audio/mpeg;base64," + base64.b64encode((here / intro["audio"]).read_bytes()).decode()
-# The words about bhavna, spoken. The files bhavna-en.mp3 and bhavna-hi.mp3 are kept outside this repository; without them the page hides the button.
-data["/*BHAVNA*/{}"] = json.dumps({lang: "data:audio/mpeg;base64," + base64.b64encode(f.read_bytes()).decode() for lang in ("en", "hi") if (f := here / f"bhavna-{lang}.mp3").exists()})
+# The words about bhavna, spoken. The files bhavna-en.mp3 and bhavna-hi.mp3 are kept outside this repository: beside this
+# script, or in the folder "voice" next to the links file. Without them the page hides the button.
+folders = [here] + [pathlib.Path(p).resolve().parent / "voice" for p in sys.argv[2:3]]
+spoken = {}
+for lang in ("en", "hi"):
+    for f in (folder / f"bhavna-{lang}.mp3" for folder in folders):
+        if f.exists():
+            spoken[lang] = "data:audio/mpeg;base64," + base64.b64encode(f.read_bytes()).decode()
+            break
+    else:
+        print(f"No bhavna-{lang}.mp3 found: the page will not speak the words about bhavna.")
+data["/*BHAVNA*/{}"] = json.dumps(spoken)
 data["/*INTRO*/{}"] = json.dumps(intro, ensure_ascii=False)
 for mark, name in (("/*RAAGS*/{}", "raags.json"), ("/*FREQUENCIES*/[]", "frequencies.json"), ("/*CHAKRAS*/{}", "chakras.json"), ("/*RASAS*/{}", "rasas.json"), ("/*TAALS*/{}", "taals.json"), ("/*MAKING*/{}", "making.json"), ("/*HINDI*/{}", "hindi.json"), ("/*RITUS*/{}", "ritus.json"), ("/*ARTISTS*/{}", "artists.json")):
     data[mark] = (here / name).read_text().strip()
