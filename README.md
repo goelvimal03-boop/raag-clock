@@ -1,15 +1,18 @@
-# Adi Naad
+# Dhwani Yatra, The Journey of Sound
+
+The name on the page is ध्वनि यात्रा in Hindi and The Journey of Sound in English. Until 30 December 2026 it was Adi Naad; the `adinaad-` keys in the browser keep that name so that listeners keep their choices.
 
 An audio-only player that shuffles raags suited to this part of the day and moves to the next part by itself. With Shuffle off it goes down the list; with Loop on it stays with one song.
 
 - `index.html` is the player.
 - `songs.json` is the song list. The page reads it when it opens and every hour.
-- `intro.json` is the spoken welcome: `title`, `audio` (an MP3 file in this folder, or empty) and `lines`, each with `text` and, if wanted, `at`, the second when it is spoken. It shows once per visitor, and again when `version` changes. With no lines there is no welcome. `lang` is the language of the words, such as `hi`; without it they count as English.
+- `intro.json` is the spoken welcome: `title`, `audio` (an MP3 file in this folder, or empty) and `lines`, each with `text` and, if wanted, `at`, the second when it is spoken. It shows once per visitor, and again when `version` changes. With no lines there is no welcome. `lang` is the language of the words, such as `hi`; without it they count as English. A `note`, if there is one, shows below the words.
 - `making.json` is the "Time in the making" shown on the page. After work on the project, run `python3 making.py STRETCHES.json START END` with the start and end in UTC. `STRETCHES.json` lists when people were at work, so it must stay outside the repository.
 - `python3 add_songs.py batch.json --links audio-links.json` adds songs. The page lists every song but plays only those with `clearance` set to `cleared`. This repository is public, so `songs.json` has no `audio` link for the others, only an `id`. Their links go in `audio-links.json`, which must stay outside the repository.
 - The clock is `PARTS` in `index.html`: the seven parts of the day in Chandogya Upanishad 2.9, following the sun, and two night watches the passage does not name. Each part plays the raags of one `slot`, so songs need no extra field. The passage names no raags and no lengths; both are this project's own step, and the page says so.
 - When the page opens, ritu, time, raag, ras, mood, chakra and kind are set for the moment by `moment()`. If fewer than `ENOUGH` songs fit, the choices in `GIVE_WAY` open up in that order.
-- A raag tied to another ritu does not play by itself. It plays only when a raag, an artist, a search or "Any ritu" asks for it (`waits()`).
+- A raag tied to another ritu does not play by itself. It plays only when a raag, an artist, a search, its ritu or "All" in the ritu menu asks for it (`waits()`).
+- The menus of the library have tick boxes (`fillMenu()`, `flip()`, `chosen`). Ticks in one menu add up, menus narrow each other, and nothing ticked means all. The hour and the ritu open with the present one ticked and return to the clock when their ticks are cleared. A raag or an artist ticked by hand plays at any hour. Frequency sounds never mix with songs. In Hindi, मौन is only for a person who keeps silent; the silence where sound ends is निःशब्द.
 - The site writes "Saam Ved". `add_songs.py` changes "Sama Veda" in new songs to match, and chants have `raag` set to `Saam Ved`.
 - `ritu.py` says which raags belong to which of the six ritus, with sources.
 - `raags.json` holds the definition shown for each raag: `origin`, `structure`, `texture`, `tradition` (what it is said to do), `tested` (what a listening study found, or empty) and `sources` (links). Four raags also have `face`, the face of Shiva they came from in the Sangita Darpana; it changes no hour or ritu. Write it in your own words and keep "tradition" apart from "tested". Small letters are flat notes, `m` is natural Ma and `M` is sharp Ma.
@@ -26,7 +29,7 @@ An audio-only player that shuffles raags suited to this part of the day and move
 - The page keeps the listener's choices in the browser only: ticked songs (`adinaad-ticks`), marks by ear (`adinaad-ear`), language (`adinaad-lang`), and whether the guided tour was offered (`adinaad-tour`). The steps of the tour are `TOUR` in `index.html`; a new control needs a step there. The page colours are `SKY`, one set per part of the day, and text always keeps a contrast of 7 to 1.
 - Before a listener's first song the page introduces bhavna (`#bhavna`, remembered as `adinaad-bhavna`); the same words open from the Bhavna line. The words can be heard in a computer-made voice, Kokoro-82M (Apache 2.0, voice hf_alpha), over a tanpura and a tone of 432 Hz. The two recordings are not in this repository: put `bhavna-en.mp3` and `bhavna-hi.mp3` beside `make_offline.py` to include them. Make no claim about what 432 Hz does. A change to the words needs new recordings.
 - The tanpura between songs is made by the browser (`makeTanpura`), not recorded. It uses the next song's `sa`, in Hz, when songs.json gives it, and otherwise a neutral C sharp. Add `sa` only when it was measured or a source gives it.
-- `python3 make_offline.py "Adi Naad.html"` builds the player as one file that opens without a server and plays what the website plays. Add the path of `audio-links.json` for a private test copy that plays every song. Do not publish that copy.
+- `python3 make_offline.py "Dhwani Yatra.html"` builds the player as one file that opens without a server and plays what the website plays. Add the path of `audio-links.json` for a private test copy that plays every song. Do not publish that copy.
 
 Optional song fields: `year` (of the recording), `form`, `taal` (list of names), `tempo`, `rights` (holder named by the source), `with` (accompanists), `clearance` (`cleared`, `doubtful` or `not allowed`), `clearanceNote`, `nonCommercial` (`true` or `false`) `sargam` (`true` when the source says the note names are sung) and `nirgun` (`true` when the source, or a reference you can cite, calls the song nirgun; keep `type` as it is). A Nirgun song whose source names no raag has `raag` "" and no `slot`: it plays only when Nirgun, its artist, all times or a search asks for it. Leave out what the source does not give.
 
@@ -37,7 +40,7 @@ The settings are in `SITE`, near the top of the script in `index.html`. To chang
 1. Check that `clearedOnly` is `true`, so that only songs marked `cleared` play. The others stay in the list with a note.
 2. For a visitor count, make a free account at goatcounter.com, turn on "Allow adding visitor counts on your website" there, and put its code in `counter`.
 3. Check the owner and email, and raise `version` with each release. It is shown by the name.
-4. Check the name. An "Adi Naad Academy" (adinaadgong.org) has taught gong and sound healing since 2012.
+4. Check the name Dhwani Yatra once more for other users.
 5. Older versions in this repository's history still hold the audio links of uncleared songs. Starting the public site in a new repository leaves them behind.
 6. Turn on GitHub Pages: Settings, Pages, branch `main`, folder `/ (root)`, Save.
 7. If the address changes, update the links that start with `https://goelvimal03-boop.github.io` in the head of `index.html`.

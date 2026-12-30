@@ -1,6 +1,6 @@
 """Build the player as one file that opens without a web server:
 
-python3 make_offline.py "Adi Naad.html" [audio-links.json]
+python3 make_offline.py "Dhwani Yatra.html" [audio-links.json]
 
 With the links file, which is kept outside this repository, the file plays every song. It is for private testing only.
 Without it, the file plays what the website plays: the songs cleared for public use.
