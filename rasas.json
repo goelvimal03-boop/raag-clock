@@ -1385,6 +1385,21 @@
     "basis": "none",
     "sources": []
    }
+  },
+  "Malgunji": {
+   "ras": [
+    "Shringar"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://tanarang.com/wordpress/raag-malgunji/"
+   ],
+   "note": "Our reading: most of the songs the source lists are of longing for the beloved.",
+   "prakriti": {
+    "is": "",
+    "basis": "none",
+    "sources": []
+   }
   }
  },
  "prakritis": [
