@@ -19,7 +19,8 @@
   "form": "Alap",
   "clearance": "cleared",
   "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "sa": 147.1
  },
  {
   "note": "",
@@ -98,7 +99,8 @@
   "with": "Sanjoy Adhikary (Tabla), Jyoti Goho (Harmonium)",
   "clearance": "cleared",
   "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "sa": 155.8
  },
  {
   "note": "",
@@ -122,7 +124,8 @@
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
   "id": "6684f546d2da",
-  "year": "1956"
+  "year": "1956",
+  "sa": 134.8
  },
  {
   "note": "",
@@ -154,7 +157,8 @@
   "ras": [
    "Karun"
   ],
-  "rasSign": "tempo"
+  "rasSign": "tempo",
+  "sa": 157.7
  },
  {
   "note": "Late-morning raag; some hear it as a night raag",
@@ -186,7 +190,8 @@
    "Shringar"
   ],
   "rasSign": "words",
-  "rasNote": "The words say that the beloved has come."
+  "rasNote": "The words say that the beloved has come.",
+  "sa": 160.4
  },
  {
   "note": "Concert tape that also holds other songs and bhajans. The source names Malkauns for the recording but does not say where it begins",
@@ -298,7 +303,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "id": "8aacc42aa208"
+  "id": "8aacc42aa208",
+  "sa": 149.7
  },
  {
   "note": "",
@@ -320,7 +326,8 @@
   "with": "Sunil Ratnaparakhi (Tabla), Chinmay Kothekar (Harmonium)",
   "clearance": "cleared",
   "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "sa": 156.7
  },
  {
   "note": "",
@@ -342,7 +349,8 @@
   "form": "Alap",
   "clearance": "cleared",
   "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "sa": 147.1
  },
  {
   "note": "",
@@ -369,7 +377,8 @@
   "with": "Chaitanya Joshi (Violin), Siddhesh Bicholkar (Harmonium), Prasad Padhye (Tabla)",
   "clearance": "cleared",
   "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "sa": 147.1
  },
  {
   "note": "",
@@ -397,7 +406,8 @@
   "with": "Gourab Chatterjee (Harmonium), Indranil Bhaduri (Tabla)",
   "clearance": "cleared",
   "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "sa": 147.1
  },
  {
   "note": "",
@@ -642,7 +652,8 @@
   "with": "Sunil Ratnaparakhi (Tabla), Chinmay Kothekar (Harmonium)",
   "clearance": "cleared",
   "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "sa": 138.8
  },
  {
   "note": "",
@@ -669,7 +680,8 @@
   "with": "Paromita Mukherjee (Harmonium), Indranil Bhaduri (Tabla)",
   "clearance": "cleared",
   "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "sa": 138.8
  },
  {
   "note": "",
@@ -698,7 +710,8 @@
   "with": "Paromita Mukherjee (Harmonium), Indranil Bhaduri (Tabla)",
   "clearance": "cleared",
   "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "sa": 138.8
  },
  {
   "note": "",
@@ -726,7 +739,8 @@
   "with": "Paromita Mukherjee (Harmonium), Indranil Bhaduri (Tabla)",
   "clearance": "cleared",
   "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "sa": 138.8
  },
  {
   "note": "",
@@ -782,7 +796,8 @@
   "ras": [
    "Shringar"
   ],
-  "rasSign": "thumri"
+  "rasSign": "thumri",
+  "sa": 147.1
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -811,7 +826,8 @@
   "ras": [
    "Shringar"
   ],
-  "rasSign": "thumri"
+  "rasSign": "thumri",
+  "sa": 155.8
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -840,7 +856,8 @@
   "ras": [
    "Shringar"
   ],
-  "rasSign": "thumri"
+  "rasSign": "thumri",
+  "sa": 147.1
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -869,7 +886,8 @@
   "ras": [
    "Bhakti"
   ],
-  "rasSign": "bhajan"
+  "rasSign": "bhajan",
+  "sa": 156.7
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -896,7 +914,8 @@
   "ras": [
    "Bhakti"
   ],
-  "rasSign": "bhajan"
+  "rasSign": "bhajan",
+  "sa": 132.1
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -987,7 +1006,8 @@
   "form": "Alap",
   "clearance": "cleared",
   "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "sa": 147.1
  },
  {
   "note": "",
@@ -1018,7 +1038,8 @@
   "ras": [
    "Karun"
   ],
-  "rasSign": "tempo"
+  "rasSign": "tempo",
+  "sa": 138.8
  },
  {
   "note": "",
@@ -1050,7 +1071,8 @@
   "ras": [
    "Karun"
   ],
-  "rasSign": "tempo"
+  "rasSign": "tempo",
+  "sa": 138.8
  },
  {
   "note": "",
@@ -1073,7 +1095,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "id": "3bfa89b5e1e5"
+  "id": "3bfa89b5e1e5",
+  "sa": 231.0
  },
  {
   "note": "",
@@ -1096,7 +1119,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "id": "177fa63923c1"
+  "id": "177fa63923c1",
+  "sa": 229.6
  },
  {
   "note": "Late morning, before noon",
@@ -1140,7 +1164,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "id": "6929c7345115"
+  "id": "6929c7345115",
+  "sa": 138.0
  },
  {
   "note": "",
@@ -1418,7 +1443,8 @@
   "ras": [
    "Karun"
   ],
-  "rasSign": "tempo"
+  "rasSign": "tempo",
+  "sa": 138.8
  },
  {
   "note": "",
@@ -1563,7 +1589,8 @@
    "Shringar"
   ],
   "rasSign": "words",
-  "rasNote": "The words ask how to stay patient while apart."
+  "rasNote": "The words ask how to stay patient while apart.",
+  "sa": 140.4
  },
  {
   "note": "",
@@ -1585,7 +1612,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "id": "c65f72a95192"
+  "id": "c65f72a95192",
+  "sa": 156.7
  },
  {
   "note": "",
@@ -1607,7 +1635,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "id": "dde8d384c683"
+  "id": "dde8d384c683",
+  "sa": 231.6
  },
  {
   "note": "Light raag; often sung at any hour",
@@ -1707,7 +1736,8 @@
   "form": "Alap",
   "clearance": "cleared",
   "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "sa": 147.1
  },
  {
   "note": "",
@@ -1729,7 +1759,8 @@
   "form": "Alap",
   "clearance": "cleared",
   "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "sa": 147.1
  },
  {
   "note": "",
@@ -1751,7 +1782,8 @@
   "form": "Alap",
   "clearance": "cleared",
   "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "sa": 147.1
  },
  {
   "note": "",
@@ -1780,7 +1812,8 @@
   "with": "Chaitanya Joshi (Violin), Siddhesh Bicholkar (Harmonium), Prasad Padhye (Tabla)",
   "clearance": "cleared",
   "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "sa": 147.1
  },
  {
   "note": "",
@@ -1865,7 +1898,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "id": "f8ff2e6c0f01"
+  "id": "f8ff2e6c0f01",
+  "sa": 154.0
  },
  {
   "note": "Some traditions place it later in the evening",
@@ -1894,7 +1928,9 @@
   "form": "Khayal",
   "clearance": "cleared",
   "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "sa": 140.8,
+  "end": 2709
  },
  {
   "note": "Some traditions place it later in the evening",
@@ -1954,7 +1990,8 @@
    "Bhakti"
   ],
   "rasSign": "words",
-  "rasNote": "The words praise the goddess Durga."
+  "rasNote": "The words praise the goddess Durga.",
+  "sa": 156.7
  },
  {
   "note": "",
@@ -1978,7 +2015,8 @@
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
   "id": "11a9722bdd61",
-  "year": "1956"
+  "year": "1956",
+  "sa": 154.0
  },
  {
   "note": "",
@@ -2022,7 +2060,8 @@
   "form": "Alap",
   "clearance": "cleared",
   "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "sa": 147.1
  },
  {
   "note": "",
@@ -2050,7 +2089,8 @@
   "with": "Paromita Mukherjee (Harmonium), Indranil Bhaduri (Tabla)",
   "clearance": "cleared",
   "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "sa": 138.8
  },
  {
   "note": "",
@@ -2105,7 +2145,8 @@
   "form": "Khayal",
   "clearance": "cleared",
   "clearanceNote": "Shared by Universitat Pompeu Fabra, which states the artists gave permission. Non-commercial use only.",
-  "nonCommercial": true
+  "nonCommercial": true,
+  "sa": 146.2
  },
  {
   "note": "",
@@ -2193,7 +2234,8 @@
   "ras": [
    "Shringar"
   ],
-  "rasSign": "thumri"
+  "rasSign": "thumri",
+  "sa": 156.7
  },
  {
   "note": "Some sources place it at midnight or allow any hour",
@@ -2217,7 +2259,8 @@
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
   "id": "fa9e241296a3",
-  "year": "1956"
+  "year": "1956",
+  "sa": 155.8
  },
  {
   "note": "",
@@ -2313,7 +2356,8 @@
    "Shringar"
   ],
   "rasSign": "words",
-  "rasNote": "The words ask the beloved where the whole night was spent."
+  "rasNote": "The words ask the beloved where the whole night was spent.",
+  "sa": 138.8
  },
  {
   "slot": 0,
@@ -3032,7 +3076,8 @@
   "clearance": "doubtful",
   "clearanceNote": "An old 78 rpm record. Its copyright may have ended in India, but no release date is given and the archive asks for permission.",
   "nonCommercial": true,
-  "id": "d157f2dcd2de"
+  "id": "d157f2dcd2de",
+  "sa": 180.1
  },
  {
   "note": "",
@@ -3134,7 +3179,8 @@
    "Karun"
   ],
   "rasSign": "words",
-  "rasNote": "The words say farewell to the father's home."
+  "rasNote": "The words say farewell to the father's home.",
+  "sa": 208.1
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",
@@ -3208,7 +3254,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "id": "b45d78fff545"
+  "id": "b45d78fff545",
+  "sa": 147.9
  },
  {
   "note": "",
@@ -3370,7 +3417,8 @@
   "clearance": "not allowed",
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
-  "id": "9a851fe7999c"
+  "id": "9a851fe7999c",
+  "sa": 165.1
  },
  {
   "note": "",
@@ -4433,7 +4481,8 @@
   "clearanceNote": "The archive holding this recording requires permission for reuse, and we have none.",
   "nonCommercial": true,
   "added": "2026-12-28",
-  "id": "0daecc9022ef"
+  "id": "0daecc9022ef",
+  "end": 2253
  },
  {
   "note": "",
@@ -7136,7 +7185,8 @@
   "form": "Dhrupad",
   "with": "Pandit Mohan Shyam Sharma",
   "added": "2026-12-30",
-  "id": "2056b5d20572"
+  "id": "2056b5d20572",
+  "end": 3373
  },
  {
   "note": "",
@@ -7158,7 +7208,8 @@
   "nonCommercial": true,
   "year": "2014",
   "added": "2026-12-30",
-  "id": "e7f98a6729cd"
+  "id": "e7f98a6729cd",
+  "end": 2314
  },
  {
   "note": "Morning raag; also often closes a concert at any hour",

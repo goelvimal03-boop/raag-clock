@@ -37,9 +37,9 @@ p{margin:0}
 #dial path{stroke:var(--bg);stroke-width:3}#dial path[style]{stroke-width:4}
 header{display:flex;justify-content:space-between;align-items:center;gap:8px}
 .langs{flex:none;justify-self:end;display:flex;border:2px solid;border-radius:22px;overflow:hidden}
-.langs button,:is(#welcome,#bhavna) .langs button{min-height:44px;padding:0 14px;border:0;border-radius:0;background:none;color:inherit;font:600 16px Mukta,system-ui,sans-serif;cursor:pointer}
+.langs button,:is(#welcome,#bhavna,#sitting) .langs button{min-height:44px;padding:0 14px;border:0;border-radius:0;background:none;color:inherit;font:600 16px Mukta,system-ui,sans-serif;cursor:pointer}
 .langs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-:is(#welcome,#bhavna) .langs button[aria-pressed=true]{background:var(--bg);color:var(--ink)}
+:is(#welcome,#bhavna,#sitting) .langs button[aria-pressed=true]{background:var(--bg);color:var(--ink)}
 .langs :focus-visible{outline-offset:-5px}
 .langs span+span{display:none}
 h1 .term{font:inherit;text-align:start;text-decoration-thickness:2px;text-underline-offset:6px}section:has(>header){position:relative}#stages{font-weight:600;font-size:18px;margin-top:8px}
@@ -47,7 +47,7 @@ h1 .term{font:inherit;text-align:start;text-decoration-thickness:2px;text-underl
 #credit{font-size:15px;overflow-wrap:anywhere}
 #dial .from{font-weight:400;font-size:12px}
 .middle{justify-content:center}
-.quiet #library,.quiet .later,.quiet footer,.quiet #tagline,.quiet #stages,.quiet #credit,.quiet #moonBox,.quiet #tourStart,.quiet #now>:not(#line,#songLine,#artistLine,#player,#msg,#card,#artistCard){display:none!important}
+.quiet #library,.quiet .later,.quiet footer,.quiet #tagline,.quiet #stages,.quiet #credit,.quiet #moonBox,.quiet #tourStart,.quiet #sitOpen,.quiet #now>:not(#line,#songLine,#artistLine,#player,#msg,#card,#artistCard,#sitLine,#sitCard){display:none!important}
 .quiet main{grid-template-columns:minmax(0,1fr);max-width:620px;gap:8px;padding-block:8px;min-height:calc(100svh - 24px);align-content:center}.quiet #dial{width:min(100%,40svh)}.quiet #now{text-align:center}.quiet .card{text-align:start}.quiet #mini{display:none!important}
 #clock{text-align:center;font-size:17px;font-variant-numeric:tabular-nums}
 #clock b{font-size:24px;margin-right:8px}
@@ -159,18 +159,23 @@ tbody b{display:block;padding-top:4px;line-height:1.35}
 th small{display:block;font-weight:400;font-size:13px;padding-bottom:4px}
 tbody tr.listed{cursor:default}
 .fold>summary,.close,#mini{display:none}
-:is(#welcome,#bhavna){width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:24px;border:0;background:var(--ink);color:var(--bg);overflow:auto}
-:is(#welcome,#bhavna)[open]{display:grid;place-items:center}
-:is(#welcome,#bhavna)>div{width:min(100%,620px);display:grid;gap:18px}
-:is(#welcome,#bhavna) h2{font-size:clamp(34px,9vw,52px)}
+:is(#welcome,#bhavna,#sitting){width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:24px;border:0;background:var(--ink);color:var(--bg);overflow:auto}
+:is(#welcome,#bhavna,#sitting)[open]{display:grid;place-items:center}
+:is(#welcome,#bhavna,#sitting)>div{width:min(100%,620px);display:grid;gap:18px}
+:is(#welcome,#bhavna,#sitting) h2{font-size:clamp(34px,9vw,52px)}
 #saying{margin:0;padding-left:16px;border-left:3px solid;font-size:18px}
 #saying [lang]{font-size:26px;line-height:1.35}
 #welcomeWords,#bhavnaWords{display:grid;gap:10px;font-size:19px}.hear{margin-top:12px}.hear .fine{margin:8px 0 0}#bhavnaWords{gap:20px;font-size:clamp(21px,5.4vw,27px);line-height:1.5}
 .speaking #welcomeWords p{opacity:.6}
 .speaking #welcomeWords p.now{opacity:1}
-:is(#welcome,#bhavna) button{min-height:52px;padding:0 26px;border:2px solid var(--bg);border-radius:26px;font:600 18px Mukta,system-ui,sans-serif;cursor:pointer}
+:is(#welcome,#bhavna,#sitting) button{min-height:52px;padding:0 26px;border:2px solid var(--bg);border-radius:26px;font:600 18px Mukta,system-ui,sans-serif;cursor:pointer}
 #welcomeStart,#bhavnaPlay{background:var(--bg);color:var(--ink)}
-:is(#welcome,#bhavna) :focus-visible{outline-color:var(--bg)}
+:is(#welcome,#bhavna,#sitting) :focus-visible{outline-color:var(--bg)}
+#sitting>div{position:relative}#sitting h3{margin:6px 0 0}#sitting .row{margin-top:0}
+#sitPlan{margin:0;padding:0;list-style:none;display:grid;gap:10px}#sitPlan li{display:grid;grid-template-columns:40px 1fr;column-gap:10px;align-items:start}#sitPlan li>b{grid-row:span 2;font:400 30px/1.2 "Rozha One",Georgia,serif}#sitPlan small{font-size:16px}
+#sitting .chips button{border-color:var(--bg);font-size:17px}#sitting .chips button[aria-pressed=true],#sitBegin{background:var(--bg);color:var(--ink)}
+#sitting .term{min-height:44px;padding:4px 0;border:0;border-radius:0;font-size:17px}#sitting .card{border:2px solid var(--bg);z-index:9}
+#sitLine .small{margin-left:10px;padding:0 14px}
 /* Phones: Play first, everything else folded away, definitions as a sheet from the bottom, and Play and Next in reach of the thumb. */
 @media(max-width:700px){
   main{gap:20px;padding-top:14px}
@@ -201,7 +206,7 @@ tbody tr.listed{cursor:default}
   .card{position:fixed;top:auto!important;bottom:0;max-height:75svh;border-radius:18px 18px 0 0;padding:16px 18px calc(24px + env(safe-area-inset-bottom));box-shadow:0 0 0 100vmax #0007;z-index:9;overscroll-behavior:contain}
   .close{display:block;position:sticky;top:0;margin:0 0 -44px auto;height:44px;padding:0 18px;border:0;border-radius:22px;background:var(--bg);color:var(--ink);font:600 16px Mukta,system-ui,sans-serif}
   #welcomeWords{gap:6px;font-size:17px}
-  :is(#welcome,#bhavna){padding:14px 20px}:is(#welcome,#bhavna)>div{gap:12px}:lang(hi) #welcomeTitle{font-size:clamp(24px,7.4vw,34px)}
+  :is(#welcome,#bhavna,#sitting){padding:14px 20px}:is(#welcome,#bhavna,#sitting)>div{gap:12px}:lang(hi) #welcomeTitle{font-size:clamp(24px,7.4vw,34px)}
   footer{padding-bottom:calc(100px + env(safe-area-inset-bottom))}
   #mini:not([hidden]){display:flex;gap:10px;align-items:center;position:fixed;z-index:8;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--ink);color:var(--bg)}
   #miniTitle{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-weight:600}
@@ -224,7 +229,7 @@ tbody tr.listed{cursor:default}
   <p id="credit"></p>
   <div id="dial"><svg viewBox="-200 -200 400 400" aria-hidden="true"></svg><button id="play">Play</button></div>
   <p id="clock" role="timer" aria-live="off"></p>
-  <div class="row middle"><button class="small" id="quiet" aria-pressed="false"></button><button data-t class="small" id="tourStart">Show me around</button></div>
+  <div class="row middle"><button class="small" id="quiet" aria-pressed="false"></button><button data-t class="small" id="sitOpen">One sitting</button><button data-t class="small" id="tourStart">Show me around</button></div>
   <div id="moonBox"><p id="moonLine"><button id="moonName" class="term" aria-expanded="false" aria-controls="moonCard"></button><span id="moonRest"></span></p>
   <div id="moonCard" class="card" role="region" aria-label="Moon and breath" aria-live="off" hidden></div></div>
 </section>
@@ -232,6 +237,8 @@ tbody tr.listed{cursor:default}
 <section id="now" aria-live="polite">
   <p id="partLine"><span id="partLead" data-t>Playing in time zone - </span><button id="partName" class="term" aria-expanded="false" aria-controls="partCard"></button><span id="slot"></span></p>
   <div id="partCard" class="card" role="region" aria-label="Part of the day" aria-live="off" hidden></div>
+  <p id="sitLine" hidden><span data-t>One sitting: </span><button id="sitName" class="term" aria-expanded="false" aria-controls="sitCard"></button><span id="sitRest"></span><button data-t class="small" id="sitLeave">Leave it</button></p>
+  <div id="sitCard" class="card" role="region" aria-label="One sitting" aria-live="off" hidden></div>
   <p id="rituLine"><span data-t>Ritu: </span><button id="rituName" class="term" aria-expanded="false" aria-controls="rituCard"></button><span id="rituDates"></span></p>
   <div id="rituCard" class="card" role="region" aria-label="Ritu (season)" aria-live="off" hidden></div>
   <p id="songLine"><b id="title"></b><span id="who"></span></p>
@@ -271,6 +278,7 @@ tbody tr.listed{cursor:default}
     <label><span data-t>Moon and breath</span><select id="moon"></select></label>
     <label><span data-t>Saam Ved chant</span><select id="chant"></select></label>
     <label><span data-t>Tanpura between songs</span><select id="tanpura"></select></label>
+    <label><span data-t>Depth</span><select id="depth"></select></label>
     <label><span data-t>Place, for sunrise</span><select id="place"></select></label>
   </div>
   <p id="sun" class="fine" style="margin-top:8px"></p>
@@ -357,6 +365,19 @@ tbody tr.listed{cursor:default}
     <div id="bhavnaWords"><p data-t>A raag begins in the singer's bhavna, the feeling held within. It reaches you as bhav, in the sound. What you taste is ras. Your own bhavna completes it.</p><p data-t>Take one quiet breath, and receive the song.</p></div>
     <div class="hear" hidden><button class="small"></button><p class="fine" data-t>Claude's words in a computer-made voice, with a quiet tone of 432 Hz.</p></div>
     <div class="row"><button data-t id="bhavnaPlay">Play</button><button data-t id="bhavnaSkip" class="small">Skip</button></div>
+  </div>
+</dialog>
+<dialog id="sitting" aria-labelledby="sitTitle">
+  <div>
+    <h2 data-t id="sitTitle">One sitting</h2>
+    <p id="sitAbout"></p>
+    <ol id="sitPlan"></ol>
+    <p id="sitNote" class="fine" hidden></p>
+    <p id="sitWhatLine"><button data-t id="sitWhat" class="term" aria-expanded="false" aria-controls="sitWhatCard">What are these four phases?</button></p>
+    <div id="sitWhatCard" class="card" role="region" aria-label="One sitting" aria-live="off" hidden></div>
+    <h3 data-t id="sitHow">How should it end?</h3>
+    <div class="chips" role="group" aria-labelledby="sitHow"><button data-t value="sa">Rest on Sa</button><button data-t value="silence">Fade into silence</button></div>
+    <div class="row"><button data-t id="sitBegin">Begin</button><button data-t class="small" id="sitOther">Choose other songs</button><button data-t class="small" id="sitClose">Not now</button></div>
   </div>
 </dialog>
 <div id="tour" hidden>
@@ -504,7 +525,7 @@ const suits=(t,slot)=>t.slot===slot||(inSeason(t)&&/\b(Basant|Bahar|Malhar|Megh)
 const PLACES=[["28.61,77.21","New Delhi"],["19.08,72.88","Mumbai"],["22.57,88.36","Kolkata"],["13.08,80.27","Chennai"],["12.97,77.59","Bengaluru"],
               ["17.39,78.49","Hyderabad"],["23.02,72.57","Ahmedabad"],["18.52,73.86","Pune"],["26.91,75.79","Jaipur"],["26.85,80.95","Lucknow"],["25.32,82.97","Varanasi"],["23.26,77.41","Bhopal"]];
 const partsOf=slot=>PARTS.filter(p=>p.slot===slot&&!p.night).map(p=>p.name);
-const FILTERS=["time","season","raag","ras","prakriti","taal","laya","mood","chakra","kind","origin","length","added","artist"], PICKS=[...FILTERS,"slots","moon","chant","tanpura","place"];
+const FILTERS=["time","season","raag","ras","prakriti","taal","laya","mood","chakra","kind","origin","length","added","artist"], PICKS=[...FILTERS,"slots","moon","chant","tanpura","depth","place"];
 
 const SONGS=/*SONGS*/[];
 let raags=/*RAAGS*/{}, frequencies=/*FREQUENCIES*/[], chakraMap=/*CHAKRAS*/{}, rasMap=/*RASAS*/{}, taalMap=/*TAALS*/{}, rituMap=/*RITUS*/{}, artists=/*ARTISTS*/{}, intro=/*INTRO*/{}, making=/*MAKING*/{}, bhavnaVoice=/*BHAVNA*/{}; // definitions, the frequency library, raags matched to chakras and to ras, the taals, the welcome, and the time spent making the site
@@ -641,6 +662,7 @@ function fillSettings(){
   options("moon",[["",tr("On")],["off",tr("Off, the sun alone")]]);
   options("chant",[["",tr("Dawn, noon, sunset")],["off",tr("Off")]]);
   options("tanpura",[["",tr("On")],["off",tr("Off")]]);
+  options("depth",[["",tr("As it comes")],["gambhir",tr("Gambhir songs first")]]);
   options("place",PLACES.map(([at,name])=>[at,tr(name)]));
 }
 fillSettings(); if(!$("place").value)$("place").value=PLACES[0][0];
@@ -724,6 +746,17 @@ function setTicks(ids){
 // Shuffle on: every song once in a mixed order, best matches first. Shuffle off: down the list, then from the top again.
 let shuffling=true, looping=false, spot="";
 try{shuffling=localStorage.getItem("adinaad-shuffle")!=="off"}catch{}
+// How far apart two songs' Sa are, in semitones, whatever the octave. Unknown unless both were measured.
+const saGap=(a,b)=>{if(!a?.sa||!b?.sa)return null;const d=Math.abs(12*Math.log2(a.sa/b.sa))%12;return Math.min(d,12-d)};
+// The laya a song begins with and ends with, where its source names it.
+const LAYA={Slow:0,Medium:1,Fast:2}, layas=t=>(t?.tempo||"").split(", ").map(x=>LAYA[x]).filter(x=>x>=0);
+// A song with a near Sa is more likely to follow, and one that would jump between slow and fast waits while others are left.
+const follows=(a,b)=>{
+  const gap=saGap(a,b), from=layas(a).at(-1), to=layas(b)[0];
+  return (gap===null?1:gap<=.6?6:gap<=1.5?3:gap<=2.5?1:.4)*(from>=0&&to>=0&&Math.abs(from-to)>1?.001:1);
+};
+// Songs with weight: the raag's prakriti is gambhir or very calm, and the song itself is not known to be fast.
+const deep=t=>["Gambhir","Sushant"].includes(rasMap.raags?.[t.raag]?.prakriti?.is)&&layas(t)[0]!==2;
 // A mood or ras picked by hand, or the list played in order, is the listener's own choice, so nothing leans it.
 const leaning=()=>moonOn()&&shuffling&&!only&&!frequencyChosen()&&!picked("mood")&&!picked("ras");
 function pickNext(){
@@ -738,8 +771,9 @@ function pickNext(){
   // After two failures in a row from one website, songs from the other website go first.
   const sound=left.filter(t=>!(trouble[site(t)]>1)); if(sound.length)left=sound;
   // Of the songs that fit best, one on the side now running, Ida or Pingala, is twice as likely to come next. The others stay in.
-  const fit=t=>rank?.get(t.id)||0, best=Math.min(...left.map(fit)), side=leaning()?moonNow().side:"", weight=t=>side&&songSide(t.mood)===side?2:1;
+  const fit=t=>rank?.get(t.id)||0, best=Math.min(...left.map(fit)), side=leaning()?moonNow().side:"", weight=t=>(side&&songSide(t.mood)===side?2:1)*follows(current,t);
   left=left.filter(t=>fit(t)===best);
+  if($("depth").value==="gambhir"&&!frequencyChosen()&&left.some(deep))left=left.filter(deep);
   let luck=Math.random()*left.reduce((sum,t)=>sum+weight(t),0);
   const song=left.find(t=>(luck-=weight(t))<0)??left.at(-1);
   bag=bag.filter(t=>t!==song);
@@ -757,7 +791,7 @@ document.addEventListener("securitypolicyviolation",e=>{
   if(!/^(media|default)-src/.test(e.effectiveDirective)||!/archive\.org|wikimedia/.test(e.blockedURI))return;
   blocked=true; stop(PREVIEW);
 });
-function stop(...message){wanted=false;fails=0;audio.pause();audio.removeAttribute("src");current=null;draw();say(...message)}
+function stop(...message){sit=null;wanted=false;fails=0;audio.pause();audio.removeAttribute("src");current=null;draw();say(...message)}
 
 // Builds a frequency sound as a ten-minute WAV: one 20-second loop, repeated, that fades in and out.
 // Every pitch here completes whole turns in 20 seconds, so the joins are silent.
@@ -786,10 +820,11 @@ function wavHead(size,rate,channels){
 // "sa", the pitch of its Sa in Hz; the tanpura is then tuned to it. Where no source gives it, the Sa is a neutral C sharp and the
 // sound is shorter. The first string is Pa only where the next raag has a Pa; otherwise all the strings are Sa.
 const drones=new Map();
-function makeTanpura(sa,withPa){
-  const key=[sa,withPa].join(); if(drones.has(key))return drones.get(key);
-  const rate=22050, f=sa||138.59, long=sa?7:5.5, n=Math.floor(rate*long), out=new Float32Array(n), gap=sa?.95:.85;
-  [withPa?f*.75:f,f,f*1.0015,f/2,withPa?f*.75:f,f].forEach((pitch,string)=>{
+// Where the song before has another known Sa, three strings are plucked at that Sa first, and then the tanpura moves to the new one.
+function makeTanpura(sa,withPa,before){
+  const moves=!!sa&&!!before&&saGap({sa},{sa:before})>.25, key=[sa,withPa,moves&&before].join(); if(drones.has(key))return drones.get(key);
+  const rate=22050, f=sa||138.59, long=moves?9.5:sa?7:5.5, n=Math.floor(rate*long), out=new Float32Array(n), gap=sa?.95:.85;
+  [...(moves?[before,before*1.0015,before/2]:[]),withPa?f*.75:f,f,f*1.0015,f/2,withPa?f*.75:f,f].forEach((pitch,string)=>{
     const from=Math.floor(string*gap*rate); if(from>=n)return;
     for(let k=1;k<=26&&pitch*k<9000;k++){
       // The bridge of a tanpura makes the overtones bloom one after another, high ones first. That is the shimmer here.
@@ -810,10 +845,103 @@ let upNext=null;
 const hasPa=song=>/\bP\b/.test(raags[song.raag]?.structure?.split(". ")[0]||"");
 function rest(song=pickNext()){
   if(!song||song.hz||$("tanpura").value==="off")return start(song);
-  wanted=true; upNext=song; fading=false; audio.volume=1; audio.src=makeTanpura(song.sa,hasPa(song));
+  wanted=true; upNext=song; fading=false; audio.volume=1; audio.src=makeTanpura(song.sa,hasPa(song),current?.sa);
   audio.play().catch(e=>{if(e.name!=="AbortError"&&upNext)afterRest()}); draw();
 }
-function afterRest(){const song=upNext;upNext=null;start(playing().songs.some(t=>t.id===song.id)?song:pickNext())}
+function afterRest(){const song=upNext;upNext=null;if(sit)return start(song);start(playing().songs.some(t=>t.id===song.id)?song:pickNext())}
+
+// One sitting: four phases, a plan by Vimal Goel, in which sound grows thinner until it rests on Sa or is gone. It stands apart from the
+// free player and uses only raags of the present hour and ritu. The songs are chosen by what their sources say: prakriti, form,
+// ras and laya. "sit" holds the three songs, the phase, and the ending chosen. A long recording fades out when its phase has had its time.
+let sit=null, plan=null;
+const PHASES=[["अ","Opening","Deep and full, to gather the ear."],["उ","Unfolding","The raag opens out, in the ras of the hour."],["म्","Folding in","Without a beat. Only the note is left."],["","Silence","The tanpura thins out over three minutes, and three minutes of silence follow."]];
+const REST=["","Rest on Sa","The tanpura comes to rest on Sa."], phaseOf=(i,ending)=>i===3&&ending==="sa"?REST:PHASES[i];
+const PHASE_LONG=[600,840,720], TANPURA_END=180, SILENCE=180, REST_LONG=100;
+const beatless=t=>/Alap|Jod/.test(t.form||""), rasHere=t=>name=>t.ras.includes(name)?1:0;
+const SUITS=[
+  t=>(deep(t)?3:0)+(beatless(t)?1.5:0)+(/Dhrupad/.test(t.form||"")?3:0)+(/veena|surbahar|pakhawaj/i.test([t.title,t.with,t.artist].join(" "))?2:0)+(layas(t)[0]===0?1:0),
+  t=>(beatless(t)?-3:2)+(/Khayal|Dhrupad/.test(t.form||"")||t.type==="Instrumental"?1.5:0)+Math.max(...["Shringar","Karun","Veer"].map(rasHere(t)))+(layas(t)[0]<2?.5:0),
+  t=>(beatless(t)?8:0)+rasHere(t)("Shant")*2+(deep(t)?1.5:0)+(layas(t).at(-1)===0?1.5:0)+(layas(t).at(-1)===2?-3:0),
+];
+function sitPool(){
+  const now=partNow();
+  const all=tracks.filter(t=>t.src&&t.raag&&t.raag!=="Saam Ved"&&!t.sargam&&suits(t,now.slot)&&(!t.season||t.season===todaysRitu()));
+  const sound=all.filter(t=>!(trouble[site(t)]>1)); return sound.length<3?all:sound;
+}
+// The song that suits a phase best, among those not used yet. A near Sa counts, and a little chance keeps sittings from being the same.
+function forPhase(i,used,near=[]){
+  const score=t=>SUITS[i](t)+(layas(t)[0]===2?-6:0)+(/Thumri|Dadra|Hori/.test(t.form||"")&&i!==1?-2:0)+(t.minutes<3?-3:0)+(t.artists.length>2?-4:0)
+    +near.reduce((sum,x)=>{const gap=saGap(x,t);return sum+(gap===null?0:gap<=.6?2:gap<=1.5?1:-.5)},0)-(used.some(x=>x.artist===t.artist)?1:0)+Math.random()*2.5;
+  return sitPool().filter(t=>!used.includes(t)).map(t=>[score(t),t]).sort((a,b)=>b[0]-a[0])[0]?.[1];
+}
+// The last phase is chosen first, because songs without a beat are few.
+function planSitting(){
+  const last=forPhase(2,[]), first=last&&forPhase(0,[last],[last]), middle=first&&forPhase(1,[last,first],[first,last]);
+  return middle?[first,middle,last]:null;
+}
+const phaseMinutes=(t,i)=>Math.min(PHASE_LONG[i]/60,t.end?t.end/60:t.minutes||12);
+function sitFacts(){
+  const list=el("dl");
+  addFacts(list,[...PHASES.map(([letter,name,text],i)=>[`${letter?letter+"  ":""}${tr(name)}`,i===3?`${tr(text)} ${tr("The other ending rests on Sa, and stays in म्.")}`:tr(text)]),
+    ["Om","In the Mandukya Upanishad अ is waking, उ is dream and म् is deep sleep, where all is folded in. The fourth has no measure. So म् is not yet the silence."],
+    ["Nadabindu Upanishad","It tells of inner sounds, loud at first and then finer and finer, and of a silence beyond them. It names no raag, instrument or speed, and it lets the mind go back from a fine sound to a loud one."],
+    ["Old, and our own","The two Upanishads are old. Setting the four phases of music beside them is our own step, planned by Vimal Goel. It is a way to listen, not a treatment."],
+    ["How the songs are chosen","From the raags of this hour and this ritu, by their prakriti, form, ras and laya. A long recording fades out when its phase has had its time."]]);
+  return [el("h3",tr("One sitting")),list,sourceLine(["https://sacred-texts.com/hin/tmu/tmu31.htm","https://www.wisdomlib.org/hinduism/book/mandukya-upanishad-karika-bhashya"])];
+}
+let ending="sa";
+function dressSitting(){
+  $("sitWhatCard").replaceChildren(...sitFacts()); $("sitCard").replaceChildren(...sitFacts());
+  const total=plan&&Math.round(plan.reduce((sum,t,i)=>sum+phaseMinutes(t,i),0)+(ending==="sa"?REST_LONG:TANPURA_END+SILENCE)/60+.5);
+  $("sitAbout").textContent=plan?tr("Three songs of this hour, from full to fine, and then the tanpura. About {n} minutes.",{n:total}):tr("There are not yet three songs that can play here at this hour. Please try at another hour.");
+  $("sitPlan").replaceChildren(...(plan?[0,1,2,3]:[]).map(i=>{
+    const [letter,name,text]=phaseOf(i,ending), t=plan[i], line=el("small",t?`${raagName(t)}, ${peopleText(t.artist)}`:tr(text)), li=el("li","",el("b",letter),el("span",tr(name)),line);
+    return li;
+  }));
+  $("sitNote").hidden=!plan||beatless(plan[2]); $("sitNote").textContent=tr("The library has no song without a beat for this hour and ritu yet, so the calmest one we have stands in the third phase.");
+  for(const b of document.querySelectorAll("#sitting .chips button"))b.setAttribute("aria-pressed",b.value===ending);
+  for(const id of ["sitHow","sitBegin","sitOther","sitWhatLine"])$(id).hidden=!plan; document.querySelector("#sitting .chips").hidden=!plan;
+}
+function openSitting(){plan=planSitting();const now=partNow();ending=now.night||now.name==="Himkara"?"silence":"sa";dressSitting();$("sitting").showModal()}
+function beginSitting(){$("sitting").close();if(!plan)return;say("");only=viewing=false;sit={songs:plan,at:-1,ending,next:0};scrollTo({top:0});sitGo(0)}
+function sitGo(i){
+  if(i>3)return endSitting();
+  sit.at=i; if(i<3)return i?rest(sit.songs[i]):start(sit.songs[0]);
+  // The tanpura and the silence are one sound file, so that a locked phone plays on to the end.
+  upNext=null; fading=false; wanted=true; began=Date.now(); audio.volume=1; audio.src=makeClosing(current?.sa,sit.ending); sound(); draw();
+}
+function endSitting(){sit=null;wanted=false;fading=false;audio.volume=1;audio.pause();audio.removeAttribute("src");current=null;draw();say("The sitting is over. Play goes back to the music of the hour.")}
+function leaveSitting(){if(!sit)return;const closing=sit.at===3;sit=null;if(closing||upNext){upNext=null;return next()}draw()}
+// A song of the sitting that will not load gives its place to the next best one.
+function sitSwap(){const i=sit.at, song=forPhase(i,[...sit.songs,...(sit.failed||[])],[sit.songs[i-1]].filter(Boolean));(sit.failed??=[]).push(sit.songs[i]);if(!song)return sitGo(i+1);sit.songs[i]=song;start(song)}
+// Four strings, all on Sa, go round and round, while the sound as a whole grows thinner.
+function makeClosing(sa,how){
+  const rate=16000, f=sa||138.59, gap=.95, n=Math.floor(rate*gap*4), round=new Float32Array(n), silent=how==="silence", long=silent?TANPURA_END:REST_LONG;
+  [f,f,f*1.0015,f/2].forEach((pitch,string)=>{
+    const from=Math.floor(string*gap*rate);
+    for(let k=1;k<=22&&pitch*k<7000;k++){
+      const turn=2*Math.PI*pitch*k/rate, twice=2*Math.cos(turn), bloom=.12+1.5/k, slow=1/(.9+2.2/Math.sqrt(k)); let a=0,b=-Math.sin(turn);
+      for(let i=0;i<rate*9;i++){
+        const now=twice*a-b; b=a; a=now;
+        const t=i/rate, rise=t<.012?t/.012:1, swell=Math.exp(-(((t-bloom)/(.35+1.2/k))**2));
+        round[(from+i)%n]+=a*rise*(.55*Math.exp(-t*3)/k+.5*swell*Math.exp(-t*slow)/Math.pow(k,.7));
+      }
+    }
+  });
+  let peak=0; for(const v of round)peak=Math.max(peak,Math.abs(v));
+  const pcm=new Int16Array(rate*long);
+  for(let i=0;i<pcm.length;i++){
+    const t=i/rate, thin=silent?Math.exp(-Math.max(0,t-15)/45)*Math.min(1,(long-t)/20):Math.min(1,(long-t)/14)*(1-.35*t/long);
+    pcm[i]=round[i%n]/peak*32767*.32*Math.min(1,t/3)*thin;
+  }
+  const quiet=silent?new Int16Array(rate*SILENCE):new Int16Array(rate*2);
+  return URL.createObjectURL(new Blob([wavHead((pcm.length+quiet.length)*2,rate,1),pcm,quiet],{type:"audio/wav"}));
+}
+function drawSitting(){
+  $("sitLine").hidden=!sit; if(!sit)return;
+  const [letter,name]=phaseOf(sit.at,sit.ending), thinning=sit.at===3&&sit.ending==="silence"&&audio.currentTime<TANPURA_END;
+  $("sitName").textContent=[letter,thinning?tr("Tanpura, growing thinner"):tr(name)].filter(Boolean).join(" "); $("sitRest").textContent=tr(", {n} of {all}",{n:sit.at+1,all:4});
+}
 
 const chakraOf=t=>{const m=chakraMap.raags?.[t.raag],c=m&&chakraMap.chakras.find(c=>c.name===m.chakra);return c&&chakraText(c)};
 // Taal, the cycle of beats, and laya, its speed.
@@ -858,6 +986,7 @@ function sound(){
   });
 }
 function start(track){
+  if(sit&&track!==sit.songs[sit.at])sit=null;
   if(voice.getAttribute("src")){resume=false;hush()}
   if(blocked&&!track?.hz)return stop(PREVIEW);
   if(!track){wanted=false;audio.pause();current=null;draw();return}
@@ -867,7 +996,7 @@ function start(track){
   if("mediaSession" in navigator)navigator.mediaSession.metadata=new MediaMetadata({title:titleOf(track),artist:peopleText(track.artist),album:raagName(track)});
   draw();
 }
-function next(){if(introducing)return endWelcome();say("");start(pickNext())}
+function next(){if(introducing)return endWelcome();if(sit)return sitGo(sit.at+1);say("");start(pickNext())}
 // Before a listener's first song a short introduction to bhavna stays until Play or Skip. Play goes in over the tanpura, Skip goes straight to the song.
 // Until then nothing starts by itself. The same words open again from the Bhavna line beside the ras.
 let bhavnaSeen=false; try{bhavnaSeen=!!localStorage.getItem("adinaad-bhavna")}catch{}
@@ -902,7 +1031,7 @@ function toggle(){
 
 // Runs on a timer and on playback progress, because timers slow down when the phone is locked.
 function checkSlot(){
-  if(introducing||upNext)return;
+  if(introducing||upNext||sit)return;
   const now=Date.now(), s=activePart(), changed=s.name!==part.name;
   part=s; if(changed){bag=[];fillPicks()}
   // A looped song holds until Loop is turned off, also when its time zone ends or a chant is due.
@@ -920,12 +1049,12 @@ function chantDue(now){
   const [rise,set]=sunTimes(now), noon=(rise+set)/2;
   return [rise-6e5,noon,set].some(t=>lastCheck<t&&now>=t);
 }
-function fadeTo(then){
+function fadeTo(then,long=4000){
   if(fading)return;
   fading=true;
   const from=Date.now(), step=setInterval(()=>{
     if(!fading)return clearInterval(step);
-    const left=1-(Date.now()-from)/4000;
+    const left=1-(Date.now()-from)/long;
     if(left>0)audio.volume=left; else{clearInterval(step);fading=false;audio.volume=1;if(wanted)then()}
   },100);
 }
@@ -1006,7 +1135,7 @@ function draw(){
       `<text x="${m[0]}" y="${m[1]}" fill="${i}"${turn}>${`<tspan x="${m[0]}" dy="-7">${tr(p.name)}</tspan><tspan class="from" x="${m[0]}" dy="15">${clock(p.from).replace(" ","\u00a0")}</tspan>`}</text>`}).join("")+
     `<circle cx="${hx}" cy="${hy}" r="8" fill="${accent}"/>`;
   $("play").textContent=tr(!wanted?"Play":heard||audio.currentTime?"Pause":"Loading");
-  drawPart();
+  drawPart(); drawSitting();
   const [rise,set]=sunTimes(now);
   $("sun").textContent=tr("Sunrise {rise}, sunset {set}.",{rise:clock(rise),set:clock(set)});
   drawHour(); drawMoon(); drawBar();
@@ -1086,6 +1215,7 @@ function drawAbout(){
     rasFact=t.ras.length||t.raag?facts.lastChild:null;
     if(prakritiOf(t))fact("Prakriti",named(prakritiOf(t)));
     fact("Chakra, our own match",chakraOf(t));
+    if(t.sa)fact("Sa, measured by us",`${tr("about {n} Hz",{n:Math.round(t.sa)})}, ${tr("near {note}",{note:["C","C sharp","D","D sharp","E","F","F sharp","G","G sharp","A","A sharp","B"][(Math.round(12*Math.log2(t.sa/261.63))%12+12)%12]})}`);
     fact("Laya",layaOf(t)); fact("With",peopleText(t.with)); fact("Copyright holder",peopleText(t.rights));
     fact("Licence",licenceLink(t));
     fact("Source",t.source&&link(t.source,t.page));
@@ -1217,6 +1347,11 @@ const showCard=hoverCard($("about"),$("card"),$("line"));
 const showArtists=hoverCard({hidden:false,focus:()=>named1?.focus(),setAttribute(k,on){if(!on)held=null;for(const b of $("artistNames").querySelectorAll("button"))b.setAttribute(k,on&&b===named1)}},$("artistCard"),$("artistLine"),$("artistNames"));
 const showRas=hoverCard($("rasName"),$("rasCard"),$("rasLine"));
 hoverCard($("name"),$("nameCard"),document.querySelector("header"));
+hoverCard($("sitName"),$("sitCard"),$("sitLine")); hoverCard($("sitWhat"),$("sitWhatCard"),$("sitWhatLine"));
+// Escape closes the card first, and the sitting's page only when no card is open.
+let cardOpen=false; addEventListener("keydown",()=>{cardOpen=!$("sitWhatCard").hidden},true); $("sitting").oncancel=e=>{if(cardOpen)e.preventDefault()};
+$("sitOpen").onclick=openSitting; $("sitBegin").onclick=beginSitting; $("sitClose").onclick=()=>$("sitting").close(); $("sitOther").onclick=()=>{plan=planSitting();dressSitting()}; $("sitLeave").onclick=leaveSitting;
+for(const b of document.querySelectorAll("#sitting .chips button"))b.onclick=()=>{ending=b.value;dressSitting()};
 hoverCard($("bhavnaName"),$("bhavnaCard"),$("bhavnaLine"));
 const showPrakriti=hoverCard($("prakritiName"),$("prakritiCard"),$("prakritiLine"));
 const showTaal=hoverCard($("taalName"),$("taalCard"),$("taalLine"));
@@ -1262,7 +1397,7 @@ function drawSlider(){
 $("side2side").oninput=()=>{wide.scrollLeft=$("side2side").value};
 wide.onscroll=drawSlider; new ResizeObserver(drawSlider).observe(wide);
 
-audio.onended=()=>{if(introducing)return endWelcome();if(upNext)return afterRest();fails=0;if(current?.hz&&(!only||looping))start(current);else if(looping&&current){began=Date.now();audio.currentTime=0;sound()}else rest()}; // a frequency repeats until another is chosen
+audio.onended=()=>{if(introducing)return endWelcome();if(upNext)return afterRest();fails=0;if(sit)return sitGo(sit.at+1);if(current?.hz&&(!only||looping))start(current);else if(looping&&current){began=Date.now();audio.currentTime=0;sound()}else rest()}; // a frequency repeats until another is chosen
 audio.ontimeupdate=()=>{
   if(introducing)return followWords();
   if(upNext)return drawBar();
@@ -1271,7 +1406,11 @@ audio.ontimeupdate=()=>{
     if(!heard){heard=true;draw();say("Playing now. If you hear nothing, turn up the volume and check that this tab is not muted.");setTimeout(()=>{if(/^Playing now/.test(said[0]))say("")},15000)}
     else if(/^Waiting|would not load/.test(said[0]))say("");
   }
-  drawBar(); checkSlot();
+  drawBar(); drawSitting();
+  // A song with "end" has applause or talk after it, so it fades out there. In a sitting, a phase also has its longest time.
+  const last=Math.min(current?.end||1/0,sit?.at<3?PHASE_LONG[sit.at]:1/0), slowly=sit?10:4;
+  if(wanted&&current&&sit?.at!==3&&audio.duration>last&&audio.currentTime>=last-slowly)fadeTo(()=>{if(sit)sitGo(sit.at+1);else if(looping)start(current);else rest()},slowly*1000);
+  checkSlot();
 };
 // The welcome: a spoken introduction with its words on screen, from intro.json, once per visitor. It is off while the file has
 // no words. It plays in the same audio element as the music, because a phone lets only a tapped element go on by itself.
@@ -1320,6 +1459,7 @@ function failed(){
   const from=site(current), title=current.title;
   trouble[from]=(trouble[from]||0)+1;
   if(!navigator.onLine)return stop("You are offline. Connect to the internet and tap Play.");
+  if(sit&&fails<5){fails++;return sitSwap()}
   if(++fails<Math.min(5,playing().songs.filter(plays).length)){next();say("\"{title}\" would not load from {from}. Trying another song.",{title,from})}
   else stop("No sound, because {sites} did not send the songs. Turn off any VPN or ad blocker, or try another network such as your phone's hotspot, then tap Play.",{sites:Object.keys(trouble).filter(s=>trouble[s]).join(tr(" and "))});
 }
@@ -1342,7 +1482,7 @@ function drawBar(){
 function jump(seconds){if(upNext||!isFinite(audio.duration))return;began=Date.now();audio.currentTime=Math.min(Math.max(0,seconds),audio.duration-.5);drawBar()}
 $("seek").oninput=()=>{dragging=true;drawBar()};
 $("seek").onchange=()=>{const to=$("seek").value/1000*audio.duration;dragging=false;jump(to)};
-function halt(){if(!current&&!upNext)return;if(upNext){upNext=null;current?audio.src=current.src:audio.removeAttribute("src")}wanted=false;fading=false;audio.volume=1;audio.pause();audio.currentTime=0;say("");draw()}
+function halt(){if(!current&&!upNext)return;if(sit){sit=null;if(!upNext&&current)audio.src=current.src;draw()}if(upNext){upNext=null;current?audio.src=current.src:audio.removeAttribute("src")}wanted=false;fading=false;audio.volume=1;audio.pause();audio.currentTime=0;say("");draw()}
 $("barPlay").onclick=toggle; $("barStop").onclick=halt;
 $("shuffle").onclick=()=>{shuffling=!shuffling;bag=[];try{localStorage.setItem("adinaad-shuffle",shuffling?"on":"off")}catch{}draw()};
 $("loop").onclick=()=>{looping=!looping;fading=false;audio.volume=1;drawBar()};
@@ -1354,10 +1494,11 @@ folds(); phone.addEventListener("change",folds);
 new IntersectionObserver(([e])=>{$("mini").hidden=e.isIntersecting}).observe($("play"));
 function chose(id){
   save();
-  if(id==="chant"||id==="tanpura")return;
+  if(id==="chant"||id==="tanpura"||id==="depth")return;
   if(id==="slots"||id==="place"){for(const t of tracks)t.words=wordsOf(t);partShown=""}
   part=activePart(); bag=[]; fading=false; audio.volume=1; fillPicks();
   viewing=false; if(id==="kind"&&frequencyChosen())only=false;
+  if(sit)return draw(); // a sitting goes on; the choice holds after it
   if(!playing().songs.some(t=>t.id===current?.id)){if(wanted)next();else{current=null;audio.removeAttribute("src")}}
   draw();
 }
@@ -1365,7 +1506,7 @@ for(const id of PICKS)if(!(id in chosen))$(id).onchange=()=>chose(id);
 $("search").oninput=()=>{if(!only)bag=[];viewing=false;fillPicks();draw()};
 $("clear").onclick=()=>{only=false;$("search").value="";closeMenu();for(const k of FILTERS)chosen[k]="";choose("time","");$("search").focus()};
 $("playTicks").onclick=()=>{
-  only=!only; viewing=only; bag=[]; fading=false; audio.volume=1; say("");
+  sit=null; only=!only; viewing=only; bag=[]; fading=false; audio.volume=1; say("");
   if(only&&!(wanted&&selection().some(t=>t.id===current?.id)))next(); else draw();
 };
 // The quiet view leaves the clock, the raag's name and the music. The rest comes back with the same button, or with Escape.
@@ -1437,7 +1578,7 @@ async function refresh(){
 }
 // Everything on the page that does not change with the music, in the language chosen.
 function dressPage(){
-  drawNirgun(); setQuiet(quiet); if(voice.getAttribute("src"))hush(); dressHear();
+  drawNirgun(); dressSitting(); setQuiet(quiet); if(voice.getAttribute("src"))hush(); dressHear();
   document.documentElement.lang=lang;
   for(const e of document.querySelectorAll("[data-t]")){e.english??=e.innerHTML;e.innerHTML=tr(e.english)}
   for(const e of document.querySelectorAll("[aria-label]:not(#barPlay)")){e.label??=e.getAttribute("aria-label");e.setAttribute("aria-label",tr(e.label))}
@@ -1483,6 +1624,7 @@ const TOUR=[
   ["#dial","The clock","The ring is one whole day, from one sunrise to the next, in nine parts. The dot is the time now, and the colour of the page follows it."],
   ["#play","Play","One tap starts the music. After that it goes from song to song, and from one part of the day to the next, by itself."],
   ["#quiet","Quiet view","Hides the filters and the lists, and leaves the clock, the raag's name and the music. One more tap brings everything back."],
+  ["#sitOpen","One sitting","Three songs, from full to fine, and then the tanpura, down to Sa or to silence. The player stays as it is for all other times."],
   ["#moonLine","Moon and breath","The moon's day, the muhurat, and which breath is said to run now, Ida or Pingala. Rest the cursor on it, or tap it, to read more."],
   [".langs","Language","The whole page in Hindi or in English, with song titles and artists too."],
   ["#partLine","The hour","The part of the day whose raags are playing now. Any underlined word on this side opens a card about itself."],
@@ -1491,7 +1633,7 @@ const TOUR=[
   ["#bhavnaLine","Bhavna","The feeling held within, by the singer and by you. It opens the few words from the beginning again."],
   ["#line","The raag","The raag now playing. Its card tells where it comes from, how it is built, how it feels and what tradition says of it."],
   ["#player","Audio bar","Drag the line to move within a song. Shuffle mixes the order and Loop stays with one song. A soft tanpura plays between songs."],
-  ["#settings","Settings","Your city, for the true sunrise. How the clock counts the day. And the moon, the Saam Ved chant and the tanpura, on or off."],
+  ["#settings","Settings","Your city, for the true sunrise. How the clock counts the day. The moon, the Saam Ved chant and the tanpura, on or off. And Depth, which lets songs of gambhir raags come first."],
   ["#time","","The seven parts of the day from the Saam Ved, and two night watches. Tick as many as you like, here and in every menu below. Left alone, it follows the clock."],
   ["#season","","The six ritus, each with its dates. Left alone, it follows today's ritu."],
   ["#raag","","Stay with one raag or a few, at any hour. The number is how many songs there are."],

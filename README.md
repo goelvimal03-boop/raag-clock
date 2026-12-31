@@ -33,6 +33,15 @@ An audio-only player that shuffles raags suited to this part of the day and move
 
 Optional song fields: `year` (of the recording), `form`, `taal` (list of names), `tempo`, `rights` (holder named by the source), `with` (accompanists), `clearance` (`cleared`, `doubtful` or `not allowed`), `clearanceNote`, `nonCommercial` (`true` or `false`) `sargam` (`true` when the source says the note names are sung) and `nirgun` (`true` when the source, or a reference you can cite, calls the song nirgun; keep `type` as it is). A Nirgun song whose source names no raag has `raag` "" and no `slot`: it plays only when Nirgun, its artist, all times or a search asks for it. Leave out what the source does not give.
 
+## One sitting
+
+The free player stays as it is. "One sitting" is a separate choice: three songs of the present hour and ritu, from full to fine, then the tanpura. Its phases (Origin, Expansion, Gathering in, Silence) carry अ, उ and म्; म् is not yet the silence. The pairing with Om and the Nadabindu Upanishad is ours and the hover card says so. Never add claims of healing. The two endings are rest on Sa, and silence (the tanpura thins for three minutes, then three minutes of true silence). `PHASES`, `SUITS`, `planSitting` and `makeClosing` in `index.html` hold it. It uses only tags the songs already have; when an hour has no song without a beat, it says so and picks the nearest. Don't stretch tags to fill it.
+
+`follows()` leans the choice of every next song: a near Sa is likelier, a jump between Slow and Fast almost never happens, and unknown values change nothing. The Settings menu Depth can put gambhir songs first (from the raag's `prakriti`).
+
+- `sa` (Hz) on a song is measured by us from the recording (`tools/sa-plan.py`, `sa-measure.py`, `sa-choose.py`): two of three windows must agree, and the notes must fit the raag better from that Sa than from its Ma or Pa. Leave it out when they don't.
+- `end` (seconds) on a song is where the music ends, before applause or talk. The player fades out there. Set it only when applause clearly follows the music.
+
 ## Before going public
 
 The settings are in `SITE`, near the top of the script in `index.html`. To change the name, edit `name` and `tagline` there, the `title` and `og:` lines in the head, and `manifest.webmanifest`.
