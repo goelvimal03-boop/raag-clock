@@ -776,5 +776,17 @@
    "https://ragajunglism.org/ragas/malgunji/",
    "https://en.wikipedia.org/wiki/Malgunji"
   ]
+ },
+ "Chandrakauns": {
+  "origin": "A young raag of the Kauns family. It is Malkauns with natural Ni in place of flat Ni, and was set apart from it by about the middle of the 20th century.",
+  "structure": "Goes up S g m d N S and comes down S N d m g m g S N S. Five notes, with no Re or Pa. Main note Ma.",
+  "texture": "Natural Ni stands apart from the other notes and pulls hard towards Sa, so the calm of Malkauns turns to tension.",
+  "tradition": "Night, 12 to 3 am in most sources, 9 pm to 12 am in one. Its songs are mostly of love and of being apart.",
+  "tested": "",
+  "sources": [
+   "https://tanarang.com/raag-chandrakauns/",
+   "https://ragajunglism.org/ragas/chandrakauns/",
+   "https://www.swarganga.org/raags/53/chandrakauns"
+  ]
  }
 }

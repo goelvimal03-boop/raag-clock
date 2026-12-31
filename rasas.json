@@ -1400,6 +1400,21 @@
     "basis": "none",
     "sources": []
    }
+  },
+  "Chandrakauns": {
+   "ras": [
+    "Shringar"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://tanarang.com/raag-chandrakauns/"
+   ],
+   "note": "Our reading: the source lists mostly songs of love and separation, and hears tension in the natural Ni.",
+   "prakriti": {
+    "is": "",
+    "basis": "none",
+    "sources": []
+   }
   }
  },
  "prakritis": [
