@@ -231,7 +231,7 @@ tbody tr.listed{cursor:default}
     <div class="langs" role="group" aria-label="Language"><button value="en" lang="en"><span>English</span><span>EN</span></button><button value="hi" lang="hi"><span>हिन्दी</span><span>हिं</span></button></div>
   </header>
   <div id="nameCard" class="card" role="region" aria-label="The meaning of the name" aria-live="off" hidden><h3 data-t>Dhwani ki Yatra, the journey of sound</h3><p data-t>Sound rises out of silence, unfolds as creation, and by the bridge returns to silence. You are on this journey too.</p></div>
-  <p id="stages"><span data-t>Origin · Expansion · Bridge · Silence</span> <span id="beta" class="version">Beta 1.1</span></p>
+  <p id="stages"><span data-t>Origin · Expansion · Bridge · Silence</span> <span id="beta" class="version">Beta 1.2</span></p>
   <p id="tagline"></p>
   <p id="credit"></p>
   <div id="tabs" role="tablist" aria-label="What to hear"><button data-t role="tab" id="tabHour" aria-controls="hourPanel" aria-selected="true">Music of the hour</button><button data-t role="tab" id="tabJourney" aria-controls="journey" aria-selected="false" tabindex="-1">Complete Journey</button></div>
@@ -360,7 +360,7 @@ tbody tr.listed{cursor:default}
     <p data-t><span class="siteName">The Journey of Sound</span> plays Hindustani raags at the hour tradition gives them. Press play once. It shuffles the raags of this part of the day and moves to the next part by itself. Turn Shuffle off to hear them in the order of the list. Turn Loop on to stay with one song. The seven parts come from the Saam Ved and follow the sun.</p>
     <p data-t>A raag exists to wake a ras, a flavour of feeling. Each raag here shows its ras and where we found it, and a song shows its own where its words, form or speed tell it. You can choose music by ras too. Ras is not in the notes alone. It lives in how the artist shapes them.</p>
     <p data-t>Rest the cursor on the raag's name, or tap it, to read where it comes from, how it is built, how it feels and what it is said to do. Raag times follow tradition. They are not medical advice, and no completed test shows that a raag works better at its own hour.</p>
-    <p data-t>This is version <span class="version">Beta 1.1</span>, still being tested, so expect changes.</p>
+    <p data-t>This is version <span class="version">Beta 1.2</span>, still being tested, so expect changes.</p>
     <p><button data-t class="small" id="welcomeAgain" hidden>Play the introduction again</button></p>
   </details>
   <details><summary data-t>Credits and copyright</summary>
@@ -419,7 +419,7 @@ const $=id=>document.getElementById(id), audio=$("audio");
 // only in a private copy: make_offline.py does that when it is given the audio links of the other songs.
 // "version" is shown by the name; raise it with each release. "counter" is the code of a free goatcounter.com account; until it is
 // filled in, the page says that counting has not begun.
-const SITE={name:"The Journey of Sound",tagline:"Compositions by the Ritu, Time of Day and Saam Ved",owner:"Vimal Goel",email:"goelvimal03"+"@"+"gmail.com",version:"Beta 1.1",clearedOnly:true,counter:""};
+const SITE={name:"The Journey of Sound",tagline:"Compositions by the Ritu, Time of Day and Saam Ved",owner:"Vimal Goel",email:"goelvimal03"+"@"+"gmail.com",version:"Beta 1.2",clearedOnly:true,counter:""};
 // The page is written in English. hindi.json gives the Hindi for each English text; a text it does not have stays in English.
 let hindi=/*HINDI*/{}, lang="en";
 try{if(localStorage.getItem("adinaad-lang")==="hi")lang="hi"}catch{}
@@ -1429,11 +1429,13 @@ function drawTaal(){
 // What Nirgun, one of the kinds, means.
 function nirgunFacts(){
   const list=el("dl"); list.style.marginTop="12px";
-  addFacts(list,[["What Nirgun is","Nirgun means without form. These are devotional songs to a divine that has no image and no shape."],
-    ["Beside it","Sagun songs praise the divine with a form, such as Krishna or Durga."],["Best known poet","Kabir"],
+  addFacts(list,[["What Nirgun is","Nirgun means without qualities: nih, without, and gun, quality. It points to the One, beyond form, name, gender, mood and measure, and beyond sattva, rajas and tamas. Nirgun songs are sung to that One."],
+    ["Beside it","Sagun is the same One seen with qualities, as Krishna or Durga."],
+    ["In the Upanishads","The Shvetashvatara Upanishad (6.11) calls the One nirgun. The Brihadaranyaka (2.3.6) can only say neti, neti: not this, not this."],
+    ["In sound, as we understand it","Every note has its own quality, so even a Nirgun song is Sagun as sound. It points to the silence after the last note."],["Best known poet","Kabir"],
     ["What the songs speak of","How short life is, letting go of the world, and death as a bride leaving her father's home."],
     ["In this library","A song is marked Nirgun only when its source, or a book or page we can name, calls it nirgun."]]);
-  return [list,sourceLine(["https://www.sahapedia.org/nirgun-traditions-of-north-india","https://folkways.si.edu/prahlad-singh-tipanya-and-party/nirguni-bhajansa/india-world/music/album/smithsonian"])];
+  return [list,sourceLine(["https://www.hinduwebsite.com/sacredscripts/Hinduism/upanishads/sveta.asp","https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117948.html","https://www.sahapedia.org/nirgun-traditions-of-north-india","https://folkways.si.edu/prahlad-singh-tipanya-and-party/nirguni-bhajansa/india-world/music/album/smithsonian"])];
 }
 function drawNirgun(){$("nirgunCard").replaceChildren(el("h3",tr("Nirgun")),...nirgunFacts())}
 // A card opens while the cursor rests on its name, and stays open after a tap or click.
