@@ -38,6 +38,8 @@ Optional song fields: `year` (of the recording), `form`, `taal` (list of names),
 
 The free player stays as it is. "One sitting" is a separate choice: three songs of the present hour and ritu, from full to fine, then the tanpura. Its phases (Origin, Expansion, Gathering in, Silence) carry अ, उ and म्; म् is not yet the silence. The pairing with Om and the Nadabindu Upanishad is ours and the hover card says so. Never add claims of healing. The two endings are rest on Sa, and silence (the tanpura thins for three minutes, then three minutes of true silence). `PHASES`, `SUITS`, `planSitting` and `makeClosing` in `index.html` hold it. It uses only tags the songs already have; when an hour has no song without a beat, it says so and picks the nearest. Don't stretch tags to fill it.
 
+A sitting has two paths. Om is the default. "Path of the mind" sets ahankaar beside taal, mun beside raag, buddhi beside alap and chitta beside the tanpura; this is a present-day reading and the card says so (`MIND`, `MIND_SUITS`). Write "songs for the heart", never "heals the heart".
+
 `follows()` leans the choice of every next song: a near Sa is likelier, a jump between Slow and Fast almost never happens, and unknown values change nothing. The Settings menu Depth can put gambhir songs first (from the raag's `prakriti`).
 
 - `sa` (Hz) on a song is measured by us from the recording (`tools/sa-plan.py`, `sa-measure.py`, `sa-choose.py`): two of three windows must agree, and the notes must fit the raag better from that Sa than from its Ma or Pa. Leave it out when they don't.

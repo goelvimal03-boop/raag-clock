@@ -174,7 +174,7 @@ tbody tr.listed{cursor:default}
 #welcomeStart,#bhavnaPlay{background:var(--bg);color:var(--ink)}
 :is(#welcome,#bhavna,#sitting) :focus-visible{outline-color:var(--bg)}
 #sitting>div{position:relative}#sitting h3{margin:6px 0 0}#sitting .row{margin-top:0}
-#sitPlan{margin:0;padding:0;list-style:none;display:grid;gap:10px}#sitPlan li{display:grid;grid-template-columns:40px 1fr;column-gap:10px;align-items:start}#sitPlan li>b{grid-row:span 2;font:400 30px/1.2 "Rozha One",Georgia,serif}#sitPlan small{font-size:16px}
+#sitPlan{margin:0;padding:0;list-style:none;display:grid;gap:10px}#sitPlan li{display:grid;grid-template-columns:40px 1fr;column-gap:10px;align-items:start}#sitPlan li>b{grid-row:span 2;font:400 30px/1.2 "Rozha One",Georgia,serif}#sitPlan small{font-size:16px}#sitPlan.mind li{grid-template-columns:112px 1fr}#sitPlan.mind li>b{font-size:23px;line-height:1.3}
 #sitting .chips button{border-color:var(--bg);font-size:17px}#sitting .chips button[aria-pressed=true],#sitBegin{background:var(--bg);color:var(--ink)}
 #sitting .term{min-height:44px;padding:4px 0;border:0;border-radius:0;font-size:17px}#sitting .card{border:2px solid var(--bg);z-index:9}
 #sitLine .small{margin-left:10px;padding:0 14px}
@@ -374,12 +374,13 @@ tbody tr.listed{cursor:default}
   <div>
     <h2 data-t id="sitTitle">One sitting</h2>
     <p id="sitAbout"></p>
+    <div class="chips" id="sitWays" role="group" aria-label="Path"><button data-t value="om">Path of Om</button><button data-t value="mind">Path of the mind</button></div>
     <ol id="sitPlan"></ol>
     <p id="sitNote" class="fine" hidden></p>
     <p id="sitWhatLine"><button data-t id="sitWhat" class="term" aria-expanded="false" aria-controls="sitWhatCard">What are these four phases?</button></p>
     <div id="sitWhatCard" class="card" role="region" aria-label="One sitting" aria-live="off" hidden></div>
     <h3 data-t id="sitHow">How should it end?</h3>
-    <div class="chips" role="group" aria-labelledby="sitHow"><button data-t value="sa">Rest on Sa</button><button data-t value="silence">Fade into silence</button></div>
+    <div class="chips" id="sitEnds" role="group" aria-labelledby="sitHow"><button data-t value="sa">Rest on Sa</button><button data-t value="silence">Fade into silence</button></div>
     <div class="row"><button data-t id="sitBegin">Begin</button><button data-t class="small" id="sitOther">Choose other songs</button><button data-t class="small" id="sitClose">Not now</button></div>
   </div>
 </dialog>
@@ -886,7 +887,12 @@ function afterRest(){const song=upNext;upNext=null;if(sit)return start(song);sta
 // ras and laya. "sit" holds the three songs, the phase, and the ending chosen. A long recording fades out when its phase has had its time.
 let sit=null, plan=null;
 const PHASES=[["अ","Opening","Deep and full, to gather the ear."],["उ","Unfolding","The raag opens out, in the ras of the hour."],["म्","Folding in","Without a beat. Only the note is left."],["","Silence","The tanpura thins out over three minutes, and three minutes of silence follow."]];
-const REST=["","Rest on Sa","The tanpura comes to rest on Sa."], phaseOf=(i,ending)=>i===3&&ending==="sa"?REST:PHASES[i];
+const REST=["","Rest on Sa","The tanpura comes to rest on Sa."];
+// The second path, through the four parts of the mind. Joining them to taal, raag, alap and the tanpura is a present-day reading.
+const MIND=[["Ahankaar","Taal","The one who counts. Follow the beat and wait for the sam."],["Mun","Raag","The one who feels. Let the ras of the raag come."],["Buddhi","Alap","The one who knows. No beat now, only swara after swara."],["Chitta","Silence","The one who holds. The tanpura thins, and silence follows."]];
+const MIND_REST=["Chitta","Rest on Sa","The one who holds. The tanpura comes to rest on Sa."];
+let way="om";
+const phaseOf=(i,ending,path=way)=>{const [letter,...rest]=i===3&&ending==="sa"?path==="mind"?MIND_REST:REST:(path==="mind"?MIND:PHASES)[i];return [tr(letter),...rest]};
 const PHASE_LONG=[600,840,720], TANPURA_END=180, SILENCE=180, REST_LONG=100;
 const beatless=t=>/Alap|Jod/.test(t.form||""), rasHere=t=>name=>t.ras.includes(name)?1:0;
 const SUITS=[
@@ -894,15 +900,24 @@ const SUITS=[
   t=>(beatless(t)?-3:2)+(/Khayal|Dhrupad/.test(t.form||"")||t.type==="Instrumental"?1.5:0)+Math.max(...["Shringar","Karun","Veer"].map(rasHere(t)))+(layas(t)[0]<2?.5:0),
   t=>(beatless(t)?8:0)+rasHere(t)("Shant")*2+(deep(t)?1.5:0)+(layas(t).at(-1)===0?1.5:0)+(layas(t).at(-1)===2?-3:0),
 ];
+const MIND_SUITS=[
+  // Ahankaar: a beat to count.
+  t=>(t.taal?.length?4:0)+(/Khayal|Thumri|Dadra|Hori|Bhajan|Dhrupad|Tarana/.test(t.form||"")?1.5:0)+(/tabla|pakhawaj/i.test([t.title,t.with].join(" "))?1:0)+(beatless(t)?-8:0),
+  // Mun: a raag and its ras.
+  t=>(t.ras.length?3:0)+(/Khayal|Thumri|Dadra|Hori|Bhajan/.test(t.form||"")||t.type==="Instrumental"?1:0)+(beatless(t)?-8:0),
+  // Buddhi: alap.
+  t=>(beatless(t)?8:0)+(deep(t)?1:0)+(layas(t).at(-1)===0?1.5:0)+(layas(t).at(-1)===2?-3:0),
+];
 function sitPool(){
   const now=partNow();
   const all=tracks.filter(t=>t.src&&t.raag&&t.raag!=="Saam Ved"&&!t.sargam&&suits(t,now.slot)&&(!t.season||t.season===todaysRitu()));
   const sound=all.filter(t=>!(trouble[site(t)]>1)); return sound.length<3?all:sound;
 }
 // The song that suits a phase best, among those not used yet. A near Sa counts, and a little chance keeps sittings from being the same.
-function forPhase(i,used,near=[]){
-  const score=t=>SUITS[i](t)+(layas(t)[0]===2?-6:0)+(/Thumri|Dadra|Hori/.test(t.form||"")&&i!==1?-2:0)+(t.minutes<3?-3:0)+(t.artists.length>2?-4:0)
-    +near.reduce((sum,x)=>{const gap=saGap(x,t);return sum+(gap===null?0:gap<=.6?2:gap<=1.5?1:-.5)},0)-(used.some(x=>x.artist===t.artist)?1:0)+Math.random()*2.5;
+// On the path of the mind the same raag in all three phases is best.
+function forPhase(i,used,near=[],path=way){
+  const mind=path==="mind", score=t=>(mind?MIND_SUITS:SUITS)[i](t)+(layas(t)[0]===2?-6:0)+(!mind&&/Thumri|Dadra|Hori/.test(t.form||"")&&i!==1?-2:0)+(t.minutes<3?-3:0)+(t.artists.length>2?-4:0)
+    +near.reduce((sum,x)=>{const gap=saGap(x,t);return sum+(mind&&x.raag===t.raag?4:0)+(gap===null?0:gap<=.6?2:gap<=1.5?1:-.5)},0)-(used.some(x=>x.artist===t.artist)?1:0)+Math.random()*2.5;
   return sitPool().filter(t=>!used.includes(t)).map(t=>[score(t),t]).sort((a,b)=>b[0]-a[0])[0]?.[1];
 }
 // The last phase is chosen first, because songs without a beat are few.
@@ -913,6 +928,13 @@ function planSitting(){
 const phaseMinutes=(t,i)=>Math.min(PHASE_LONG[i]/60,t.end?t.end/60:t.minutes||12);
 function sitFacts(){
   const list=el("dl");
+  if(way==="mind"){
+    addFacts(list,[...MIND.map(([part,name,text],i)=>[`${tr(part)}: ${tr(name)}`,i===3?`${tr(text)} ${tr("The other ending rests on Sa.")}`:tr(text)]),
+      ["Four parts of the mind","Ahankaar says \u201cI\u201d, mun wishes and doubts, buddhi decides, chitta holds. Their work is told in the Shariraka Upanishad."],
+      ["Ours and present-day","Joining them to taal, raag, alap and the tanpura is a present-day reading. We found no old text for it. It is a way to listen, not a treatment."],
+      ["How the songs are chosen","From this hour and this ritu. First a song whose taal is known, then one whose ras is known, then one without a beat. Where possible all three are in one raag."]]);
+    return [el("h3",tr("Path of the mind")),list,sourceLine(["https://sacred-texts.com/book/thirty-minor-upanishads/15-sariraka-upanishad-of-krshna-yajurveda"])];
+  }
   addFacts(list,[...PHASES.map(([letter,name,text],i)=>[`${letter?letter+"  ":""}${tr(name)}`,i===3?`${tr(text)} ${tr("The other ending rests on Sa, and stays in म्.")}`:tr(text)]),
     ["Om","In the Mandukya Upanishad अ is waking, उ is dream and म् is deep sleep, where all is folded in. The fourth has no measure. So म् is not yet the silence."],
     ["Nadabindu Upanishad","It tells of inner sounds, loud at first and then finer and finer, and of a silence beyond them. It names no raag, instrument or speed, and it lets the mind go back from a fine sound to a loud one."],
@@ -922,19 +944,21 @@ function sitFacts(){
 }
 let ending="sa";
 function dressSitting(){
-  $("sitWhatCard").replaceChildren(...sitFacts()); $("sitCard").replaceChildren(...sitFacts());
+  $("sitWhatCard").replaceChildren(...sitFacts()); if(!sit||sit.way===way)$("sitCard").replaceChildren(...sitFacts()); $("sitPlan").className=way;
   const total=plan&&Math.round(plan.reduce((sum,t,i)=>sum+phaseMinutes(t,i),0)+(ending==="sa"?REST_LONG:TANPURA_END+SILENCE)/60+.5);
-  $("sitAbout").textContent=plan?tr("Three songs of this hour, from full to fine, and then the tanpura. About {n} minutes.",{n:total}):tr("There are not yet three songs that can play here at this hour. Please try at another hour.");
+  $("sitAbout").textContent=plan?tr(way==="mind"?"Three songs of this hour, for the one who counts, the one who feels and the one who knows, and then the tanpura. About {n} minutes.":"Three songs of this hour, from full to fine, and then the tanpura. About {n} minutes.",{n:total}):tr("There are not yet three songs that can play here at this hour. Please try at another hour.");
   $("sitPlan").replaceChildren(...(plan?[0,1,2,3]:[]).map(i=>{
     const [letter,name,text]=phaseOf(i,ending), t=plan[i], line=el("small",t?`${raagName(t)}, ${peopleText(t.artist)}`:tr(text)), li=el("li","",el("b",letter),el("span",tr(name)),line);
     return li;
   }));
-  $("sitNote").hidden=!plan||beatless(plan[2]); $("sitNote").textContent=tr("The library has no song without a beat for this hour and ritu yet, so the calmest one we have stands in the third phase.");
-  for(const b of document.querySelectorAll("#sitting .chips button"))b.setAttribute("aria-pressed",b.value===ending);
-  for(const id of ["sitHow","sitBegin","sitOther","sitWhatLine"])$(id).hidden=!plan; document.querySelector("#sitting .chips").hidden=!plan;
+  const notes=plan?[way==="mind"&&!plan[0].taal?.length&&"No song of this hour and ritu has its taal noted yet, so another song stands in the first phase.",
+    !beatless(plan[2])&&"The library has no song without a beat for this hour and ritu yet, so the calmest one we have stands in the third phase."].filter(Boolean):[];
+  $("sitNote").hidden=!notes.length; $("sitNote").textContent=notes.map(n=>tr(n)).join(" "); $("sitWays").setAttribute("aria-label",tr("Path"));
+  for(const b of document.querySelectorAll("#sitting .chips button"))b.setAttribute("aria-pressed",b.value===ending||b.value===way);
+  for(const id of ["sitHow","sitBegin","sitOther","sitWhatLine"])$(id).hidden=!plan; $("sitWays").hidden=$("sitEnds").hidden=!plan;
 }
 function openSitting(){plan=planSitting();const now=partNow();ending=now.night||now.name==="Himkara"?"silence":"sa";dressSitting();$("sitting").showModal()}
-function beginSitting(){$("sitting").close();if(!plan)return;say("");only=viewing=false;sit={songs:plan,at:-1,ending,next:0};scrollTo({top:0});sitGo(0)}
+function beginSitting(){$("sitting").close();if(!plan)return;say("");only=viewing=false;sit={songs:plan,at:-1,ending,way,next:0};dressSitting();scrollTo({top:0});sitGo(0)}
 function sitGo(i){
   if(i>3)return endSitting();
   sit.at=i; if(i<3)return i?rest(sit.songs[i]):start(sit.songs[0]);
@@ -944,7 +968,7 @@ function sitGo(i){
 function endSitting(){sit=null;wanted=false;fading=false;audio.volume=1;audio.pause();audio.removeAttribute("src");current=null;draw();say("The sitting is over. Play goes back to the music of the hour.")}
 function leaveSitting(){if(!sit)return;const closing=sit.at===3;sit=null;if(closing||upNext){upNext=null;return next()}draw()}
 // A song of the sitting that will not load gives its place to the next best one.
-function sitSwap(){const i=sit.at, song=forPhase(i,[...sit.songs,...(sit.failed||[])],[sit.songs[i-1]].filter(Boolean));(sit.failed??=[]).push(sit.songs[i]);if(!song)return sitGo(i+1);sit.songs[i]=song;start(song)}
+function sitSwap(){const i=sit.at, song=forPhase(i,[...sit.songs,...(sit.failed||[])],[sit.songs[i-1]].filter(Boolean),sit.way);(sit.failed??=[]).push(sit.songs[i]);if(!song)return sitGo(i+1);sit.songs[i]=song;start(song)}
 // Four strings, all on Sa, go round and round, while the sound as a whole grows thinner.
 function makeClosing(sa,how){
   const rate=16000, f=sa||138.59, gap=.95, n=Math.floor(rate*gap*4), round=new Float32Array(n), silent=how==="silence", long=silent?TANPURA_END:REST_LONG;
@@ -970,8 +994,8 @@ function makeClosing(sa,how){
 }
 function drawSitting(){
   $("sitLine").hidden=!sit; if(!sit)return;
-  const [letter,name]=phaseOf(sit.at,sit.ending), thinning=sit.at===3&&sit.ending==="silence"&&audio.currentTime<TANPURA_END;
-  $("sitName").textContent=[letter,thinning?tr("Tanpura, growing thinner"):tr(name)].filter(Boolean).join(" "); $("sitRest").textContent=tr(", {n} of {all}",{n:sit.at+1,all:4});
+  const [letter,name]=phaseOf(sit.at,sit.ending,sit.way), thinning=sit.at===3&&sit.ending==="silence"&&audio.currentTime<TANPURA_END;
+  $("sitName").textContent=[letter,thinning?tr("Tanpura, growing thinner"):tr(name)].filter(Boolean).join(sit.way==="mind"?": ":" "); $("sitRest").textContent=tr(", {n} of {all}",{n:sit.at+1,all:4});
 }
 
 const chakraOf=t=>{const m=chakraMap.raags?.[t.raag],c=m&&chakraMap.chakras.find(c=>c.name===m.chakra);return c&&chakraText(c)};
@@ -1382,7 +1406,8 @@ hoverCard($("sitName"),$("sitCard"),$("sitLine")); hoverCard($("sitWhat"),$("sit
 // Escape closes the card first, and the sitting's page only when no card is open.
 let cardOpen=false; addEventListener("keydown",()=>{cardOpen=!$("sitWhatCard").hidden},true); $("sitting").oncancel=e=>{if(cardOpen)e.preventDefault()};
 $("sitOpen").onclick=openSitting; $("sitBegin").onclick=beginSitting; $("sitClose").onclick=()=>$("sitting").close(); $("sitOther").onclick=()=>{plan=planSitting();dressSitting()}; $("sitLeave").onclick=leaveSitting;
-for(const b of document.querySelectorAll("#sitting .chips button"))b.onclick=()=>{ending=b.value;dressSitting()};
+for(const b of document.querySelectorAll("#sitEnds button"))b.onclick=()=>{ending=b.value;dressSitting()};
+for(const b of document.querySelectorAll("#sitWays button"))b.onclick=()=>{if(way===b.value)return;way=b.value;plan=planSitting();dressSitting()};
 hoverCard($("bhavnaName"),$("bhavnaCard"),$("bhavnaLine"));
 const showPrakriti=hoverCard($("prakritiName"),$("prakritiCard"),$("prakritiLine"));
 const showTaal=hoverCard($("taalName"),$("taalCard"),$("taalLine"));
@@ -1655,7 +1680,7 @@ const TOUR=[
   ["#dial","The clock","The ring is one whole day, from one sunrise to the next, in nine parts. The dot is the time now, and the colour of the page follows it."],
   ["#play","Play","One tap starts the music. After that it goes from song to song, and from one part of the day to the next, by itself."],
   ["#quiet","Quiet view","Hides the filters and the lists, and leaves the clock, the raag's name and the music. One more tap brings everything back."],
-  ["#sitOpen","One sitting","Three songs, from full to fine, and then the tanpura, down to Sa or to silence. The player stays as it is for all other times."],
+  ["#sitOpen","One sitting","Three songs and then the tanpura, down to Sa or to silence. Take the path of Om, or the path of the mind through ahankaar, mun, buddhi and chitta. The player stays as it is for all other times."],
   ["#moonLine","Moon and breath","The moon's day, the muhurat, and which breath is said to run now, Ida or Pingala. Rest the cursor on it, or tap it, to read more."],
   [".langs","Language","The whole page in Hindi or in English, with song titles and artists too."],
   ["#partLine","The hour","The part of the day whose raags are playing now. Any underlined word on this side opens a card about itself."],
