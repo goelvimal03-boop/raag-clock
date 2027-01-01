@@ -1,0 +1,35 @@
+"""Copies this workshop into the repository of the website.
+
+python3 publish.py SITE_FOLDER            everything, for a new version
+python3 publish.py SITE_FOLDER --songs    only the song list and its texts, for the daily songs
+
+SITE_FOLDER is a clone of goelvimal03-boop/dhwani-ki-yatra. The script commits nothing. It stops when
+a song that is not cleared has an audio link."""
+import json,shutil,sys
+from pathlib import Path
+HERE=Path(__file__).resolve().parent
+OLD,NEW="https://goelvimal03-boop.github.io/raag-clock/","https://goelvimal03-boop.github.io/dhwani-ki-yatra/"
+SONGS=["songs.json","artists.json","raags.json","rasas.json","chakras.json","taals.json","hindi.json"]
+PAGE=["body.json","frequencies.json","ritus.json","intro.json","making.json","manifest.webmanifest","icon.svg","icon-192.png","icon-512.png",".nojekyll"]
+
+site=Path(sys.argv[1]).resolve()
+if site==HERE or not (site/".git").exists():sys.exit("Give the folder of the website's repository.")
+songs=json.loads((HERE/"songs.json").read_text())
+open_links=[s["title"] for s in songs if s.get("audio") and s.get("clearance")!="cleared"]
+if open_links:sys.exit(f"Not cleared, but with an audio link: {open_links}")
+names=SONGS if "--songs" in sys.argv else SONGS+PAGE
+for name in names:shutil.copyfile(HERE/name,site/name)
+if "--songs" not in sys.argv:
+    page=(HERE/"index.html").read_text()
+    if "clearedOnly:true" not in page:sys.exit("Set clearedOnly to true first.")
+    (site/"index.html").write_text(page.replace(OLD,NEW))
+    shutil.copytree(HERE/"fonts",site/"fonts",dirs_exist_ok=True)
+    # The recordings of Claude's voice live only in the website's repository.
+    voices={}
+    for f in sorted((site/"voice").glob("*.mp3")):
+        what,*part,lang=f.stem.split("-")
+        group=voices.setdefault(what,{})
+        if part:group.setdefault(lang,{})[part[0]]=f"voice/{f.name}"
+        else:group[lang]=f"voice/{f.name}"
+    (site/"voices.json").write_text(json.dumps(voices,indent=1)+"\n")
+print(f"{len(songs)} songs, {sum(s.get('clearance')=='cleared' for s in songs)} playable, {len(names)} files")
