@@ -54,7 +54,7 @@ The settings are in `SITE`, near the top of the script in `index.html`. To chang
 2. For a visitor count, make a free account at goatcounter.com, turn on "Allow adding visitor counts on your website" there, and put its code in `counter`.
 3. Check the owner and email, and raise `version` with each release. It is the month and then the version within that month: 1.1 is the first of January, 1.2 the next, and 2.1 the first of February. It is shown by the name.
 4. Check the name Dhwani ki Yatra once more for other users.
-5. The public site is the repository `goelvimal03-boop/dhwani-ki-yatra`, started on 1 January 2027 without this repository's history, which still holds the audio links of uncleared songs. This repository stays the workshop. `python3 publish.py SITE_FOLDER` copies a new version there; with `--songs` it copies only the song list and its texts, so that daily songs never carry half-finished page changes along. Then commit and push there.
+5. The public site is the repository `goelvimal03-boop/dhwanikiyatra` (made as `dhwani-ki-yatra`; rename it in Settings before Pages is turned on), started on 1 January 2027 without this repository's history, which still holds the audio links of uncleared songs. This repository stays the workshop. `python3 publish.py SITE_FOLDER` copies a new version there; with `--songs` it copies only the song list and its texts, so that daily songs never carry half-finished page changes along. Then commit and push there.
 6. Turn on GitHub Pages in that repository: Settings, Pages, branch `main`, folder `/ (root)`, Save.
 7. If the address changes, change it in `publish.py`.
 8. Before adding adverts or charging, remove every song where `nonCommercial` is `true` or the licence contains `NC`.

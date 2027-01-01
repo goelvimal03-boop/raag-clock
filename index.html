@@ -2,16 +2,18 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>The Journey of Sound: Compositions by the Ritu, Time of Day and Saam Ved</title>
+<title>The Journey of Sound | ध्वनि की यात्रा | Dhwani ki Yatra</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Press play and hear raags that suit this hour of the day. Free Hindustani music by time, season and mood, with a frequency library.">
+<meta name="description" content="Dhwani ki Yatra (ध्वनि की यात्रा), The Journey of Sound: press play and hear raags that suit this hour and season. Free Hindustani music, in English and Hindi.">
 <meta name="theme-color" content="#f6c667">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ध्वनि की यात्रा, The Journey of Sound">
-<meta property="og:description" content="Press play and hear raags that suit this hour of the day.">
+<meta property="og:title" content="The Journey of Sound | ध्वनि की यात्रा | Dhwani ki Yatra">
+<meta property="og:site_name" content="The Journey of Sound">
+<meta property="og:description" content="Dhwani ki Yatra (ध्वनि की यात्रा), The Journey of Sound: press play and hear raags that suit this hour and season. Free Hindustani music, in English and Hindi.">
 <meta property="og:url" content="https://goelvimal03-boop.github.io/raag-clock/">
 <meta property="og:image" content="https://goelvimal03-boop.github.io/raag-clock/icon-512.png">
 <link rel="canonical" href="https://goelvimal03-boop.github.io/raag-clock/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The Journey of Sound","alternateName":["Dhwani ki Yatra","dhwanikiyatra","ध्वनि की यात्रा","Dhwani Yatra","Dhawani ki Yatra"],"url":"https://goelvimal03-boop.github.io/raag-clock/","inLanguage":["en","hi"],"description":"Dhwani ki Yatra (ध्वनि की यात्रा), The Journey of Sound: press play and hear raags that suit this hour and season. Free Hindustani music, in English and Hindi."}</script>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -353,6 +355,7 @@ tbody tr.listed{cursor:default}
 </section>
 </main>
 <footer>
+  <p data-t>This is The Journey of Sound. In Hindi it is ध्वनि की यात्रा, Dhwani ki Yatra.</p>
   <details><summary data-t>About</summary>
     <p data-t><span class="siteName">The Journey of Sound</span> plays Hindustani raags at the hour tradition gives them. Press play once. It shuffles the raags of this part of the day and moves to the next part by itself. Turn Shuffle off to hear them in the order of the list. Turn Loop on to stay with one song. The seven parts come from the Saam Ved and follow the sun.</p>
     <p data-t>A raag exists to wake a ras, a flavour of feeling. Each raag here shows its ras and where we found it, and a song shows its own where its words, form or speed tell it. You can choose music by ras too. Ras is not in the notes alone. It lives in how the artist shapes them.</p>
@@ -1699,7 +1702,7 @@ function dressPage(){
   $("search").placeholder=tr("Any detail of a song");
   for(const e of document.querySelectorAll(".version"))e.textContent=SITE.version.replace("Beta",tr("Beta")); $("beta").hidden=!SITE.version;
   for(const e of document.querySelectorAll("#name,.siteName"))e.textContent=tr(SITE.name);
-  document.title=`${tr(SITE.name)}: ${tr(SITE.tagline)}`; $("tagline").textContent=tr(SITE.tagline);
+  document.title=(lang==="hi"?["ध्वनि की यात्रा","The Journey of Sound"]:["The Journey of Sound","ध्वनि की यात्रा"]).concat("Dhwani ki Yatra").join(" | "); $("tagline").textContent=tr(SITE.tagline);
   $("credit").textContent=tr("Presented by {owner} ({email})",{owner:tr(SITE.owner),email:SITE.email});
   $("copyright").textContent=tr("\u00a9 2026 {owner}, for the site itself.",{owner:tr(SITE.owner)});
   for(const a of document.querySelectorAll(".mail")){a.textContent=SITE.email;a.href="mailto:"+SITE.email+"?subject="+encodeURIComponent(SITE.name)}

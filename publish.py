@@ -3,12 +3,12 @@
 python3 publish.py SITE_FOLDER            everything, for a new version
 python3 publish.py SITE_FOLDER --songs    only the song list and its texts, for the daily songs
 
-SITE_FOLDER is a clone of goelvimal03-boop/dhwani-ki-yatra. The script commits nothing. It stops when
+SITE_FOLDER is a clone of goelvimal03-boop/dhwanikiyatra (called dhwani-ki-yatra until it is renamed). The script commits nothing. It stops when
 a song that is not cleared has an audio link."""
 import json,shutil,sys
 from pathlib import Path
 HERE=Path(__file__).resolve().parent
-OLD,NEW="https://goelvimal03-boop.github.io/raag-clock/","https://goelvimal03-boop.github.io/dhwani-ki-yatra/"
+OLD,NEW="https://goelvimal03-boop.github.io/raag-clock/","https://goelvimal03-boop.github.io/dhwanikiyatra/"
 SONGS=["songs.json","artists.json","raags.json","rasas.json","chakras.json","taals.json","hindi.json"]
 PAGE=["body.json","frequencies.json","ritus.json","intro.json","making.json","manifest.webmanifest","icon.svg","icon-192.png","icon-512.png",".nojekyll"]
 
@@ -23,6 +23,8 @@ if "--songs" not in sys.argv:
     page=(HERE/"index.html").read_text()
     if "clearedOnly:true" not in page:sys.exit("Set clearedOnly to true first.")
     (site/"index.html").write_text(page.replace(OLD,NEW))
+    # Listed by hand in search consoles: search engines do not look for it in a folder of github.io.
+    (site/"sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n <url><loc>{NEW}</loc></url>\n</urlset>\n')
     shutil.copytree(HERE/"fonts",site/"fonts",dirs_exist_ok=True)
     # The recordings of Claude's voice live only in the website's repository.
     voices={}
