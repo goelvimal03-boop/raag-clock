@@ -1415,6 +1415,21 @@
     "basis": "none",
     "sources": []
    }
+  },
+  "Jog Kauns": {
+   "ras": [
+    "Shringar"
+   ],
+   "basis": "read",
+   "sources": [
+    "https://tanarang.com/raag-jogkauns/"
+   ],
+   "note": "Our reading: many of the songs the source lists are of love and separation.",
+   "prakriti": {
+    "is": "",
+    "basis": "none",
+    "sources": []
+   }
   }
  },
  "prakritis": [

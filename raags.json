@@ -788,5 +788,16 @@
    "https://ragajunglism.org/ragas/chandrakauns/",
    "https://www.swarganga.org/raags/53/chandrakauns"
   ]
+ },
+ "Jog Kauns": {
+  "origin": "Made in the 1940s by Jagannathbuwa Purohit, the singer and composer known as Gunidas. It joins Jog and Chandrakauns.",
+  "structure": "Goes up S G m d N S and comes down S N d P m, G m g S. No Re in the main line. Both Ga and both Ni are used, with flat Dha. Main note Ma.",
+  "texture": "The lower half sounds like Jog and the upper half like Chandrakauns. Ma is very strong, and flat Ni appears only in turns such as P d n d P m.",
+  "tradition": "Late night, 12 to 3 am. Its songs tell of love, of being apart, and of sulking and making up; some are devotional.",
+  "tested": "",
+  "sources": [
+   "https://tanarang.com/raag-jogkauns/",
+   "https://ragajunglism.org/ragas/jogkauns/"
+  ]
  }
 }
