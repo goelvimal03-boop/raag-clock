@@ -174,7 +174,7 @@ tbody tr.listed{cursor:default}
 #welcomeStart,#bhavnaPlay{background:var(--bg);color:var(--ink)}
 :is(#welcome,#bhavna,#sitting) :focus-visible{outline-color:var(--bg)}
 #sitting>div{position:relative}#sitting h3{margin:6px 0 0}#sitting .row{margin-top:0}
-#sitPlan{margin:0;padding:0;list-style:none;display:grid;gap:10px}#sitPlan li{display:grid;grid-template-columns:40px 1fr;column-gap:10px;align-items:start}#sitPlan li>b{grid-row:span 2;font:400 30px/1.2 "Rozha One",Georgia,serif}#sitPlan small{font-size:16px}#sitBreathLine{display:flex;gap:10px;align-items:center;min-height:44px;font-size:17px;cursor:pointer}#sitBreath{flex:none;width:24px;height:24px;min-height:0;margin:0;accent-color:var(--accent)}#sitBreathLine[hidden]{display:none}#sitPlan.mind li{grid-template-columns:112px 1fr}#sitPlan.mind li>b{font-size:23px;line-height:1.3}
+#sitPlan{margin:0;padding:0;list-style:none;display:grid;gap:10px}#sitPlan li{display:grid;grid-template-columns:40px 1fr;column-gap:10px;align-items:start}#sitPlan li>b{grid-row:span 2;font:400 30px/1.2 "Rozha One",Georgia,serif}#sitPlan small{font-size:16px}#sitBreathLine,#sitTonesLine{display:flex;gap:10px;align-items:center;min-height:44px;font-size:17px;cursor:pointer}#sitBreath,#sitTones{flex:none;width:24px;height:24px;min-height:0;margin:0;accent-color:var(--accent)}#sitBreathLine[hidden],#sitTonesLine[hidden]{display:none}#sitPlan.mind li{grid-template-columns:112px 1fr}#sitPlan.mind li>b{font-size:23px;line-height:1.3}
 #sitting .chips button{border-color:var(--bg);font-size:17px}#sitting .chips button[aria-pressed=true],#sitBegin{background:var(--bg);color:var(--ink)}
 #sitting .term{min-height:44px;padding:4px 0;border:0;border-radius:0;font-size:17px}#sitting .card{border:2px solid var(--bg);z-index:9}
 #sitLine .small{margin-left:10px;padding:0 14px}
@@ -240,6 +240,7 @@ tbody tr.listed{cursor:default}
   <p id="partLine"><span id="partLead" data-t>Playing in time zone - </span><button id="partName" class="term" aria-expanded="false" aria-controls="partCard"></button><span id="slot"></span></p>
   <div id="partCard" class="card" role="region" aria-label="Part of the day" aria-live="off" hidden></div>
   <p id="sitLine" hidden><span data-t>One sitting: </span><button id="sitName" class="term" aria-expanded="false" aria-controls="sitCard"></button><span id="sitRest"></span><button data-t class="small" id="sitLeave">Leave it</button></p>
+  <p id="sitHz" class="fine" hidden></p>
   <div id="sitCard" class="card" role="region" aria-label="One sitting" aria-live="off" hidden></div>
   <p id="rituLine"><span data-t>Ritu: </span><button id="rituName" class="term" aria-expanded="false" aria-controls="rituCard"></button><span id="rituDates"></span></p>
   <div id="rituCard" class="card" role="region" aria-label="Ritu (season)" aria-live="off" hidden></div>
@@ -382,6 +383,8 @@ tbody tr.listed{cursor:default}
     <h3 data-t id="sitHow">How should it end?</h3>
     <div class="chips" id="sitEnds" role="group" aria-labelledby="sitHow"><button data-t value="sa">Rest on Sa</button><button data-t value="silence">Fade into silence</button></div>
     <label id="sitBreathLine"><input type="checkbox" id="sitBreath"><span data-t>Breathe with the tanpura</span></label>
+    <label id="sitTonesLine"><input type="checkbox" id="sitTones"><span data-t>Two tones under the tanpura</span></label>
+    <p id="sitTonesNote" class="fine" hidden data-t>Two soft tones, very close together, make a slow beat. Keep it low. Leave it off if you have ever had fits, and never listen while driving.</p>
     <div class="row"><button data-t id="sitBegin">Begin</button><button data-t class="small" id="sitOther">Choose other songs</button><button data-t class="small" id="sitClose">Not now</button></div>
   </div>
 </dialog>
@@ -892,7 +895,7 @@ const REST=["","Rest on Sa","The tanpura comes to rest on Sa."];
 // The second path, through the four parts of the mind. Joining them to taal, raag, alap and the tanpura is a present-day reading.
 const MIND=[["Ahankaar","Taal","The one who counts. Follow the beat and wait for the sam."],["Mun","Raag","The one who feels. Let the ras of the raag come."],["Buddhi","Alap","The one who knows. No beat now, only swara after swara."],["Chitta","Silence","The one who holds. The tanpura thins, and silence follows."]];
 const MIND_REST=["Chitta","Rest on Sa","The one who holds. The tanpura comes to rest on Sa."];
-let way="om", breath=false; // "breath": the last tanpura rises for five seconds and falls for five, for a listener who wants to breathe with it
+let way="om", breath=false, tones=false; // "breath": the last tanpura rises for five seconds and falls for five, for a listener who wants to breathe with it. "tones": two soft tones an octave above Sa lie under it
 const phaseOf=(i,ending,path=way)=>{const [letter,...rest]=i===3&&ending==="sa"?path==="mind"?MIND_REST:REST:(path==="mind"?MIND:PHASES)[i];return [tr(letter),...rest]};
 const PHASE_LONG=[600,840,720], TANPURA_END=180, SILENCE=180, REST_LONG=100;
 const beatless=t=>/Alap|Jod/.test(t.form||""), rasHere=t=>name=>t.ras.includes(name)?1:0;
@@ -927,21 +930,21 @@ function planSitting(){
   return middle?[first,middle,last]:null;
 }
 const phaseMinutes=(t,i)=>Math.min(PHASE_LONG[i]/60,t.end?t.end/60:t.minutes||12);
-const BREATH=["Breathe with the tanpura","If you tick it, the last tanpura rises for five seconds and falls for five, which makes six slow breaths a minute. In a study of 23 people, saying a mantra or the rosary brought the breath to this pace by itself, and the rhythm of the heart moved with it. That was chanting, not listening. It is a way to listen, not a treatment."], BREATH_SOURCE="https://pmc.ncbi.nlm.nih.gov/articles/PMC61046";
+const BREATH=["Breathe with the tanpura","If you tick it, the last tanpura rises for five seconds and falls for five, which makes six slow breaths a minute. In a study of 23 people, saying a mantra or the rosary brought the breath to this pace by itself, and the rhythm of the heart moved with it. That was chanting, not listening. It is a way to listen, not a treatment."], TONES=["Two tones under the tanpura","If you tick it, two soft tones lie under the last tanpura, an octave above Sa and a few Hz apart. Where they meet, in the air or in the hearing, a slow beat is felt. It comes ten times a second at first and eases to five. Speakers and headphones both carry it. We promise nothing from it."], BREATH_SOURCE="https://pmc.ncbi.nlm.nih.gov/articles/PMC61046";
 function sitFacts(){
   const list=el("dl");
   if(way==="mind"){
     addFacts(list,[...MIND.map(([part,name,text],i)=>[`${tr(part)}: ${tr(name)}`,i===3?`${tr(text)} ${tr("The other ending rests on Sa.")}`:tr(text)]),
       ["Four parts of the mind","Ahankaar says \u201cI\u201d, mun wishes and doubts, buddhi decides, chitta holds. Their work is told in the Shariraka Upanishad."],
       ["Ours and present-day","Joining them to taal, raag, alap and the tanpura is a present-day reading. We found no old text for it. It is a way to listen, not a treatment."],
-      ["How the songs are chosen","From this hour and this ritu. First a song whose taal is known, then one whose ras is known, then one without a beat. Where possible all three are in one raag."],BREATH]);
+      ["How the songs are chosen","From this hour and this ritu. First a song whose taal is known, then one whose ras is known, then one without a beat. Where possible all three are in one raag."],BREATH,TONES]);
     return [el("h3",tr("Path of the mind")),list,sourceLine(["https://sacred-texts.com/book/thirty-minor-upanishads/15-sariraka-upanishad-of-krshna-yajurveda",BREATH_SOURCE])];
   }
   addFacts(list,[...PHASES.map(([letter,name,text],i)=>[`${letter?letter+"  ":""}${tr(name)}`,i===3?`${tr(text)} ${tr("The other ending rests on Sa, and stays in म्.")}`:tr(text)]),
     ["Om","In the Mandukya Upanishad अ is waking, उ is dream and म् is deep sleep, where all is folded in. The fourth has no measure. So म् is not yet the silence."],
     ["Nadabindu Upanishad","It tells of inner sounds, loud at first and then finer and finer, and of a silence beyond them. It names no raag, instrument or speed, and it lets the mind go back from a fine sound to a loud one."],
     ["Old, and our own","The two Upanishads are old. Setting the four phases of music beside them is our own step, planned by Vimal Goel. It is a way to listen, not a treatment."],
-    ["How the songs are chosen","From the raags of this hour and this ritu, by their prakriti, form, ras and laya. A long recording fades out when its phase has had its time."],BREATH]);
+    ["How the songs are chosen","From the raags of this hour and this ritu, by their prakriti, form, ras and laya. A long recording fades out when its phase has had its time."],BREATH,TONES]);
   return [el("h3",tr("One sitting")),list,sourceLine(["https://sacred-texts.com/hin/tmu/tmu31.htm","https://www.wisdomlib.org/hinduism/book/mandukya-upanishad-karika-bhashya",BREATH_SOURCE])];
 }
 let ending="sa";
@@ -957,15 +960,15 @@ function dressSitting(){
     !beatless(plan[2])&&"The library has no song without a beat for this hour and ritu yet, so the calmest one we have stands in the third phase."].filter(Boolean):[];
   $("sitNote").hidden=!notes.length; $("sitNote").textContent=notes.map(n=>tr(n)).join(" "); $("sitWays").setAttribute("aria-label",tr("Path"));
   for(const b of document.querySelectorAll("#sitting .chips button"))b.setAttribute("aria-pressed",b.value===ending||b.value===way);
-  for(const id of ["sitHow","sitBegin","sitOther","sitWhatLine"])$(id).hidden=!plan; $("sitWays").hidden=$("sitEnds").hidden=$("sitBreathLine").hidden=!plan; $("sitBreath").checked=breath;
+  for(const id of ["sitHow","sitBegin","sitOther","sitWhatLine"])$(id).hidden=!plan; $("sitWays").hidden=$("sitEnds").hidden=$("sitBreathLine").hidden=$("sitTonesLine").hidden=!plan; $("sitBreath").checked=breath; $("sitTones").checked=tones; $("sitTonesNote").hidden=!plan||!tones;
 }
 function openSitting(){plan=planSitting();const now=partNow();ending=now.night||now.name==="Himkara"?"silence":"sa";dressSitting();$("sitting").showModal()}
-function beginSitting(){$("sitting").close();if(!plan)return;say("");only=viewing=false;sit={songs:plan,at:-1,ending,way,breath,next:0};dressSitting();scrollTo({top:0});sitGo(0)}
+function beginSitting(){$("sitting").close();if(!plan)return;say("");only=viewing=false;sit={songs:plan,at:-1,ending,way,breath,tones,next:0};dressSitting();scrollTo({top:0});sitGo(0)}
 function sitGo(i){
   if(i>3)return endSitting();
   sit.at=i; if(i<3)return i?rest(sit.songs[i]):start(sit.songs[0]);
   // The tanpura and the silence are one sound file, so that a locked phone plays on to the end.
-  upNext=null; fading=false; wanted=true; began=Date.now(); audio.volume=1; audio.src=makeClosing(current?.sa,sit.ending,sit.breath); sound(); draw();
+  upNext=null; fading=false; wanted=true; began=Date.now(); audio.volume=1; audio.src=makeClosing(current?.sa,sit.ending,sit.breath,sit.tones); sound(); draw();
   if(sit.breath)say("Breathe in as the tanpura rises, and out as it falls. Keep it easy, and stop if it is not comfortable.");
 }
 function endSitting(){sit=null;wanted=false;fading=false;audio.volume=1;audio.pause();audio.removeAttribute("src");current=null;draw();say("The sitting is over. Play goes back to the music of the hour.")}
@@ -973,8 +976,9 @@ function leaveSitting(){if(!sit)return;const closing=sit.at===3;sit=null;if(clos
 // A song of the sitting that will not load gives its place to the next best one.
 function sitSwap(){const i=sit.at, song=forPhase(i,[...sit.songs,...(sit.failed||[])],[sit.songs[i-1]].filter(Boolean),sit.way);(sit.failed??=[]).push(sit.songs[i]);if(!song)return sitGo(i+1);sit.songs[i]=song;start(song)}
 // Four strings, all on Sa, go round and round, while the sound as a whole grows thinner.
-function makeClosing(sa,how,breathing=false){
-  const rate=16000, f=sa||138.59, gap=.95, n=Math.floor(rate*gap*4), round=new Float32Array(n), silent=how==="silence", long=silent||breathing?TANPURA_END:REST_LONG;
+const COMMON_SA=138.59, tonesApart=t=>10-5*Math.min(1,Math.max(0,(t-30)/120));
+function makeClosing(sa,how,breathing=false,tones=false){
+  const rate=16000, f=sa||COMMON_SA, gap=.95, n=Math.floor(rate*gap*4), round=new Float32Array(n), silent=how==="silence", long=silent||breathing?TANPURA_END:REST_LONG;
   [f,f,f*1.0015,f/2].forEach((pitch,string)=>{
     const from=Math.floor(string*gap*rate);
     for(let k=1;k<=22&&pitch*k<7000;k++){
@@ -987,16 +991,25 @@ function makeClosing(sa,how,breathing=false){
     }
   });
   let peak=0; for(const v of round)peak=Math.max(peak,Math.abs(v));
-  const pcm=new Int16Array(rate*long);
-  for(let i=0;i<pcm.length;i++){
+  const ways=tones?2:1, pcm=new Int16Array(rate*long*ways); let left=0, right=0;
+  for(let i=0;i<rate*long;i++){
     const t=i/rate, thin=silent?Math.exp(-Math.max(0,t-15)/45)*Math.min(1,(long-t)/20):Math.min(1,(long-t)/14)*(1-.35*t/long);
-    pcm[i]=round[i%n]/peak*32767*.32*Math.min(1,t/3)*thin*(breathing?.725-.275*Math.cos(2*Math.PI*t/10):1);
+    const tanpura=round[i%n]/peak*32767*.32*Math.min(1,t/3)*thin*(breathing?.725-.275*Math.cos(2*Math.PI*t/10):1);
+    if(!tones){pcm[i]=tanpura;continue}
+    // The tones lie an octave above Sa. Their difference goes from 10 Hz to 5 between half a minute and two and a half.
+    const apart=tonesApart(t), loud=32767*.32*.3*Math.min(1,t/8)*thin;
+    left+=2*Math.PI*(2*f-apart/2)/rate; right+=2*Math.PI*(2*f+apart/2)/rate;
+    pcm[2*i]=tanpura+loud*Math.sin(left); pcm[2*i+1]=tanpura+loud*Math.sin(right);
   }
-  const quiet=silent?new Int16Array(rate*SILENCE):new Int16Array(rate*2);
-  return URL.createObjectURL(new Blob([wavHead((pcm.length+quiet.length)*2,rate,1),pcm,quiet],{type:"audio/wav"}));
+  const quiet=new Int16Array(rate*ways*(silent?SILENCE:2));
+  return URL.createObjectURL(new Blob([wavHead((pcm.length+quiet.length)*2,rate,ways),pcm,quiet],{type:"audio/wav"}));
 }
 function drawSitting(){
-  $("sitLine").hidden=!sit; if(!sit)return;
+  $("sitLine").hidden=!sit; $("sitHz").hidden=!(sit?.at===3&&sit.tones&&audio.currentTime<TANPURA_END); if(!sit)return;
+  if(!$("sitHz").hidden){
+    const mid=2*(current?.sa||COMMON_SA), apart=tonesApart(audio.currentTime), one=n=>n.toFixed(1);
+    $("sitHz").textContent=tr("Left {left} Hz · Right {right} Hz · {n} beats a second",{left:one(mid-apart/2),right:one(mid+apart/2),n:+one(apart)});
+  }
   const [letter,name]=phaseOf(sit.at,sit.ending,sit.way), thinning=sit.at===3&&sit.ending==="silence"&&audio.currentTime<TANPURA_END;
   if(sit.at===3&&audio.currentTime>=TANPURA_END&&/^Breathe in/.test(said[0]))say(""); // the tanpura is gone
   $("sitName").textContent=[letter,thinning?tr("Tanpura, growing thinner"):tr(name)].filter(Boolean).join(sit.way==="mind"?": ":" "); $("sitRest").textContent=tr(", {n} of {all}",{n:sit.at+1,all:4});
@@ -1411,7 +1424,7 @@ hoverCard($("sitName"),$("sitCard"),$("sitLine")); hoverCard($("sitWhat"),$("sit
 let cardOpen=false; addEventListener("keydown",()=>{cardOpen=!$("sitWhatCard").hidden},true); $("sitting").oncancel=e=>{if(cardOpen)e.preventDefault()};
 $("sitOpen").onclick=openSitting; $("sitBegin").onclick=beginSitting; $("sitClose").onclick=()=>$("sitting").close(); $("sitOther").onclick=()=>{plan=planSitting();dressSitting()}; $("sitLeave").onclick=leaveSitting;
 for(const b of document.querySelectorAll("#sitEnds button"))b.onclick=()=>{ending=b.value;dressSitting()};
-$("sitBreath").onchange=()=>{breath=$("sitBreath").checked;dressSitting()};
+$("sitTones").onchange=()=>{tones=$("sitTones").checked;dressSitting()}; $("sitBreath").onchange=()=>{breath=$("sitBreath").checked;dressSitting()};
 for(const b of document.querySelectorAll("#sitWays button"))b.onclick=()=>{if(way===b.value)return;way=b.value;plan=planSitting();dressSitting()};
 hoverCard($("bhavnaName"),$("bhavnaCard"),$("bhavnaLine"));
 const showPrakriti=hoverCard($("prakritiName"),$("prakritiCard"),$("prakritiLine"));
