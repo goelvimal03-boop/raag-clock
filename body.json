@@ -1,0 +1,450 @@
+{
+ "about": "Menu 'Body' of the player. A song belongs to a part when its raag's vadi (chakras.json) is in 'vadis'. swaraLink 'text': Naradiya Shiksha 1.5.5-7 names the place for that swara. 'modern chart': the player's swara to chakra chart. Going from vadi to raag is ours in every row.",
+ "groups": [
+  {
+   "id": "gross",
+   "en": "Gross body",
+   "hi": "स्थूल शरीर"
+  },
+  {
+   "id": "antahkaran",
+   "en": "Subtle body: the inner instrument",
+   "hi": "सूक्ष्म शरीर: अन्तःकरण"
+  },
+  {
+   "id": "senses",
+   "en": "Subtle body: the five senses",
+   "hi": "सूक्ष्म शरीर: ज्ञानेन्द्रियाँ"
+  },
+  {
+   "id": "action",
+   "en": "Subtle body: the five organs of action",
+   "hi": "सूक्ष्म शरीर: कर्मेन्द्रियाँ"
+  },
+  {
+   "id": "prana",
+   "en": "Subtle body: the five pranas",
+   "hi": "सूक्ष्म शरीर: पंच प्राण"
+  }
+ ],
+ "note": {
+  "en": "The places come from old texts. Choosing songs for them by a raag's main swara is our own match. It is for listening and contemplation, and promises no cure.",
+  "hi": "स्थान पुराने ग्रन्थों से हैं। राग के वादी स्वर से रचनाएँ चुनना हमारा अपना मेल है। यह सुनने और मनन के लिए है, किसी उपचार का दावा नहीं।"
+ },
+ "verses": {
+  "naradiya": "कण्ठादुत्तिष्ठते षड्जः शिरसस्त्वृषभः स्मृतः । गान्धारस्त्वनुनासिक्य उरसो मध्यमः स्वरः ॥ उरसः शिरसः कण्ठादुत्थितः पञ्चमः स्वरः । ललाटाद्धैवतं विद्यान्निषादं सर्वसन्धिजम् ॥",
+  "shariraka": "मनःस्थानं गलान्तं बुद्धेर्वदनमहङ्कारस्य हृदयं चित्तस्य नाभिरिति ।",
+  "amritanada": "प्राण आद्यो हृदिस्थाने अपानस्तु पुनर्गुदे । समानो नाभिदेशे तु उदानः कण्ठमाश्रितः ॥ व्यानः सर्वेषु चाङ्गेषु सदा व्यावृत्य तिष्ठति ।"
+ },
+ "parts": [
+  {
+   "group": "gross",
+   "id": "head",
+   "en": "Head",
+   "hi": "शिर",
+   "vadis": [
+    "Re",
+    "Pa"
+   ],
+   "place": "head",
+   "placeSource": "Naradiya Shiksha 1.5.5-7",
+   "swaraLink": "text"
+  },
+  {
+   "group": "gross",
+   "id": "forehead",
+   "en": "Forehead",
+   "hi": "ललाट",
+   "vadis": [
+    "Dha"
+   ],
+   "place": "forehead",
+   "placeSource": "Naradiya Shiksha 1.5.5-7",
+   "swaraLink": "text"
+  },
+  {
+   "group": "gross",
+   "id": "nose",
+   "en": "Nose",
+   "hi": "नासिका",
+   "vadis": [
+    "Ga"
+   ],
+   "place": "nose",
+   "placeSource": "Naradiya Shiksha 1.5.5-7",
+   "swaraLink": "text"
+  },
+  {
+   "group": "gross",
+   "id": "mouth",
+   "en": "Palate, tongue and teeth",
+   "hi": "तालु, जिह्वा और दाँत",
+   "vadis": [
+    "Sa"
+   ],
+   "place": "mouth",
+   "placeSource": "Naradiya Shiksha 1.5.5-7",
+   "swaraLink": "text"
+  },
+  {
+   "group": "gross",
+   "id": "throat",
+   "en": "Throat",
+   "hi": "कण्ठ",
+   "vadis": [
+    "Sa",
+    "Pa"
+   ],
+   "place": "throat",
+   "placeSource": "Naradiya Shiksha 1.5.5-7",
+   "swaraLink": "text"
+  },
+  {
+   "group": "gross",
+   "id": "chest",
+   "en": "Chest and heart",
+   "hi": "उर और हृदय",
+   "vadis": [
+    "Ma",
+    "Pa"
+   ],
+   "place": "chest",
+   "placeSource": "Naradiya Shiksha 1.5.5-7",
+   "swaraLink": "text"
+  },
+  {
+   "group": "gross",
+   "id": "navel",
+   "en": "Navel and belly",
+   "hi": "नाभि और उदर",
+   "vadis": [
+    "Ga"
+   ],
+   "place": "navel, Manipura",
+   "placeSource": "The Serpent Power, p. 125",
+   "swaraLink": "modern chart"
+  },
+  {
+   "group": "gross",
+   "id": "lower-belly",
+   "en": "Lower belly",
+   "hi": "पेड़ू",
+   "vadis": [
+    "Re"
+   ],
+   "place": "above the root, Svadhisthana",
+   "placeSource": "The Serpent Power, p. 125",
+   "swaraLink": "modern chart"
+  },
+  {
+   "group": "gross",
+   "id": "spine-base",
+   "en": "Base of the spine",
+   "hi": "मेरुदण्ड का मूल",
+   "vadis": [
+    "Sa"
+   ],
+   "place": "Muladhara",
+   "placeSource": "The Serpent Power, p. 125",
+   "swaraLink": "modern chart"
+  },
+  {
+   "group": "gross",
+   "id": "bones",
+   "en": "Bones, flesh, nadis and hair",
+   "hi": "अस्थि, मांस, नाड़ी और रोम",
+   "vadis": [
+    "Sa"
+   ],
+   "place": "earth, Muladhara",
+   "placeSource": "Shariraka Upanishad 1",
+   "swaraLink": "modern chart"
+  },
+  {
+   "group": "gross",
+   "id": "blood",
+   "en": "Blood and the body's fluids",
+   "hi": "रक्त और शरीर के द्रव",
+   "vadis": [
+    "Re"
+   ],
+   "place": "water, Svadhisthana",
+   "placeSource": "Shariraka Upanishad 1",
+   "swaraLink": "modern chart"
+  },
+  {
+   "group": "gross",
+   "id": "hunger",
+   "en": "Hunger and thirst",
+   "hi": "भूख और प्यास",
+   "vadis": [
+    "Ga"
+   ],
+   "place": "fire, Manipura",
+   "placeSource": "Shariraka Upanishad 1",
+   "swaraLink": "modern chart"
+  },
+  {
+   "group": "gross",
+   "id": "movement",
+   "en": "Movement",
+   "hi": "गति",
+   "vadis": [
+    "Ma"
+   ],
+   "place": "air, Anahata",
+   "placeSource": "Shariraka Upanishad 1",
+   "swaraLink": "modern chart"
+  },
+  {
+   "group": "gross",
+   "id": "joints",
+   "en": "All the joints",
+   "hi": "सर्वसन्धि",
+   "vadis": [
+    "Ni"
+   ],
+   "place": "all the joints",
+   "placeSource": "Naradiya Shiksha 1.5.5-7",
+   "swaraLink": "text"
+  },
+  {
+   "group": "antahkaran",
+   "id": "mun",
+   "en": "Mun",
+   "hi": "मन",
+   "vadis": [
+    "Sa",
+    "Pa"
+   ],
+   "place": "end of the throat",
+   "placeSource": "Shariraka Upanishad 1",
+   "swaraLink": "text"
+  },
+  {
+   "group": "antahkaran",
+   "id": "buddhi",
+   "en": "Buddhi",
+   "hi": "बुद्धि",
+   "vadis": [
+    "Dha"
+   ],
+   "place": "face; here the forehead",
+   "placeSource": "Shariraka Upanishad 1",
+   "swaraLink": "text"
+  },
+  {
+   "group": "antahkaran",
+   "id": "ahankaar",
+   "en": "Ahankaar",
+   "hi": "अहंकार",
+   "vadis": [
+    "Ma",
+    "Pa"
+   ],
+   "place": "heart",
+   "placeSource": "Shariraka Upanishad 1",
+   "swaraLink": "text"
+  },
+  {
+   "group": "antahkaran",
+   "id": "chitta",
+   "en": "Chitta",
+   "hi": "चित्त",
+   "vadis": [
+    "Ga"
+   ],
+   "place": "navel",
+   "placeSource": "Shariraka Upanishad 1",
+   "swaraLink": "modern chart"
+  },
+  {
+   "group": "senses",
+   "id": "hearing",
+   "en": "Hearing (ears)",
+   "hi": "श्रोत्र",
+   "vadis": [
+    "Pa"
+   ],
+   "place": "space, Vishuddha",
+   "placeSource": "The Serpent Power, p. 125",
+   "swaraLink": "modern chart"
+  },
+  {
+   "group": "senses",
+   "id": "touch",
+   "en": "Touch (skin)",
+   "hi": "त्वक्",
+   "vadis": [
+    "Ma"
+   ],
+   "place": "air, Anahata",
+   "placeSource": "The Serpent Power, p. 125",
+   "swaraLink": "modern chart"
+  },
+  {
+   "group": "senses",
+   "id": "sight",
+   "en": "Sight (eyes)",
+   "hi": "चक्षु",
+   "vadis": [
+    "Ga"
+   ],
+   "place": "fire, Manipura",
+   "placeSource": "The Serpent Power, p. 125",
+   "swaraLink": "modern chart"
+  },
+  {
+   "group": "senses",
+   "id": "taste",
+   "en": "Taste (tongue)",
+   "hi": "रसना",
+   "vadis": [
+    "Re"
+   ],
+   "place": "water, Svadhisthana",
+   "placeSource": "The Serpent Power, p. 125",
+   "swaraLink": "modern chart"
+  },
+  {
+   "group": "senses",
+   "id": "smell",
+   "en": "Smell (nose)",
+   "hi": "घ्राण",
+   "vadis": [
+    "Sa"
+   ],
+   "place": "earth, Muladhara",
+   "placeSource": "The Serpent Power, p. 125",
+   "swaraLink": "modern chart"
+  },
+  {
+   "group": "action",
+   "id": "speech",
+   "en": "Speech",
+   "hi": "वाक्",
+   "vadis": [
+    "Pa"
+   ],
+   "place": "space, Vishuddha",
+   "placeSource": "The Serpent Power, p. 125",
+   "swaraLink": "modern chart"
+  },
+  {
+   "group": "action",
+   "id": "hands",
+   "en": "Hands",
+   "hi": "पाणि",
+   "vadis": [
+    "Re"
+   ],
+   "place": "water, Svadhisthana",
+   "placeSource": "The Serpent Power, p. 125",
+   "swaraLink": "modern chart"
+  },
+  {
+   "group": "action",
+   "id": "feet",
+   "en": "Feet",
+   "hi": "पाद",
+   "vadis": [
+    "Sa"
+   ],
+   "place": "earth, Muladhara",
+   "placeSource": "The Serpent Power, p. 125",
+   "swaraLink": "modern chart"
+  },
+  {
+   "group": "action",
+   "id": "excretion",
+   "en": "Organ of excretion",
+   "hi": "पायु",
+   "vadis": [
+    "Ga"
+   ],
+   "place": "fire, Manipura",
+   "placeSource": "The Serpent Power, p. 125",
+   "swaraLink": "modern chart"
+  },
+  {
+   "group": "action",
+   "id": "generation",
+   "en": "Organ of generation",
+   "hi": "उपस्थ",
+   "vadis": [
+    "Ma"
+   ],
+   "place": "air, Anahata",
+   "placeSource": "The Serpent Power, p. 125",
+   "swaraLink": "modern chart"
+  },
+  {
+   "group": "prana",
+   "id": "prana",
+   "en": "Prana",
+   "hi": "प्राण",
+   "vadis": [
+    "Ma",
+    "Pa"
+   ],
+   "place": "heart",
+   "placeSource": "Amritanada Upanishad 35-36",
+   "swaraLink": "text"
+  },
+  {
+   "group": "prana",
+   "id": "apana",
+   "en": "Apana",
+   "hi": "अपान",
+   "vadis": [
+    "Sa"
+   ],
+   "place": "seat; here Muladhara",
+   "placeSource": "Amritanada Upanishad 35-36",
+   "swaraLink": "modern chart"
+  },
+  {
+   "group": "prana",
+   "id": "samana",
+   "en": "Samana",
+   "hi": "समान",
+   "vadis": [
+    "Ga"
+   ],
+   "place": "navel",
+   "placeSource": "Amritanada Upanishad 35-36",
+   "swaraLink": "modern chart"
+  },
+  {
+   "group": "prana",
+   "id": "udana",
+   "en": "Udana",
+   "hi": "उदान",
+   "vadis": [
+    "Sa",
+    "Pa"
+   ],
+   "place": "throat",
+   "placeSource": "Amritanada Upanishad 35-36",
+   "swaraLink": "text"
+  },
+  {
+   "group": "prana",
+   "id": "vyana",
+   "en": "Vyana",
+   "hi": "व्यान",
+   "vadis": [
+    "Sa",
+    "Re",
+    "Ga",
+    "Ma",
+    "Pa",
+    "Dha",
+    "Ni"
+   ],
+   "place": "all the limbs",
+   "placeSource": "Amritanada Upanishad 35-36",
+   "swaraLink": "text"
+  }
+ ]
+}

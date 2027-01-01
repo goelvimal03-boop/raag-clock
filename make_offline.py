@@ -34,7 +34,7 @@ for lang in ("en", "hi"):
         print(f"No bhavna-{lang}.mp3 found: the page will not speak the words about bhavna.")
 data["/*BHAVNA*/{}"] = json.dumps(spoken)
 data["/*INTRO*/{}"] = json.dumps(intro, ensure_ascii=False)
-for mark, name in (("/*RAAGS*/{}", "raags.json"), ("/*FREQUENCIES*/[]", "frequencies.json"), ("/*CHAKRAS*/{}", "chakras.json"), ("/*RASAS*/{}", "rasas.json"), ("/*TAALS*/{}", "taals.json"), ("/*MAKING*/{}", "making.json"), ("/*HINDI*/{}", "hindi.json"), ("/*RITUS*/{}", "ritus.json"), ("/*ARTISTS*/{}", "artists.json")):
+for mark, name in (("/*RAAGS*/{}", "raags.json"), ("/*FREQUENCIES*/[]", "frequencies.json"), ("/*CHAKRAS*/{}", "chakras.json"), ("/*RASAS*/{}", "rasas.json"), ("/*TAALS*/{}", "taals.json"), ("/*MAKING*/{}", "making.json"), ("/*HINDI*/{}", "hindi.json"), ("/*RITUS*/{}", "ritus.json"), ("/*ARTISTS*/{}", "artists.json"), ("/*BODY*/{}", "body.json")):
     data[mark] = (here / name).read_text().strip()
 for mark, text in data.items():
     assert page.count(mark) == 1, mark

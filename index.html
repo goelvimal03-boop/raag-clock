@@ -82,6 +82,8 @@ select,input{width:100%;min-height:44px;font:16px Mukta,system-ui,sans-serif;pad
 .choices label{display:flex;gap:10px;align-items:center;min-height:44px;padding:4px 10px;font-weight:400;font-size:16px;cursor:pointer}
 .choices label:hover{background:color-mix(in srgb,var(--ink) 12%,var(--bg))}.choices label:has(:disabled){opacity:.6;cursor:default}
 .choices input{flex:none;width:22px;height:22px;min-height:0;margin:0;accent-color:var(--accent);cursor:inherit}
+.told{padding:12px 14px;background:var(--ink);color:var(--bg);font-weight:400;font-size:15px}.told h3{font:400 21px/1.15 "Rozha One",Georgia,serif;margin-bottom:6px}.told .fine{margin-top:8px}
+.told.beside{position:absolute;z-index:7;top:calc(100% + 4px);width:308px;border-radius:12px;box-shadow:0 8px 30px #0006}
 .choices :focus-visible{outline-offset:-2px}
 #msg:not(:empty){padding:10px 12px;border:2px solid var(--ink);border-radius:8px;font-weight:600}
 input[type=range]{appearance:none;-webkit-appearance:none;min-height:0;height:44px;padding:0;border:0;border-radius:0;background:none;cursor:pointer;touch-action:pan-y}
@@ -300,6 +302,7 @@ tbody tr.listed{cursor:default}
     <div class="field"><span data-t>Laya (speed)</span><div class="menu" id="laya"></div></div>
     <div class="field"><span data-t>Mood</span><div class="menu" id="mood"></div></div>
     <div class="field"><span data-t>Chakra</span><div class="menu" id="chakra"></div></div>
+    <div class="field"><span data-t>Body (gross and subtle)</span><div class="menu" id="body"></div></div>
     <div class="field"><span data-t>Kind</span><div class="menu" id="kind"></div></div>
     <div class="field"><span data-t>National or international</span><div class="menu" id="origin"></div></div>
     <div class="field"><span data-t>Length</span><div class="menu" id="length"></div></div>
@@ -525,10 +528,10 @@ const suits=(t,slot)=>t.slot===slot||(inSeason(t)&&/\b(Basant|Bahar|Malhar|Megh)
 const PLACES=[["28.61,77.21","New Delhi"],["19.08,72.88","Mumbai"],["22.57,88.36","Kolkata"],["13.08,80.27","Chennai"],["12.97,77.59","Bengaluru"],
               ["17.39,78.49","Hyderabad"],["23.02,72.57","Ahmedabad"],["18.52,73.86","Pune"],["26.91,75.79","Jaipur"],["26.85,80.95","Lucknow"],["25.32,82.97","Varanasi"],["23.26,77.41","Bhopal"]];
 const partsOf=slot=>PARTS.filter(p=>p.slot===slot&&!p.night).map(p=>p.name);
-const FILTERS=["time","season","raag","ras","prakriti","taal","laya","mood","chakra","kind","origin","length","added","artist"], PICKS=[...FILTERS,"slots","moon","chant","tanpura","depth","place"];
+const FILTERS=["time","season","raag","ras","prakriti","taal","laya","mood","chakra","body","kind","origin","length","added","artist"], PICKS=[...FILTERS,"slots","moon","chant","tanpura","depth","place"];
 
 const SONGS=/*SONGS*/[];
-let raags=/*RAAGS*/{}, frequencies=/*FREQUENCIES*/[], chakraMap=/*CHAKRAS*/{}, rasMap=/*RASAS*/{}, taalMap=/*TAALS*/{}, rituMap=/*RITUS*/{}, artists=/*ARTISTS*/{}, intro=/*INTRO*/{}, making=/*MAKING*/{}, bhavnaVoice=/*BHAVNA*/{}; // definitions, the frequency library, raags matched to chakras and to ras, the taals, the welcome, and the time spent making the site
+let raags=/*RAAGS*/{}, frequencies=/*FREQUENCIES*/[], chakraMap=/*CHAKRAS*/{}, rasMap=/*RASAS*/{}, taalMap=/*TAALS*/{}, rituMap=/*RITUS*/{}, artists=/*ARTISTS*/{}, bodyMap=/*BODY*/{}, intro=/*INTRO*/{}, making=/*MAKING*/{}, bhavnaVoice=/*BHAVNA*/{}; // definitions, the frequency library, raags matched to chakras and to ras, the taals, the welcome, and the time spent making the site
 let tracks=[], current=null, wanted=false, bag=[], fails=0, part=PARTS[0], chanting=false, lastCheck=Date.now(), fading=false, began=0;
 let saved={}; try{saved=JSON.parse(localStorage.getItem("raagclock")||"{}")}catch{}
 
@@ -552,12 +555,35 @@ const SELF=["time","season"], rows={}, byMoment={}, anyText={}, present=k=>k==="
 const ticked=k=>!chosen[k]&&SELF.includes(k)?[present(k)]:chosen[k]==="all"?rows[k].map(r=>r[0]).filter(v=>v!=="Frequency"):hands(k);
 const rowText=(k,v)=>rows[k].find(r=>r[0]===v)?.[1]||tr(v);
 let menuOpen="";
+// Some rows have a note: it stands beside the menu while the cursor or the keyboard is on the row. Where there is no room
+// beside, as on a phone, it opens under the row that was tapped.
+const NOTES={body:bodyNote}; let told="", telling;
+function bodyNote(id){
+  const p=bodyPart(id), list=el("dl"), fine=el("p",own(bodyMap.note)); fine.className="fine"; if(!p)return [];
+  addFacts(list,[["Place",capital(tr(p.place))],["Where the place is named",p.placeSource],["Main note of the raags",p.vadis.map(v=>tr(v)).join(", ")],
+    ["How the note is joined to it",p.vadis.length===7?"This part is in all the limbs, so it takes all seven notes. That step is ours.":p.swaraLink==="text"?"The Naradiya Shiksha names this place for the note.":"By a modern chart of notes and chakras, not by an old text."]]);
+  return [el("h3",own(p)),list,fine];
+}
+function tell(v){
+  clearTimeout(telling); told=v; $(menuOpen||"body").querySelector(".told")?.remove(); if(!v||!menuOpen||!NOTES[menuOpen])return;
+  const menu=$(menuOpen), box=menu.children[1], input=[...box.querySelectorAll("input")].find(i=>i.value===v); if(!input)return;
+  const note=el("aside","",...NOTES[menuOpen](v)), at=box.getBoundingClientRect(), right=innerWidth-at.right>=316; note.className="told"; note.id="toldNote";
+  for(const i of box.querySelectorAll("[aria-describedby]"))i.removeAttribute("aria-describedby"); input.setAttribute("aria-describedby","toldNote");
+  if(!right&&at.left<316){const row=input.parentNode, top=row.offsetTop-box.children[0].offsetHeight; row.after(note); if(note.offsetTop+note.offsetHeight>box.scrollTop+box.clientHeight)box.scrollTop=Math.min(top,note.offsetTop+note.offsetHeight-box.clientHeight); return}
+  note.classList.add("beside"); note.style[right?"left":"right"]=(right?at.right-menu.getBoundingClientRect().left:menu.getBoundingClientRect().right-at.left)+"px"; menu.append(note);
+}
 function fillMenu(k,choices,any,moment=""){
   rows[k]=choices; anyText[k]=any; byMoment[k]=moment;
   if(tracks.length&&picked(k)){const left=hands(k).filter(v=>choices.some(c=>c[0]===v));if(left.length<hands(k).length)chosen[k]=left.length?left:""}
   const [face]=$(k).children, on=hands(k), more=el("b",on.length>1?`+${on.length-1}`:"");
   face.replaceChildren(el("span",on.length?rowText(k,on[0]):!chosen[k]&&moment?moment:any),more);
   if(menuOpen===k)drawMenu(k);
+}
+function tellOn(row,input){
+  const v=input.value;
+  row.onpointermove=e=>{if(e.pointerType==="mouse"&&told!==v&&row.dataset.wait!=="1"){row.dataset.wait=1;clearTimeout(telling);telling=setTimeout(()=>{row.dataset.wait="";tell(v)},150)}};
+  row.onpointerleave=()=>{if(row.dataset.wait==="1"){row.dataset.wait="";clearTimeout(telling)}};
+  row.onclick=()=>{if(told!==v)tell(v)}; input.onfocus=()=>{if(told!==v&&input.matches(":focus-visible"))tell(v)};
 }
 function drawMenu(k){
   let box=$(k).children[1]; const fresh=!box, at=box?.scrollTop||0, focus=box?.contains(document.activeElement)?document.activeElement.value:null;
@@ -566,7 +592,7 @@ function drawMenu(k){
   const button=(text,name,act)=>{const b=el("button",text);b.type="button";b.value=name;b.onclick=act;return b}, on=ticked(k), n=pool().songs.length;
   const count=el("p",tr(frequencyChosen()?n===1?"1 sound":"{n} sounds":n===1?"1 song":"{n} songs",{n})); count.setAttribute("role","status");
   const head=el("div","",button(tr("All"),"=all",()=>choose(k,"all")),button(tr("Clear"),"=clear",()=>choose(k,SELF.includes(k)?"":"any")),button(tr("Done"),"=done",()=>closeMenu(true)),count), parts=[head];
-  const row=(v,text,checked,off,act)=>{const i=el("input"), l=el("label","",i,el("span",text));i.type="checkbox";i.value=v;i.checked=checked;i.disabled=off;i.onchange=()=>act(i.checked);return l};
+  const row=(v,text,checked,off,act)=>{const i=el("input"), l=el("label","",i,el("span",text));i.type="checkbox";i.value=v;i.checked=checked;i.disabled=off;i.onchange=()=>act(i.checked);if(NOTES[k])tellOn(l,i);return l};
   if(byMoment[k]&&!SELF.includes(k))parts.push(row("=now",byMoment[k],!chosen[k],false,yes=>choose(k,yes?"":"any")));
   let heading; for(const [v,text,n,group] of rows[k]){
     if(group&&group!==heading)parts.push(el("p",group)); heading=group;
@@ -577,6 +603,7 @@ function drawMenu(k){
   if(fresh)box.classList.toggle("left",box.getBoundingClientRect().right>innerWidth-8);
   if(fresh)box.scrollIntoView({block:"nearest"});
   if(focus!==null)[...box.querySelectorAll("button,input")].find(e=>e.value===focus)?.focus({preventScroll:true});
+  if(NOTES[k])tell(told);
 }
 // One tick more or less. The last tick taken away gives the hour and the ritu back to the clock, and in the other menus lets
 // everything in. The frequency sounds repeat without end, so they do not mix with songs.
@@ -587,12 +614,13 @@ function flip(k,v){
 }
 function choose(k,what){chosen[k]=what;chose(k)}
 function closeMenu(focus){
-  const k=menuOpen; if(!k)return; menuOpen=""; const [face,box]=$(k).children; box?.remove(); face.setAttribute("aria-expanded",false); if(focus)face.focus();
+  const k=menuOpen; if(!k)return; if(told)tell(""); menuOpen=""; const [face,box]=$(k).children; box?.remove(); face.setAttribute("aria-expanded",false); if(focus)face.focus();
 }
 for(const k of FILTERS){
   const face=document.createElement("button"); face.type="button"; face.setAttribute("aria-expanded",false); $(k).append(face);
   const label=$(k).parentNode.firstElementChild; label.id=k+"Label"; face.id=k+"Face"; face.setAttribute("aria-labelledby",`${k}Label ${k}Face`);
   face.onclick=()=>{const again=menuOpen===k;closeMenu();if(again)return;menuOpen=k;face.setAttribute("aria-expanded",true);drawMenu(k)};
+  $(k).addEventListener("pointerleave",e=>{if(e.pointerType==="mouse"&&menuOpen===k&&told)telling=setTimeout(()=>{if(menuOpen===k)tell("")},300)});
   // Arrows move between the choices, and a letter jumps to the next choice that begins with it.
   $(k).onkeydown=e=>{
     if(e.key==="Escape"&&menuOpen){e.stopPropagation();return closeMenu(true)}
@@ -625,18 +653,21 @@ const FACETS={
   }},
   // Matched by the raag's main note. The crown stays in the list, empty, because no raag here has its note.
   chakra:{any:"Any chakra",test:has("chakra"),choices:()=>(chakraMap.chakras||[]).map(c=>[c.name,chakraText(c)])},
+  // The parts of the gross and the subtle body, by the raag's main note, from body.json. It never narrows the music by itself.
+  body:{first:"Any part of the body",test:(t,v)=>!!bodyPart(v)?.vadis.includes(t.vadi),choices:()=>(bodyMap.parts||[]).map(p=>[p.id,own(p),own(bodyMap.groups.find(g=>g.id===p.group))])},
   kind:{any:"All raag music",test:has("kind"),choices:()=>[...[...new Set(["Sargam","Instrumental","Nirgun",...tracks.flatMap(t=>t.kind)])].filter(v=>v!=="Frequency").sort().map(v=>[v,tr(v)]),["Frequency",tr("Frequency"),tr("Plays on its own")]]},
   origin:{first:"Both",test:has("region"),choices:()=>["National","International"].map(v=>[v,tr(v)])},
   length:{first:"Any length",test:(t,v)=>t.minutes>0&&LENGTHS[v][1](t.minutes),choices:()=>Object.entries(LENGTHS).map(([k,v])=>[k,tr(v[0])])},
   added:{first:"Any day",test:(t,v)=>!!t.added&&Date.now()-new Date(t.added+"T00:00")<v*DAY,choices:()=>[["7",tr("Last 7 days")],["30",tr("Last 30 days")]]},
   artist:{first:"All artists",test:has("artists"),choices:()=>[...new Set(tracks.flatMap(t=>t.artists))].map(v=>[v,personName(v)]).sort((a,b)=>a[1].localeCompare(b[1],lang))},
 };
+const own=x=>lang==="hi"?x.hi:x.en, bodyPart=id=>bodyMap.parts?.find(p=>p.id===id);
 const named=x=>`${tr(x.name)}, ${tr(x.plain)}`, rasText=named, chakraText=named, taalText=t=>`${tr(t.name)}, ${tr("{n} beats",{n:t.beats})}`;
 const rasOfMood=m=>rasMap.rasas?.find(r=>r.moods.includes(m)), rasNamed=name=>rasMap.rasas.find(r=>r.name===name);
 const plain=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 // Songs that pass every filter, leaving out the ones named in "except".
 // Frequency sounds have no raag, hour or origin. They appear only when Frequency is the chosen kind.
-const RAAG_ONLY=["time","raag","ras","prakriti","taal","laya","chakra","season","origin","added","artist"];
+const RAAG_ONLY=["time","raag","ras","prakriti","taal","laya","chakra","body","season","origin","added","artist"];
 const frequencyChosen=()=>hands("kind").includes("Frequency");
 function matching(...except){
   const words=plain($("search").value).split(/\s+/).filter(Boolean);
@@ -1554,7 +1585,7 @@ function useSongs(songs){
   // A song has a "src" only if it may play here: a safe link, cleared rights on the public site, and a format this browser knows.
   const src=t=>safe.test(t.audio||"")&&(!SITE.clearedOnly||t.clearance==="cleared")&&(ogg||!/\.(ogg|opus)$/.test(t.audio))?t.audio:"";
   tracks=[
-    ...listed.map(t=>({...t,id:t.id||t.audio,src:src(t),slot:t.raag?+t.slot:NaN,part:t.raag?partsOf(+t.slot):[],chakra:chakraMap.raags?.[t.raag]?.chakra,marked:t.ras,ras:[],prakriti:[rasMap.raags?.[t.raag]?.prakriti?.is||"unknown"],mood:moods(t.mood),
+    ...listed.map(t=>({...t,id:t.id||t.audio,src:src(t),slot:t.raag?+t.slot:NaN,part:t.raag?partsOf(+t.slot):[],chakra:chakraMap.raags?.[t.raag]?.chakra,vadi:chakraMap.raags?.[t.raag]?.vadi,marked:t.ras,ras:[],prakriti:[rasMap.raags?.[t.raag]?.prakriti?.is||"unknown"],mood:moods(t.mood),
         taals:noTaal(t)?["none"]:t.taal||["unknown"],layas:noTaal(t)?["none"]:t.tempo?.split(", ")||["unknown"],artists:names(t.artist),kind:[t.type,t.type==="Vedic chant"&&"Devotional",t.sargam&&"Sargam",t.nirgun&&"Nirgun"].filter(Boolean), region:t.region||"National"})),
     ...frequencies.map(t=>({...t,id:t.title,mood:moods(t.mood),kind:["Frequency"],part:[],artists:[],ras:[],prakriti:[],taals:[],layas:[],minutes:10})),
   ].map(t=>t.hz?t:{...t,...giveRas(t)}).map(t=>({...t,words:wordsOf(t)}));
@@ -1570,8 +1601,8 @@ const online=location.protocol.startsWith("http");
 async function refresh(){
   try{
     const read=async name=>{const r=await fetch(name,{cache:"no-cache"});if(!r.ok)throw new Error(r.status);return r.json()};
-    const [songs,...rest]=await Promise.all(["songs.json","raags.json","frequencies.json","chakras.json","rasas.json","taals.json","intro.json","making.json","hindi.json","ritus.json","artists.json"].map(read));
-    [raags,frequencies,chakraMap,rasMap,taalMap,intro,making,hindi,rituMap,artists]=rest;
+    const [songs,...rest]=await Promise.all(["songs.json","raags.json","frequencies.json","chakras.json","rasas.json","taals.json","intro.json","making.json","hindi.json","ritus.json","artists.json","body.json"].map(read));
+    [raags,frequencies,chakraMap,rasMap,taalMap,intro,making,hindi,rituMap,artists,bodyMap]=rest;
     renew();
     useSongs(songs);
   }catch{if(!tracks.length)say("The song list did not load. Check your connection and reload the page.")}
@@ -1643,6 +1674,7 @@ const TOUR=[
   ["#laya","","Slow, medium or fast."],
   ["#mood","","Plain words for a feeling, sorted under the ras they belong to."],
   ["#chakra","","The chakra matched to a raag by its main note. This match is our own."],
+  ["#body","","Choose a part of the body, gross or subtle: the throat, the heart, mun, buddhi, a sense or a prana. Songs follow by the raag's main note, which is our own match. Rest the cursor on a part to read about it."],
   ["#kind","","Instrumental, sung, sargam, Nirgun, devotional or folk. The frequency sounds are here as well."],
   ["#origin","","Music from India, or from other countries."],
   ["#length","","Short, medium or long recordings."],
