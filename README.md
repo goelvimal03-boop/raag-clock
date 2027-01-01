@@ -1,6 +1,6 @@
-# Dhwani Yatra, The Journey of Sound
+# Dhwani ki Yatra, The Journey of Sound
 
-The name on the page is ध्वनि यात्रा in Hindi and The Journey of Sound in English. Until 30 December 2026 it was Adi Naad; the `adinaad-` keys in the browser keep that name so that listeners keep their choices.
+The name on the page is ध्वनि की यात्रा in Hindi and The Journey of Sound in English. From 30 December 2026 to 1 January 2027 the Hindi was ध्वनि यात्रा. Until 30 December 2026 it was Adi Naad; the `adinaad-` keys in the browser keep that name so that listeners keep their choices.
 
 An audio-only player that shuffles raags suited to this part of the day and moves to the next part by itself. With Shuffle off it goes down the list; with Loop on it stays with one song.
 
@@ -31,7 +31,7 @@ An audio-only player that shuffles raags suited to this part of the day and move
 - Before a listener's first song the page introduces bhavna (`#bhavna`, remembered as `adinaad-bhavna`); the same words open from the Bhavna line. The words can be heard in a computer-made voice, Kokoro-82M (Apache 2.0, voice hf_alpha), over a tanpura and a tone of 432 Hz. The two recordings are not in this repository: put `bhavna-en.mp3` and `bhavna-hi.mp3` beside `make_offline.py` to include them. Make no claim about what 432 Hz does. A change to the words needs new recordings.
 - The narration of the Complete Journey is spoken by the same voice, in parts: `journey-PART-LANG.mp3`, where PART is `open`, `om`, `omCalm`, `mind`, `mindCalm` or `close`. The `Calm` ones are for an hour that has no song without a beat. `voices.json` tells the website where the recordings are (`bhavna` and `journey`, by language); `make_offline.py` finds them by their names. A change to the words needs new recordings.
 - The tanpura between songs is made by the browser (`makeTanpura`), not recorded. It uses the next song's `sa`, in Hz, when songs.json gives it, and otherwise a neutral C sharp. Add `sa` only when it was measured or a source gives it.
-- `python3 make_offline.py "Dhwani Yatra.html"` builds the player as one file that opens without a server and plays what the website plays. Add the path of `audio-links.json` for a private test copy that plays every song. Do not publish that copy.
+- `python3 make_offline.py "Dhwani ki Yatra.html"` builds the player as one file that opens without a server and plays what the website plays. Add the path of `audio-links.json` for a private test copy that plays every song. Do not publish that copy.
 
 Optional song fields: `year` (of the recording), `form`, `taal` (list of names), `tempo`, `rights` (holder named by the source), `with` (accompanists), `clearance` (`cleared`, `doubtful` or `not allowed`), `clearanceNote`, `nonCommercial` (`true` or `false`) `sargam` (`true` when the source says the note names are sung) and `nirgun` (`true` when the source, or a reference you can cite, calls the song nirgun; keep `type` as it is). A Nirgun song whose source names no raag has `raag` "" and no `slot`: it plays only when Nirgun, its artist, all times or a search asks for it. Leave out what the source does not give.
 
@@ -53,7 +53,7 @@ The settings are in `SITE`, near the top of the script in `index.html`. To chang
 1. Check that `clearedOnly` is `true`, so that only songs marked `cleared` play. The others stay in the list with a note.
 2. For a visitor count, make a free account at goatcounter.com, turn on "Allow adding visitor counts on your website" there, and put its code in `counter`.
 3. Check the owner and email, and raise `version` with each release. It is the month and then the version within that month: 1.1 is the first of January, 1.2 the next, and 2.1 the first of February. It is shown by the name.
-4. Check the name Dhwani Yatra once more for other users.
+4. Check the name Dhwani ki Yatra once more for other users.
 5. Older versions in this repository's history still hold the audio links of uncleared songs. Starting the public site in a new repository leaves them behind.
 6. Turn on GitHub Pages: Settings, Pages, branch `main`, folder `/ (root)`, Save.
 7. If the address changes, update the links that start with `https://goelvimal03-boop.github.io` in the head of `index.html`.
