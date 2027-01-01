@@ -40,7 +40,7 @@ if not all(all(p.values()) for p in parts.values()):
     print("Some journey-*.mp3 files were not found: the page will not read that narration aloud.")
 data["/*JOURNEY*/{}"] = json.dumps(parts)
 data["/*INTRO*/{}"] = json.dumps(intro, ensure_ascii=False)
-for mark, name in (("/*RAAGS*/{}", "raags.json"), ("/*FREQUENCIES*/[]", "frequencies.json"), ("/*CHAKRAS*/{}", "chakras.json"), ("/*RASAS*/{}", "rasas.json"), ("/*TAALS*/{}", "taals.json"), ("/*MAKING*/{}", "making.json"), ("/*HINDI*/{}", "hindi.json"), ("/*RITUS*/{}", "ritus.json"), ("/*ARTISTS*/{}", "artists.json"), ("/*BODY*/{}", "body.json")):
+for mark, name in (("/*RAAGS*/{}", "raags.json"), ("/*FREQUENCIES*/[]", "frequencies.json"), ("/*CHAKRAS*/{}", "chakras.json"), ("/*RASAS*/{}", "rasas.json"), ("/*TAALS*/{}", "taals.json"), ("/*MAKING*/{}", "making.json"), ("/*HINDI*/{}", "hindi.json"), ("/*RITUS*/{}", "ritus.json"), ("/*ARTISTS*/{}", "artists.json"), ("/*BODY*/{}", "body.json"), ("/*FILTERS*/{}", "filters.json")):
     data[mark] = (here / name).read_text().strip()
 for mark, text in data.items():
     assert page.count(mark) == 1, mark

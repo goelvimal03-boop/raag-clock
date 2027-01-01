@@ -1,0 +1,217 @@
+{
+ "about": "What each filter and each of its choices means, shown when the cursor rests on it. 'basis' of a filter: source, ours or mixed. Texts on raags, ritus, taals, artists and places in the body stay in their own files. The mood words are explained in our own plain words.",
+ "now": "The juke box sets this by itself, to agree with the hour and the ritu. Tick another to choose by hand.",
+ "night": "A night watch. The seven parts of the Saam do not name it.",
+ "filters": {
+  "time": {
+   "what": "The hour a raag belongs to. By tradition the day and night have eight watches, called prahar, of about three hours each, and a raag has its own. Here the clock follows the seven parts of the Saam in the Chandogya Upanishad and two night watches. Joining the two is our own step.",
+   "basis": "mixed",
+   "sources": [
+    "https://www.sacred-texts.com/hin/sbe01/sbe01043.htm"
+   ]
+  },
+  "season": {
+   "what": "Ritu means season. The Indian year has six, of about two months each. Some raags belong to one of them, as the Malhars belong to the rains. Most may be sung all year.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ritu_(season)"
+   ]
+  },
+  "raag": {
+   "what": "Raag comes from ranj, to colour: it is what colours the mind. It is more than a scale and less than a tune. Its notes, its way up and down and the notes it rests on give each raag a face of its own.",
+   "basis": "mixed",
+   "sources": []
+  },
+  "ras": {
+   "what": "Ras means taste, or essence. It is the feeling the listener tastes, and waking it is what a raag is for. The Natyashastra names eight. Shant was added later, and Bhakti later still.",
+   "basis": "mixed",
+   "sources": [
+    "https://www.wisdomlib.org/hinduism/book/the-natyashastra/d/doc209700.html"
+   ]
+  },
+  "prakriti": {
+   "what": "Prakriti means nature, or temperament. It is the depth at which a raag holds a feeling, not the feeling itself. That is the ras.",
+   "basis": "mixed",
+   "sources": [
+    "https://sanskritdocuments.org/doc_z_misc_major_works/lakShyasangItam.html"
+   ]
+  },
+  "taal": {
+   "what": "Taal is a cycle of beats that comes round again and again. Each beat is a matra, and the first beat, sam, is where everyone meets. It is counted with claps and waves of the hand.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tala_(music)"
+   ]
+  },
+  "laya": {
+   "what": "Laya is the speed of the beat. Vilambit is slow, madhya is medium and drut is fast. One recording may pass through all three.",
+   "basis": "source",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tala_(music)"
+   ]
+  },
+  "mood": {
+   "what": "Everyday words for how the music feels. Each stands under the ras it is nearest to. The words say it simply, the ras says it in the old way. The sorting is ours.",
+   "basis": "ours",
+   "sources": []
+  },
+  "chakra": {
+   "what": "Chakra means wheel. In yoga the chakras are centres along the spine, each with its own place, element, letters and seed sound. Here a raag goes to a chakra by its main note, the vadi. That match is our own, from a modern chart.",
+   "basis": "mixed",
+   "sources": [
+    "https://archive.org/stream/x-the-serpent-power/x%20%20The%20serpent%20power_djvu.txt"
+   ]
+  },
+  "body": {
+   "what": "The part of you the music is offered to. The gross body can be seen and touched. The subtle body is mun, buddhi, ahankaar and chitta, with the senses and the pranas. Songs are matched by the raag's main note. That match is ours, and it promises no cure.",
+   "basis": "ours",
+   "sources": []
+  },
+  "kind": {
+   "what": "What sort of music it is: sung or played, classical or devotional, or the names of the notes themselves. A song can be of more than one kind.",
+   "basis": "ours",
+   "sources": []
+  },
+  "origin": {
+   "what": "Where the music comes from: National is India, and International is any other country. So far the library is almost all from India.",
+   "basis": "ours",
+   "sources": []
+  },
+  "length": {
+   "what": "How long the recording is. A long one gives the raag time to unfold. A short one shows its face at once.",
+   "basis": "ours",
+   "sources": []
+  },
+  "added": {
+   "what": "When the song joined this library, not when it was recorded. New songs come every morning.",
+   "basis": "ours",
+   "sources": []
+  },
+  "search": {
+   "what": "Looks through all we know of a song: its title, raag, artist, year, instrument and more. Write in Hindi or in English letters.",
+   "basis": "ours",
+   "sources": []
+  },
+  "artist": {
+   "what": "The one who sings or plays. The notes of a raag are the same for all, but the ras lives in how the artist shapes them.",
+   "basis": "ours",
+   "sources": []
+  }
+ },
+ "choices": {
+  "ras": {
+   "Shringar": "Love in both its states, together and apart. It rises from rati, love, the lasting feeling under it.",
+   "Hasya": "Laughter, from a smile to open delight. It rises from hasa, mirth.",
+   "Karun": "Sorrow that softens the heart into compassion. It rises from shoka, grief.",
+   "Raudra": "Fury, fierce and hot. It rises from krodha, anger.",
+   "Veer": "Courage, steady and eager. It rises from utsaha, energy and resolve.",
+   "Bhayanak": "Dread, and the shiver that comes with it. It rises from bhaya, fear.",
+   "Bibhatsa": "Turning away from what repels. It rises from jugupsa, disgust.",
+   "Adbhut": "Wonder before something one did not expect. It rises from vismaya, astonishment.",
+   "Shant": "Peace, when no feeling pulls any more. It is not among the eight of the Natyashastra. Later writers added it as the ninth.",
+   "Bhakti": "Love of the divine. It was counted as a ras later than all the others."
+  },
+  "prakriti": {
+   "Gambhir": "Deep and weighty. The raag takes its time and holds its feeling within.",
+   "Sushant": "Very calm. Nothing in it hurries.",
+   "Madhur": "Sweet. It pleases at once, neither very deep nor very playful.",
+   "Chanchal": "Restless and lively. It does not stay long on one note.",
+   "Kshudra": "Small, or light. The word is for raags of short, light songs. It does not mean lesser.",
+   "unknown": "Our sources give these raags no clear temperament."
+  },
+  "taal": {
+   "unknown": "The source does not name the taal, so we do not guess."
+  },
+  "laya": {
+   "Slow": "Vilambit means held back. The beats are far apart, with room between them for the raag to unfold.",
+   "Medium": "Madhya means middle. The beat is easy to follow, neither waiting nor running.",
+   "Fast": "Drut means quick. A performance often ends here.",
+   "unknown": "The source does not say how fast it is, so we do not guess."
+  },
+  "mood": {
+   "Sleep": "For the frequency sounds. Chosen by listeners at bedtime.",
+   "Focus": "For the frequency sounds. Chosen by listeners while they work.",
+   "Alert": "For the frequency sounds. Chosen by listeners who want to stay awake.",
+   "Uplifting": "For the frequency sounds. Said to raise the spirits.",
+   "Grounding": "For the frequency sounds. Said to bring one back to oneself.",
+   "Warm": "For the frequency sounds. Said to feel soft and close.",
+   "Romantic": "Love that is near, or hoped for.",
+   "Longing": "Missing someone who is far away.",
+   "Yearning": "Stronger than longing: a wish that will not rest.",
+   "Tender": "Gentle, as one speaks to a child.",
+   "Sweet": "Soft and pleasing, without weight.",
+   "Joyful": "Open happiness, meant to be shared.",
+   "Playful": "Teasing, quick and full of turns.",
+   "Bright": "Clear and wide awake.",
+   "Light": "Easy on the ear and the heart.",
+   "Heroic": "Bold and upright, ready to act.",
+   "Spirited": "Full of energy, moving forward.",
+   "Majestic": "Large and unhurried, like a royal court.",
+   "Calm": "At rest, with nothing left to settle.",
+   "Serene": "Calm and clear, like still water.",
+   "Meditative": "Turned to one thing, and staying there.",
+   "Deep": "It goes below the surface and remains there.",
+   "Introspective": "Looking inward, at oneself.",
+   "Relaxed": "Loosened, with no hurry.",
+   "Serious": "Thoughtful, not made for amusement.",
+   "Grave": "Heavy and solemn, slow to smile.",
+   "Devotional": "Offered to the divine.",
+   "Prayerful": "Asking or giving thanks, with folded hands.",
+   "Restless": "Unable to settle, always moving on.",
+   "Rainy": "The air of the rains: dark clouds, first drops, and a thought of the one who is away."
+  },
+  "chakra": {
+   "Muladhara": "Mool is root and adhar is support: the root that holds everything up.",
+   "Svadhisthana": "One's own seat, or dwelling.",
+   "Manipura": "The city of jewels.",
+   "Anahata": "Unstruck: the sound that arises without two things striking each other.",
+   "Vishuddha": "Purified.",
+   "Ajna": "Command.",
+   "Sahasrara": "The thousand-petalled lotus."
+  },
+  "body": {
+   "mun": "The one who wishes and doubts: shall I, shall I not?",
+   "buddhi": "The one who decides and knows.",
+   "ahankaar": "The one who says “I” and “mine”.",
+   "chitta": "The one who holds what has been seen, heard and felt.",
+   "prana": "The breath of life itself. The Prashna Upanishad (3.5) places it in the eyes and ears, and has it move through the mouth and nose.",
+   "apana": "The breath that goes down and lets go. The Prashna Upanishad (3.5) gives it the two lower openings of the body.",
+   "samana": "The breath in the middle, which shares out food evenly. Prashna Upanishad 3.5.",
+   "udana": "The breath that rises. The Prashna Upanishad (3.7) says it leads onward at death. Other texts give it speech and song.",
+   "vyana": "The breath that moves through all the nadis. Prashna Upanishad 3.6."
+  },
+  "kind": {
+   "Nirgun": "Nirgun means without qualities: nih, without, and gun, quality. It points to the One, beyond form, name, gender, mood and measure, and beyond sattva, rajas and tamas. Nirgun songs are sung to that One. You hear songs of how short life is, and of letting go. Many are by Kabir.",
+   "Classical": "Shastriya sangeet: music by the rules of raag and taal. Khayal and dhrupad are its main sung forms. You hear one raag unfolded at length, first slow and then faster.",
+   "Semi-classical": "Thumri, dadra, hori and their kin. They begin in a raag, but the words and the feeling may lead them beyond its strict rules. You hear shorter songs in which the words lead, most often words of love.",
+   "Devotional": "Songs offered to the divine, such as bhajan, stuti and kirtan. Sagun and Nirgun songs are both here. You hear simple melodies with words of praise, love or surrender.",
+   "Instrumental": "Played, not sung: sitar, sarod, flute, violin, santoor and others. No words come between you and the raag.",
+   "Vedic chant": "Verses of the Ved, here the Saam Ved, chanted as they were handed down from teacher to pupil. You hear a few notes, no drum and no raag.",
+   "Sargam": "The names of the notes are sung: Sa Re Ga Ma Pa Dha Ni. The first four give the word itself. Good for learning a raag. Most of those here are lessons, with some talking.",
+   "Frequency": "Steady tones made by this page, not recordings and not raags. Each tone's own card tells what is claimed for it and what was tested. You hear one sound that does not change."
+  },
+  "length": {
+   "short": "Enough for one song, or one glimpse of a raag.",
+   "medium": "Room for a slow part and a fast one.",
+   "long": "A full unfolding, or a whole concert."
+  }
+ },
+ "choiceSources": {
+  "ras": [
+   "https://www.wisdomlib.org/hinduism/book/the-natyashastra/d/doc209700.html"
+  ],
+  "kind": [
+   "https://en.wikipedia.org/wiki/Khyal",
+   "https://www.gktoday.in/important-classical-semi-classical-and-light-vocal-forms-in-india/"
+  ],
+  "chakra": [
+   "https://yogainternational.com/article/view/what-are-the-7-chakras/"
+  ],
+  "body": [
+   "https://www.shastras.com/upanishads-atharva-veda/prasna-upanishad/"
+  ],
+  "prakriti": [
+   "https://sanskritdocuments.org/doc_z_misc_major_works/lakShyasangItam.html"
+  ]
+ }
+}

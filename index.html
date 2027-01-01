@@ -86,6 +86,9 @@ select,input{width:100%;min-height:44px;font:16px Mukta,system-ui,sans-serif;pad
 .choices input{flex:none;width:22px;height:22px;min-height:0;margin:0;accent-color:var(--accent);cursor:inherit}
 .told{padding:12px 14px;background:var(--ink);color:var(--bg);font-weight:400;font-size:15px}.told h3{font:400 21px/1.15 "Rozha One",Georgia,serif;margin-bottom:6px}.told .fine{margin-top:8px}
 .told.beside{position:absolute;z-index:7;top:calc(100% + 4px);width:308px;border-radius:12px;box-shadow:0 8px 30px #0006}
+.hint{justify-self:start;text-decoration:underline dotted 1px;text-underline-offset:4px;cursor:help}.field,#picks label{position:relative}
+.told .source{margin-top:8px}.what{position:absolute;z-index:8;bottom:calc(100% - 20px);left:0;width:320px;border-radius:12px;box-shadow:0 8px 30px #0006}.what.left{left:auto;right:0}.told a{color:inherit}
+@media(max-width:700px){#picks>:has(>.what){grid-column:1/-1}.hint{min-height:44px;display:flex;align-items:center}.what,.what.left{position:static;width:auto;box-shadow:none;margin-bottom:4px}}
 .choices :focus-visible{outline-offset:-2px}
 #msg:not(:empty){padding:10px 12px;border:2px solid var(--ink);border-radius:8px;font-weight:600}
 input[type=range]{appearance:none;-webkit-appearance:none;min-height:0;height:44px;padding:0;border:0;border-radius:0;background:none;cursor:pointer;touch-action:pan-y}
@@ -550,7 +553,7 @@ const partsOf=slot=>PARTS.filter(p=>p.slot===slot&&!p.night).map(p=>p.name);
 const FILTERS=["time","season","raag","ras","prakriti","taal","laya","mood","chakra","body","kind","origin","length","added","artist"], PICKS=[...FILTERS,"slots","moon","chant","tanpura","depth","place"];
 
 const SONGS=/*SONGS*/[];
-let raags=/*RAAGS*/{}, frequencies=/*FREQUENCIES*/[], chakraMap=/*CHAKRAS*/{}, rasMap=/*RASAS*/{}, taalMap=/*TAALS*/{}, rituMap=/*RITUS*/{}, artists=/*ARTISTS*/{}, bodyMap=/*BODY*/{}, intro=/*INTRO*/{}, making=/*MAKING*/{}, bhavnaVoice=/*BHAVNA*/{}, journeyVoice=/*JOURNEY*/{}; // definitions, the frequency library, raags matched to chakras and to ras, the taals, the welcome, and the time spent making the site
+let raags=/*RAAGS*/{}, frequencies=/*FREQUENCIES*/[], chakraMap=/*CHAKRAS*/{}, rasMap=/*RASAS*/{}, taalMap=/*TAALS*/{}, rituMap=/*RITUS*/{}, artists=/*ARTISTS*/{}, bodyMap=/*BODY*/{}, filterMap=/*FILTERS*/{}, intro=/*INTRO*/{}, making=/*MAKING*/{}, bhavnaVoice=/*BHAVNA*/{}, journeyVoice=/*JOURNEY*/{}; // definitions, the frequency library, raags matched to chakras and to ras, the taals, the welcome, and the time spent making the site
 let tracks=[], current=null, wanted=false, bag=[], fails=0, part=PARTS[0], chanting=false, lastCheck=Date.now(), fading=false, began=0;
 let saved={}; try{saved=JSON.parse(localStorage.getItem("raagclock")||"{}")}catch{}
 
@@ -576,17 +579,46 @@ const rowText=(k,v)=>rows[k].find(r=>r[0]===v)?.[1]||tr(v);
 let menuOpen="";
 // Some rows have a note: it stands beside the menu while the cursor or the keyboard is on the row. Where there is no room
 // beside, as on a phone, it opens under the row that was tapped.
-const NOTES={body:bodyNote}; let told="", telling;
+let told="", telling;
+// The raags a choice brings, those with most songs first, so that a listener knows what will be heard.
+function heardIn(test){
+  const n=new Map(); for(const t of tracks)if(!t.hz&&t.raag&&t.raag!=="Saam Ved"&&test(t))n.set(t.raag,(n.get(t.raag)||0)+1);
+  const all=[...n].sort((a,b)=>b[1]-a[1]).map(x=>x[0]), more=all.length-10;
+  return ["Raags you will hear",all.length?each(all.slice(0,10))+(more>1?tr(" and {n} more",{n:more}):more===1?", "+tr(all[10]):""):"None yet"];
+}
+// What one choice of a menu means: a heading, a text and some facts. The texts are in filters.json, or in the file of the thing itself.
+const says=(k,v)=>filterMap.choices?.[k]?.[v];
+const NOTES={
+  time:v=>{const p=PARTS.find(p=>p.name===v);return p&&[partText(p),p.night&&filterMap.night,[["In the chant",p.role&&capital(tr(p.role))],["Who the text ties to it",p.beings],heardIn(t=>suits(t,p.slot))]]},
+  season:v=>{const x=rituMap.ritus?.[v];return x&&[named({name:v,plain:RITUS.find(q=>q[0]===v)[1]}),x.nature,[["Lunar months",x.months],["Kalidasa says",x.poem],heardIn(t=>t.season===v)]]},
+  raag:v=>{const x=raags[v];return x&&[tr(v),"",[["Texture",x.texture],["Effect on living beings, by tradition",x.tradition]]]},
+  ras:v=>[rasText(rasNamed(v)),says("ras",v),[heardIn(t=>t.ras.includes(v))]],
+  prakriti:v=>{const x=rasMap.prakritis?.find(q=>q.name===v);return [x?named(x):tr("Not known yet"),says("prakriti",v),x?[heardIn(t=>t.prakriti.includes(v))]:[]]},
+  taal:v=>{const x=taalNamed(v);return x?[taalText(x),"",[["How it is counted",taalCount(x)],["What to know",x.about]]]:[tr(v==="none"?"No taal (alap, jod or chant)":"Not known yet"),v==="none"?taalMap.labels?.none:says("taal",v)]},
+  laya:v=>[v==="none"?tr("No taal, so no laya"):v==="unknown"?tr("Not known yet"):`${tr(v)}, ${tr(taalMap.laya[v])}`,v==="none"?taalMap.labels?.none:says("laya",v)],
+  mood:v=>[tr(v),says("mood",v)],
+  chakra:v=>{const c=chakraMap.chakras.find(c=>c.name===v);return [chakraText(c),says("chakra",v),[...chakraFacts(c).filter(f=>["Place","Petals","Element","Seed sound"].includes(f[0])),heardIn(t=>t.chakra===v)]]},
+  body:bodyNote,
+  kind:v=>[tr(v),says("kind",v)],
+  length:v=>[tr(LENGTHS[v][0]),says("length",v)],
+  artist:v=>[personName(v),artists[v]?.text||"We have found no trustworthy account of this artist yet, so nothing is told here instead of guessing."],
+};
+// The note itself, or nothing where there is nothing to say.
+function noteOn(k,v){
+  if(v==="=now")return filterMap.now?[el("p",tr(filterMap.now))]:[];
+  const [title,text,facts=[],after]=NOTES[k](v)||[], list=el("dl"); if(!title)return [];
+  addFacts(list,facts); return text||list.children.length?[el("h3",title),...(text?[el("p",tr(text))]:[]),...(list.children.length?[list]:[]),...(after?[after]:[])]:[];
+}
 function bodyNote(id){
-  const p=bodyPart(id), list=el("dl"), fine=el("p",own(bodyMap.note)); fine.className="fine"; if(!p)return [];
-  addFacts(list,[["Place",capital(tr(p.place))],["Where the place is named",p.placeSource],["Main note of the raags",p.vadis.map(v=>tr(v)).join(", ")],
-    ["How the note is joined to it",p.vadis.length===7?"This part is in all the limbs, so it takes all seven notes. That step is ours.":p.swaraLink==="text"?"The Naradiya Shiksha names this place for the note.":"By a modern chart of notes and chakras, not by an old text."]]);
-  return [el("h3",own(p)),list,fine];
+  const p=bodyPart(id); if(!p)return; const fine=el("p",own(bodyMap.note)); fine.className="fine";
+  return [own(p),says("body",id),[["Place",capital(tr(p.place))],["Where the place is named",p.placeSource],["Main note of the raags",p.vadis.map(v=>tr(v)).join(", ")],
+    ["How the note is joined to it",p.vadis.length===7?"This part is in all the limbs, so it takes all seven notes. That step is ours.":p.swaraLink==="text"?"The Naradiya Shiksha names this place for the note.":"By a modern chart of notes and chakras, not by an old text."],heardIn(t=>p.vadis.includes(t.vadi))],fine];
 }
 function tell(v){
   clearTimeout(telling); told=v; $(menuOpen||"body").querySelector(".told")?.remove(); if(!v||!menuOpen||!NOTES[menuOpen])return;
   const menu=$(menuOpen), box=menu.children[1], input=[...box.querySelectorAll("input")].find(i=>i.value===v); if(!input)return;
-  const note=el("aside","",...NOTES[menuOpen](v)), at=box.getBoundingClientRect(), right=innerWidth-at.right>=316; note.className="told"; note.id="toldNote";
+  const parts=noteOn(menuOpen,v); if(!parts.length)return;
+  const note=el("aside","",...parts), at=box.getBoundingClientRect(), right=innerWidth-at.right>=316; note.className="told"; note.id="toldNote";
   for(const i of box.querySelectorAll("[aria-describedby]"))i.removeAttribute("aria-describedby"); input.setAttribute("aria-describedby","toldNote");
   if(!right&&at.left<316){const row=input.parentNode, top=row.offsetTop-box.children[0].offsetHeight; row.after(note); if(note.offsetTop+note.offsetHeight>box.scrollTop+box.clientHeight)box.scrollTop=Math.min(top,note.offsetTop+note.offsetHeight-box.clientHeight); return}
   note.classList.add("beside"); note.style[right?"left":"right"]=(right?at.right-menu.getBoundingClientRect().left:menu.getBoundingClientRect().right-at.left)+"px"; menu.append(note);
@@ -650,6 +682,33 @@ for(const k of FILTERS){
     const next=[...all.slice(at+1),...all.slice(0,at+1)]; next.find(i=>plain(i.nextSibling.textContent).startsWith(plain(e.key)))?.focus();
   };
 }
+// What a filter itself means. It stands above the name while the cursor is on the name or on the closed menu, and opens
+// under the name on a tap where there is no cursor.
+// On a narrow page the note pushes the rest down, so there only a tap on the name opens it.
+let explained="", explaining, kept=false; const narrow=matchMedia("(max-width:700px)");
+function explain(k,keep=false){
+  clearTimeout(explaining); if(explained){$(explained).parentNode.querySelector(".what")?.remove();$(explained+"Face")?.removeAttribute("aria-describedby")} explained=""; kept=false;
+  const x=k&&filterMap.filters?.[k]; if(!x||menuOpen===k)return;
+  const field=$(k).parentNode, name=field.firstElementChild, note=el("aside","",el("h3",name.textContent),el("p",tr(x.what)),...(x.sources.length?[sourceLine(x.sources)]:[]));
+  note.className="told what"; note.id="whatNote"; note.setAttribute("role","note"); name.after(note); $(k+"Face")?.setAttribute("aria-describedby","whatNote"); explained=k; kept=keep;
+  if(note.getBoundingClientRect().right>innerWidth-8)note.classList.add("left");
+}
+for(const k of [...FILTERS,"search"]){
+  const field=$(k).parentNode, name=field.firstElementChild, face=k==="search"?$(k):$(k+"Face"); name.classList.add("hint");
+  for(const e of [name,face]){
+    e.addEventListener("pointermove",x=>{if(x.pointerType==="mouse"&&explained!==k&&menuOpen!==k&&!narrow.matches){clearTimeout(explaining);explaining=setTimeout(explain,250,k)}});
+    e.addEventListener("pointerleave",()=>{if(explained!==k)clearTimeout(explaining)});
+  }
+  field.addEventListener("pointerleave",x=>{if(x.pointerType==="mouse"&&!kept){clearTimeout(explaining);if(explained===k)explaining=setTimeout(explain,250,"")}});
+  field.addEventListener("pointerenter",()=>{if(explained===k)clearTimeout(explaining)});
+  name.addEventListener("click",x=>{x.preventDefault();explained===k&&kept?explain(""):explain(k,true)});
+  face.addEventListener("focus",()=>{if(k!=="search"&&!narrow.matches&&face.matches(":focus-visible")&&menuOpen!==k)explain(k)});
+  face.addEventListener("blur",()=>{if(explained===k&&!kept)explain("")});
+  face.addEventListener("click",()=>{clearTimeout(explaining);if(explained)explain("")});
+}
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&explained)explain("")});
+// On a click, not before: closing it sooner would move the page under the finger.
+document.addEventListener("click",e=>{if(explained&&!$(explained).parentNode.contains(e.target))explain("")});
 document.addEventListener("pointerdown",e=>{if(menuOpen&&!$(menuOpen).contains(e.target))closeMenu()});
 document.addEventListener("focusin",e=>{if(menuOpen&&!$(menuOpen).contains(e.target))closeMenu()});
 // The library filters. Each says whether a song passes, and which choices it offers besides the first.
@@ -1416,24 +1475,25 @@ function drawPrakriti(){
   addFacts(list,[["What prakriti is",each([L.prakriti,L.prakritiFrom]," ")],["How we know",each([x.basis==="named"?L.prakritiNamed:L.prakritiRead,x.note].filter(Boolean)," ")]]);
   $("prakritiCard").replaceChildren(el("h3",tr("Prakriti of {raag}",{raag:raagName(t)})),list,sourceLine(x.sources));
 }
+const beatsOf=a=>tr(a.length>1?"beats {n}":"beat {n}",{n:a.join(", ").replace(/, (\d+)$/,tr(" and ")+"$1")});
+const taalCount=x=>tr("{n} beats, counted {parts}.",{n:x.beats,parts:x.division.join(" + ")})+(x.claps.length?" "+tr("Clap on {claps}, wave the hand on {waves}.",{claps:beatsOf(x.claps),waves:beatsOf(x.waves)}):"");
 // The taal of the song being played. Songs whose taal is not known have no line; the details say so.
 function drawTaal(){
   const t=current, free=!!t&&!t.hz&&noTaal(t); showTaal(false); $("taalLine").hidden=!t||!!t.hz||!(t.taal||free); if($("taalLine").hidden)return;
-  const list=el("dl"), taals=(t.taal||[]).map(taalNamed).filter(Boolean), beats=a=>tr(a.length>1?"beats {n}":"beat {n}",{n:a.join(", ").replace(/, (\d+)$/,tr(" and ")+"$1")});
+  const list=el("dl"), taals=(t.taal||[]).map(taalNamed).filter(Boolean);
   $("taalName").textContent=free?tr("none"):taalsOf(t)+(t.tempo?` · ${each(t.tempo.split(", ")).toLowerCase()}`:"");
   addFacts(list,[["What taal is",taalMap.labels.taal],["Why there is none",free&&taalMap.labels.none],
-    ...taals.map(x=>[x.name,`${tr("{n} beats, counted {parts}.",{n:x.beats,parts:x.division.join(" + ")})} ${x.claps.length?tr("Clap on {claps}, wave the hand on {waves}.",{claps:beats(x.claps),waves:beats(x.waves)})+" ":""}${tr(x.about)}`]),
+    ...taals.map(x=>[x.name,`${taalCount(x)} ${tr(x.about)}`]),
     ["Laya",t.tempo&&`${layaOf(t)}${ends()}${tr(taalMap.labels.laya)}`]]);
   $("taalCard").replaceChildren(el("h3",tr(taals.length>1?"Taals of this recording":"Taal of this recording")),list,sourceLine([...new Set([...taals.flatMap(x=>x.sources),...taalMap.sources])]));
 }
 // What Nirgun, one of the kinds, means.
 function nirgunFacts(){
   const list=el("dl"); list.style.marginTop="12px";
-  addFacts(list,[["What Nirgun is","Nirgun means without qualities: nih, without, and gun, quality. It points to the One, beyond form, name, gender, mood and measure, and beyond sattva, rajas and tamas. Nirgun songs are sung to that One."],
+  addFacts(list,[["What Nirgun is",says("kind","Nirgun")],
     ["Beside it","Sagun is the same One seen with qualities, as Krishna or Durga."],
     ["In the Upanishads","The Shvetashvatara Upanishad (6.11) calls the One nirgun. The Brihadaranyaka (2.3.6) can only say neti, neti: not this, not this."],
-    ["In sound, as we understand it","Every note has its own quality, so even a Nirgun song is Sagun as sound. It points to the silence after the last note."],["Best known poet","Kabir"],
-    ["What the songs speak of","How short life is, letting go of the world, and death as a bride leaving her father's home."],
+    ["In sound, as we understand it","Every note has its own quality, so even a Nirgun song is Sagun as sound. It points to the silence after the last note."],["What the songs speak of","How short life is, letting go of the world, and death as a bride leaving her father's home."],
     ["In this library","A song is marked Nirgun only when its source, or a book or page we can name, calls it nirgun."]]);
   return [list,sourceLine(["https://www.hinduwebsite.com/sacredscripts/Hinduism/upanishads/sveta.asp","https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc117948.html","https://www.sahapedia.org/nirgun-traditions-of-north-india","https://folkways.si.edu/prahlad-singh-tipanya-and-party/nirguni-bhajansa/india-world/music/album/smithsonian"])];
 }
@@ -1688,7 +1748,7 @@ const online=location.protocol.startsWith("http");
 async function refresh(){
   try{
     const read=async name=>{const r=await fetch(name,{cache:"no-cache"});if(!r.ok)throw new Error(r.status);return r.json()};
-    const [songs,...rest]=await Promise.all(["songs.json","raags.json","frequencies.json","chakras.json","rasas.json","taals.json","intro.json","making.json","hindi.json","ritus.json","artists.json","body.json","voices.json"].map(read));
+    const [songs,...rest]=await Promise.all(["songs.json","raags.json","frequencies.json","chakras.json","rasas.json","taals.json","intro.json","making.json","hindi.json","ritus.json","artists.json","body.json","voices.json","filters.json"].map(read));
     [raags,frequencies,chakraMap,rasMap,taalMap,intro,making,hindi,rituMap,artists,bodyMap,{bhavna:bhavnaVoice={},journey:journeyVoice={}}]=rest;
     renew();
     useSongs(songs);
@@ -1752,7 +1812,7 @@ const TOUR=[
   ["#line","The raag","The raag now playing. Its card tells where it comes from, how it is built, how it feels and what tradition says of it."],
   ["#player","Audio bar","Drag the line to move within a song. Shuffle mixes the order and Loop stays with one song. A soft tanpura plays between songs."],
   ["#settings","Settings","Your city, for the true sunrise. How the clock counts the day. The moon, the Saam Ved chant and the tanpura, on or off. And Depth, which lets songs of gambhir raags come first."],
-  ["#time","","The seven parts of the day from the Saam Ved, and two night watches. Tick as many as you like, here and in every menu below. Left alone, it follows the clock."],
+  ["#time","","The seven parts of the day from the Saam Ved, and two night watches. Tick as many as you like, here and in every menu below. Left alone, it follows the clock. Rest the cursor on the name of any menu, or on a choice in it, to read what it means. On a phone, tap."],
   ["#season","","The six ritus, each with its dates. Left alone, it follows today's ritu."],
   ["#raag","","Stay with one raag or a few, at any hour. The number is how many songs there are."],
   ["#ras","","Choose by the feeling you want to taste, such as Shant, Karun or Veer."],
