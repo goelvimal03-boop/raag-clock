@@ -33,6 +33,12 @@ for lang in ("en", "hi"):
     else:
         print(f"No bhavna-{lang}.mp3 found: the page will not speak the words about bhavna.")
 data["/*BHAVNA*/{}"] = json.dumps(spoken)
+# The narration of the Complete Journey, in the same way: journey-PART-LANG.mp3.
+parts = {lang: {part: next(("data:audio/mpeg;base64," + base64.b64encode(f.read_bytes()).decode() for f in (folder / f"journey-{part}-{lang}.mp3" for folder in folders) if f.exists()), "")
+                for part in ("open", "om", "omCalm", "mind", "mindCalm", "close")} for lang in ("en", "hi")}
+if not all(all(p.values()) for p in parts.values()):
+    print("Some journey-*.mp3 files were not found: the page will not read that narration aloud.")
+data["/*JOURNEY*/{}"] = json.dumps(parts)
 data["/*INTRO*/{}"] = json.dumps(intro, ensure_ascii=False)
 for mark, name in (("/*RAAGS*/{}", "raags.json"), ("/*FREQUENCIES*/[]", "frequencies.json"), ("/*CHAKRAS*/{}", "chakras.json"), ("/*RASAS*/{}", "rasas.json"), ("/*TAALS*/{}", "taals.json"), ("/*MAKING*/{}", "making.json"), ("/*HINDI*/{}", "hindi.json"), ("/*RITUS*/{}", "ritus.json"), ("/*ARTISTS*/{}", "artists.json"), ("/*BODY*/{}", "body.json")):
     data[mark] = (here / name).read_text().strip()

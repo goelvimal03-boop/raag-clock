@@ -37,9 +37,9 @@ p{margin:0}
 #dial path{stroke:var(--bg);stroke-width:3}#dial path[style]{stroke-width:4}
 header{display:flex;justify-content:space-between;align-items:center;gap:8px}
 .langs{flex:none;justify-self:end;display:flex;border:2px solid;border-radius:22px;overflow:hidden}
-.langs button,:is(#welcome,#bhavna,#sitting) .langs button{min-height:44px;padding:0 14px;border:0;border-radius:0;background:none;color:inherit;font:600 16px Mukta,system-ui,sans-serif;cursor:pointer}
+.langs button,:is(#welcome,#bhavna) .langs button{min-height:44px;padding:0 14px;border:0;border-radius:0;background:none;color:inherit;font:600 16px Mukta,system-ui,sans-serif;cursor:pointer}
 .langs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-:is(#welcome,#bhavna,#sitting) .langs button[aria-pressed=true]{background:var(--bg);color:var(--ink)}
+:is(#welcome,#bhavna) .langs button[aria-pressed=true]{background:var(--bg);color:var(--ink)}
 .langs :focus-visible{outline-offset:-5px}
 .langs span+span{display:none}
 h1 .term{font:inherit;text-align:start;text-decoration-thickness:2px;text-underline-offset:6px}section:has(>header){position:relative}#stages{font-weight:600;font-size:18px;margin-top:8px}
@@ -47,7 +47,7 @@ h1 .term{font:inherit;text-align:start;text-decoration-thickness:2px;text-underl
 #credit{font-size:15px;overflow-wrap:anywhere}
 #dial .from{font-weight:400;font-size:12px}
 .middle{justify-content:center}
-.quiet #library,.quiet .later,.quiet footer,.quiet #tagline,.quiet #stages,.quiet #credit,.quiet #moonBox,.quiet #tourStart,.quiet #sitOpen,.quiet #now>:not(#line,#songLine,#artistLine,#player,#msg,#card,#artistCard,#sitLine,#sitCard){display:none!important}
+.quiet #library,.quiet .later,.quiet footer,.quiet #tagline,.quiet #stages,.quiet #credit,.quiet #moonBox,.quiet #tourStart,.onJourney #library,.onJourney .later,.quiet #tabs,.quiet #now>:not(#line,#songLine,#artistLine,#player,#msg,#card,#artistCard,#sitLine,#sitCard){display:none!important}
 .quiet main{grid-template-columns:minmax(0,1fr);max-width:620px;gap:8px;padding-block:8px;min-height:calc(100svh - 24px);align-content:center}.quiet #dial{width:min(100%,40svh)}.quiet #now{text-align:center}.quiet .card{text-align:start}.quiet #mini{display:none!important}
 #clock{text-align:center;font-size:17px;font-variant-numeric:tabular-nums}
 #clock b{font-size:24px;margin-right:8px}
@@ -161,23 +161,26 @@ tbody b{display:block;padding-top:4px;line-height:1.35}
 th small{display:block;font-weight:400;font-size:13px;padding-bottom:4px}
 tbody tr.listed{cursor:default}
 .fold>summary,.close,#mini{display:none}
-:is(#welcome,#bhavna,#sitting){width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:24px;border:0;background:var(--ink);color:var(--bg);overflow:auto}
-:is(#welcome,#bhavna,#sitting)[open]{display:grid;place-items:center}
-:is(#welcome,#bhavna,#sitting)>div{width:min(100%,620px);display:grid;gap:18px}
-:is(#welcome,#bhavna,#sitting) h2{font-size:clamp(34px,9vw,52px)}
+:is(#welcome,#bhavna){width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:24px;border:0;background:var(--ink);color:var(--bg);overflow:auto}
+:is(#welcome,#bhavna)[open]{display:grid;place-items:center}
+:is(#welcome,#bhavna)>div{width:min(100%,620px);display:grid;gap:18px}
+:is(#welcome,#bhavna) h2{font-size:clamp(34px,9vw,52px)}
 #saying{margin:0;padding-left:16px;border-left:3px solid;font-size:18px}
 #saying [lang]{font-size:26px;line-height:1.35}
 #welcomeWords,#bhavnaWords{display:grid;gap:10px;font-size:19px}.hear{margin-top:12px}.hear .fine{margin:8px 0 0}#bhavnaWords{gap:20px;font-size:clamp(21px,5.4vw,27px);line-height:1.5}
 .speaking #welcomeWords p{opacity:.6}
 .speaking #welcomeWords p.now{opacity:1}
-:is(#welcome,#bhavna,#sitting) button{min-height:52px;padding:0 26px;border:2px solid var(--bg);border-radius:26px;font:600 18px Mukta,system-ui,sans-serif;cursor:pointer}
+:is(#welcome,#bhavna) button{min-height:52px;padding:0 26px;border:2px solid var(--bg);border-radius:26px;font:600 18px Mukta,system-ui,sans-serif;cursor:pointer}
 #welcomeStart,#bhavnaPlay{background:var(--bg);color:var(--ink)}
-:is(#welcome,#bhavna,#sitting) :focus-visible{outline-color:var(--bg)}
-#sitting>div{position:relative}#sitting h3{margin:6px 0 0}#sitting .row{margin-top:0}
+:is(#welcome,#bhavna) :focus-visible{outline-color:var(--bg)}
+#tabs{display:flex;gap:4px;margin-top:14px;border-bottom:2px solid var(--ink)}
+#tabs button{flex:1;min-height:46px;padding:4px 8px;border:2px solid transparent;border-bottom:0;border-radius:10px 10px 0 0;background:none;color:inherit;font:600 17px/1.2 Mukta,system-ui,sans-serif;cursor:pointer}
+#tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}#tabs :focus-visible{outline-offset:-5px}
+#journey{position:relative;display:grid;gap:16px;margin-top:20px}#sitTitle{font-size:clamp(27px,6.6vw,34px);text-wrap:balance}#journey .row{margin-top:6px}#sitWords{display:grid;gap:12px;font-size:18px}#sitBefore{margin:0;padding-left:20px}#sitChoices{display:grid;gap:8px}#sitChoices h3{margin:0}
+#sitPlan li[aria-current]{padding:8px 10px;margin:0 -10px;border-radius:10px;background:var(--ink);color:var(--bg)}
 #sitPlan{margin:0;padding:0;list-style:none;display:grid;gap:10px}#sitPlan li{display:grid;grid-template-columns:40px 1fr;column-gap:10px;align-items:start}#sitPlan li>b{grid-row:span 2;font:400 30px/1.2 "Rozha One",Georgia,serif}#sitPlan small{font-size:16px}#sitBreathLine,#sitTonesLine{display:flex;gap:10px;align-items:center;min-height:44px;font-size:17px;cursor:pointer}#sitBreath,#sitTones{flex:none;width:24px;height:24px;min-height:0;margin:0;accent-color:var(--accent)}#sitBreathLine[hidden],#sitTonesLine[hidden]{display:none}#sitPlan.mind li{grid-template-columns:112px 1fr}#sitPlan.mind li>b{font-size:23px;line-height:1.3}
-#sitting .chips button{border-color:var(--bg);font-size:17px}#sitting .chips button[aria-pressed=true],#sitBegin{background:var(--bg);color:var(--ink)}
-#sitting .term{min-height:44px;padding:4px 0;border:0;border-radius:0;font-size:17px}#sitting .card{border:2px solid var(--bg);z-index:9}
-#sitLine .small{margin-left:10px;padding:0 14px}
+#journey .chips{margin-top:0}#journey .chips button[aria-pressed=true],#sitBegin{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+#sitWhatCard{top:auto}#sitLine .small{margin-left:10px;padding:0 14px}
 /* Phones: Play first, everything else folded away, definitions as a sheet from the bottom, and Play and Next in reach of the thumb. */
 @media(max-width:700px){
   main{gap:20px;padding-top:14px}
@@ -208,7 +211,7 @@ tbody tr.listed{cursor:default}
   .card{position:fixed;top:auto!important;bottom:0;max-height:75svh;border-radius:18px 18px 0 0;padding:16px 18px calc(24px + env(safe-area-inset-bottom));box-shadow:0 0 0 100vmax #0007;z-index:9;overscroll-behavior:contain}
   .close{display:block;position:sticky;top:0;margin:0 0 -44px auto;height:44px;padding:0 18px;border:0;border-radius:22px;background:var(--bg);color:var(--ink);font:600 16px Mukta,system-ui,sans-serif}
   #welcomeWords{gap:6px;font-size:17px}
-  :is(#welcome,#bhavna,#sitting){padding:14px 20px}:is(#welcome,#bhavna,#sitting)>div{gap:12px}:lang(hi) #welcomeTitle{font-size:clamp(24px,7.4vw,34px)}
+  :is(#welcome,#bhavna){padding:14px 20px}:is(#welcome,#bhavna)>div{gap:12px}:lang(hi) #welcomeTitle{font-size:clamp(24px,7.4vw,34px)}
   footer{padding-bottom:calc(100px + env(safe-area-inset-bottom))}
   #mini:not([hidden]){display:flex;gap:10px;align-items:center;position:fixed;z-index:8;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--ink);color:var(--bg)}
   #miniTitle{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-weight:600}
@@ -226,22 +229,47 @@ tbody tr.listed{cursor:default}
     <div class="langs" role="group" aria-label="Language"><button value="en" lang="en"><span>English</span><span>EN</span></button><button value="hi" lang="hi"><span>हिन्दी</span><span>हिं</span></button></div>
   </header>
   <div id="nameCard" class="card" role="region" aria-label="The meaning of the name" aria-live="off" hidden><h3 data-t>Dhwani Yatra, the journey of sound</h3><p data-t>Sound rises out of silence, unfolds as creation, and by the bridge returns to silence. You are on this journey too.</p></div>
-  <p id="stages"><span data-t>Origin · Expansion · Bridge · Silence</span> <span id="beta" class="version">Beta 1.0</span></p>
+  <p id="stages"><span data-t>Origin · Expansion · Bridge · Silence</span> <span id="beta" class="version">Beta 1.1</span></p>
   <p id="tagline"></p>
   <p id="credit"></p>
+  <div id="tabs" role="tablist" aria-label="What to hear"><button data-t role="tab" id="tabHour" aria-controls="hourPanel" aria-selected="true">Music of the hour</button><button data-t role="tab" id="tabJourney" aria-controls="journey" aria-selected="false" tabindex="-1">Complete Journey</button></div>
+  <div id="hourPanel" role="tabpanel" aria-labelledby="tabHour">
   <div id="dial"><svg viewBox="-200 -200 400 400" aria-hidden="true"></svg><button id="play">Play</button></div>
   <p id="clock" role="timer" aria-live="off"></p>
-  <div class="row middle"><button class="small" id="quiet" aria-pressed="false"></button><button data-t class="small" id="sitOpen">One sitting</button><button data-t class="small" id="tourStart">Show me around</button></div>
+  <div class="row middle"><button class="small" id="quiet" aria-pressed="false"></button><button data-t class="small" id="tourStart">Show me around</button></div>
   <div id="moonBox"><p id="moonLine"><button id="moonName" class="term" aria-expanded="false" aria-controls="moonCard"></button><span id="moonRest"></span></p>
   <div id="moonCard" class="card" role="region" aria-label="Moon and breath" aria-live="off" hidden></div></div>
+  </div>
+  <div id="journey" role="tabpanel" aria-labelledby="tabJourney" hidden>
+    <h2 id="sitTitle"></h2>
+    <p id="sitAbout" hidden data-t>There are not yet three songs that can play here at this hour. Please try at another hour.</p>
+    <div><h3 data-t>Before you begin</h3><ul id="sitBefore"></ul></div>
+    <div id="sitWords"></div>
+    <div class="hear" id="sitHear" hidden><button class="small"></button><p class="fine" data-t>Claude's words in a computer-made voice, with a quiet tone of 432 Hz.</p></div>
+    <p data-t class="fine">The four-phase journey was planned by Vimal Goel. Om's three parts come from the Mandukya Upanishad. Joining them, or the four parts of the mind, to music is our own present-day reading. It is a way to listen, not a treatment.</p>
+    <div class="chips" id="sitWays" role="group" aria-label="Path"><button data-t value="om">Path of Om</button><button data-t value="mind">Path of the mind</button></div>
+    <ol id="sitPlan"></ol>
+    <p id="sitNote" class="fine" hidden></p>
+    <p id="sitWhatLine"><button data-t id="sitWhat" class="term" aria-expanded="false" aria-controls="sitWhatCard">What are these four phases?</button></p>
+    <div id="sitWhatCard" class="card" role="region" aria-label="Complete Journey" aria-live="off" hidden></div>
+    <div id="sitChoices">
+      <h3 data-t id="sitHow">How should it end?</h3>
+      <div class="chips" id="sitEnds" role="group" aria-labelledby="sitHow"><button data-t value="sa">Rest on Sa</button><button data-t value="silence">Fade into silence</button></div>
+      <label id="sitBreathLine"><input type="checkbox" id="sitBreath"><span data-t>Breathe with the tanpura</span></label>
+      <label id="sitTonesLine"><input type="checkbox" id="sitTones"><span data-t>Two tones under the tanpura</span></label>
+      <p id="sitTonesNote" class="fine" hidden data-t>Two soft tones, very close together, make a slow beat. Keep it low. Leave it off if you have ever had fits, and never listen while driving.</p>
+      <div class="row"><button data-t class="small" id="sitBegin">Begin</button><button data-t class="small" id="sitOther">Choose other songs</button></div>
+    </div>
+    <div class="row" id="sitLeaveLine" hidden><button data-t class="small" id="sitLeaveHere">Leave the journey</button></div>
+  </div>
 </section>
 <div id="side">
 <section id="now" aria-live="polite">
   <p id="partLine"><span id="partLead" data-t>Playing in time zone - </span><button id="partName" class="term" aria-expanded="false" aria-controls="partCard"></button><span id="slot"></span></p>
   <div id="partCard" class="card" role="region" aria-label="Part of the day" aria-live="off" hidden></div>
-  <p id="sitLine" hidden><span data-t>One sitting: </span><button id="sitName" class="term" aria-expanded="false" aria-controls="sitCard"></button><span id="sitRest"></span><button data-t class="small" id="sitLeave">Leave it</button></p>
+  <p id="sitLine" hidden><span data-t>Complete Journey: </span><button id="sitName" class="term" aria-expanded="false" aria-controls="sitCard"></button><span id="sitRest"></span><button data-t class="small" id="sitLeave">Leave it</button></p>
   <p id="sitHz" class="fine" hidden></p>
-  <div id="sitCard" class="card" role="region" aria-label="One sitting" aria-live="off" hidden></div>
+  <div id="sitCard" class="card" role="region" aria-label="Complete Journey" aria-live="off" hidden></div>
   <p id="rituLine"><span data-t>Ritu: </span><button id="rituName" class="term" aria-expanded="false" aria-controls="rituCard"></button><span id="rituDates"></span></p>
   <div id="rituCard" class="card" role="region" aria-label="Ritu (season)" aria-live="off" hidden></div>
   <p id="songLine"><b id="title"></b><span id="who"></span></p>
@@ -329,7 +357,7 @@ tbody tr.listed{cursor:default}
     <p data-t><span class="siteName">The Journey of Sound</span> plays Hindustani raags at the hour tradition gives them. Press play once. It shuffles the raags of this part of the day and moves to the next part by itself. Turn Shuffle off to hear them in the order of the list. Turn Loop on to stay with one song. The seven parts come from the Saam Ved and follow the sun.</p>
     <p data-t>A raag exists to wake a ras, a flavour of feeling. Each raag here shows its ras and where we found it, and a song shows its own where its words, form or speed tell it. You can choose music by ras too. Ras is not in the notes alone. It lives in how the artist shapes them.</p>
     <p data-t>Rest the cursor on the raag's name, or tap it, to read where it comes from, how it is built, how it feels and what it is said to do. Raag times follow tradition. They are not medical advice, and no completed test shows that a raag works better at its own hour.</p>
-    <p data-t>This is version <span class="version">Beta 1.0</span>, still being tested, so expect changes.</p>
+    <p data-t>This is version <span class="version">Beta 1.1</span>, still being tested, so expect changes.</p>
     <p><button data-t class="small" id="welcomeAgain" hidden>Play the introduction again</button></p>
   </details>
   <details><summary data-t>Credits and copyright</summary>
@@ -371,23 +399,6 @@ tbody tr.listed{cursor:default}
     <div class="row"><button data-t id="bhavnaPlay">Play</button><button data-t id="bhavnaSkip" class="small">Skip</button></div>
   </div>
 </dialog>
-<dialog id="sitting" aria-labelledby="sitTitle">
-  <div>
-    <h2 data-t id="sitTitle">One sitting</h2>
-    <p id="sitAbout"></p>
-    <div class="chips" id="sitWays" role="group" aria-label="Path"><button data-t value="om">Path of Om</button><button data-t value="mind">Path of the mind</button></div>
-    <ol id="sitPlan"></ol>
-    <p id="sitNote" class="fine" hidden></p>
-    <p id="sitWhatLine"><button data-t id="sitWhat" class="term" aria-expanded="false" aria-controls="sitWhatCard">What are these four phases?</button></p>
-    <div id="sitWhatCard" class="card" role="region" aria-label="One sitting" aria-live="off" hidden></div>
-    <h3 data-t id="sitHow">How should it end?</h3>
-    <div class="chips" id="sitEnds" role="group" aria-labelledby="sitHow"><button data-t value="sa">Rest on Sa</button><button data-t value="silence">Fade into silence</button></div>
-    <label id="sitBreathLine"><input type="checkbox" id="sitBreath"><span data-t>Breathe with the tanpura</span></label>
-    <label id="sitTonesLine"><input type="checkbox" id="sitTones"><span data-t>Two tones under the tanpura</span></label>
-    <p id="sitTonesNote" class="fine" hidden data-t>Two soft tones, very close together, make a slow beat. Keep it low. Leave it off if you have ever had fits, and never listen while driving.</p>
-    <div class="row"><button data-t id="sitBegin">Begin</button><button data-t class="small" id="sitOther">Choose other songs</button><button data-t class="small" id="sitClose">Not now</button></div>
-  </div>
-</dialog>
 <div id="tour" hidden>
   <div id="tourRing"></div>
   <svg id="tourHand" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2l15 11-7 1 4 7-3 1.5-4-7-5 5z"/></svg>
@@ -405,7 +416,7 @@ const $=id=>document.getElementById(id), audio=$("audio");
 // only in a private copy: make_offline.py does that when it is given the audio links of the other songs.
 // "version" is shown by the name; raise it with each release. "counter" is the code of a free goatcounter.com account; until it is
 // filled in, the page says that counting has not begun.
-const SITE={name:"The Journey of Sound",tagline:"Compositions by the Ritu, Time of Day and Saam Ved",owner:"Vimal Goel",email:"goelvimal03"+"@"+"gmail.com",version:"Beta 1.0",clearedOnly:true,counter:""};
+const SITE={name:"The Journey of Sound",tagline:"Compositions by the Ritu, Time of Day and Saam Ved",owner:"Vimal Goel",email:"goelvimal03"+"@"+"gmail.com",version:"Beta 1.1",clearedOnly:true,counter:""};
 // The page is written in English. hindi.json gives the Hindi for each English text; a text it does not have stays in English.
 let hindi=/*HINDI*/{}, lang="en";
 try{if(localStorage.getItem("adinaad-lang")==="hi")lang="hi"}catch{}
@@ -536,7 +547,7 @@ const partsOf=slot=>PARTS.filter(p=>p.slot===slot&&!p.night).map(p=>p.name);
 const FILTERS=["time","season","raag","ras","prakriti","taal","laya","mood","chakra","body","kind","origin","length","added","artist"], PICKS=[...FILTERS,"slots","moon","chant","tanpura","depth","place"];
 
 const SONGS=/*SONGS*/[];
-let raags=/*RAAGS*/{}, frequencies=/*FREQUENCIES*/[], chakraMap=/*CHAKRAS*/{}, rasMap=/*RASAS*/{}, taalMap=/*TAALS*/{}, rituMap=/*RITUS*/{}, artists=/*ARTISTS*/{}, bodyMap=/*BODY*/{}, intro=/*INTRO*/{}, making=/*MAKING*/{}, bhavnaVoice=/*BHAVNA*/{}; // definitions, the frequency library, raags matched to chakras and to ras, the taals, the welcome, and the time spent making the site
+let raags=/*RAAGS*/{}, frequencies=/*FREQUENCIES*/[], chakraMap=/*CHAKRAS*/{}, rasMap=/*RASAS*/{}, taalMap=/*TAALS*/{}, rituMap=/*RITUS*/{}, artists=/*ARTISTS*/{}, bodyMap=/*BODY*/{}, intro=/*INTRO*/{}, making=/*MAKING*/{}, bhavnaVoice=/*BHAVNA*/{}, journeyVoice=/*JOURNEY*/{}; // definitions, the frequency library, raags matched to chakras and to ras, the taals, the welcome, and the time spent making the site
 let tracks=[], current=null, wanted=false, bag=[], fails=0, part=PARTS[0], chanting=false, lastCheck=Date.now(), fading=false, began=0;
 let saved={}; try{saved=JSON.parse(localStorage.getItem("raagclock")||"{}")}catch{}
 
@@ -886,7 +897,7 @@ function rest(song=pickNext()){
 }
 function afterRest(){const song=upNext;upNext=null;if(sit)return start(song);start(playing().songs.some(t=>t.id===song.id)?song:pickNext())}
 
-// One sitting: four phases, a plan by Vimal Goel, in which sound grows thinner until it rests on Sa or is gone. It stands apart from the
+// The Complete Journey Session: four phases, a plan by Vimal Goel, in which sound grows thinner until it rests on Sa or is gone. It stands apart from the
 // free player and uses only raags of the present hour and ritu. The songs are chosen by what their sources say: prakriti, form,
 // ras and laya. "sit" holds the three songs, the phase, and the ending chosen. A long recording fades out when its phase has had its time.
 let sit=null, plan=null;
@@ -945,25 +956,49 @@ function sitFacts(){
     ["Nadabindu Upanishad","It tells of inner sounds, loud at first and then finer and finer, and of a silence beyond them. It names no raag, instrument or speed, and it lets the mind go back from a fine sound to a loud one."],
     ["Old, and our own","The two Upanishads are old. Setting the four phases of music beside them is our own step, planned by Vimal Goel. It is a way to listen, not a treatment."],
     ["How the songs are chosen","From the raags of this hour and this ritu, by their prakriti, form, ras and laya. A long recording fades out when its phase has had its time."],BREATH,TONES]);
-  return [el("h3",tr("One sitting")),list,sourceLine(["https://sacred-texts.com/hin/tmu/tmu31.htm","https://www.wisdomlib.org/hinduism/book/mandukya-upanishad-karika-bhashya",BREATH_SOURCE])];
+  return [el("h3",tr("Path of Om")),list,sourceLine(["https://sacred-texts.com/hin/tmu/tmu31.htm","https://www.wisdomlib.org/hinduism/book/mandukya-upanishad-karika-bhashya",BREATH_SOURCE])];
 }
-let ending="sa";
+// The words on the tab: an opening, the path chosen, and a closing.
+const BEFORE=["Sit in the middle, in front of your two speakers, or put on headphones.","Put your phone on silent, and ask not to be disturbed.","Sit or lie down in a way that is easy for you.","Keep the sound soft.","Close your eyes, and let your breath be as it is.","Don't listen while driving."];
+const NARRATION={open:"Most days, music has no end. One song follows another. This is different. It is one journey, with a beginning and an end. There is nothing to do, and nothing to achieve. The juke box has chosen three pieces from the raags of this hour and this season. They go from full to fine, and then only the tanpura is left.",
+  om:"The first step is अ. The sound is deep and full, and it gathers your ear. The second is उ. The raag opens, and its ras comes to you. The third is म्. There is no beat now, only the note, folding in.",
+  mind:"First comes taal, for ahankaar, the one in us who counts. Follow the beat, and wait for the sam. Then comes raag, for mun, the one who feels. Let its ras come. Then alap, for buddhi, the one who knows. There is no beat now, only swara after swara. Last is chitta, the one who holds. It rests with the tanpura.",
+  omCalm:"The first step is अ. The sound is deep and full, and it gathers your ear. The second is उ. The raag opens, and its ras comes to you. The third is म्, the calmest piece we have for this hour.",
+  mindCalm:"First comes taal, for ahankaar, the one in us who counts. Follow the beat, and wait for the sam. Then comes raag, for mun, the one who feels. Let its ras come. Then comes buddhi, the one who knows, with the calmest piece we have for this hour. Last is chitta, the one who holds. It rests with the tanpura.",
+  close:"At the end you choose. The tanpura can rest on Sa, the home of every raag. Or it can grow thinner and thinner, until it is gone, and silence follows. If you choose silence, don't get up at once. Stay with it. The journey was for this."};
+let ending="", dressedAt="";
+// An hour without a song that has no beat is told of differently.
+const stepsTold=()=>way+(plan&&!beatless(plan[2])?"Calm":"");
 function dressSitting(){
   $("sitWhatCard").replaceChildren(...sitFacts()); if(!sit||sit.way===way)$("sitCard").replaceChildren(...sitFacts()); $("sitPlan").className=way;
   const total=plan&&Math.round(plan.reduce((sum,t,i)=>sum+phaseMinutes(t,i),0)+(ending==="sa"?breath?TANPURA_END:REST_LONG:TANPURA_END+SILENCE)/60+.5);
-  $("sitAbout").textContent=plan?tr(way==="mind"?"Three songs of this hour, for the one who counts, the one who feels and the one who knows, and then the tanpura. About {n} minutes.":"Three songs of this hour, from full to fine, and then the tanpura. About {n} minutes.",{n:total}):tr("There are not yet three songs that can play here at this hour. Please try at another hour.");
+  $("sitTitle").textContent=plan?tr("Complete Journey Session of {n} minutes",{n:total}):tr("Complete Journey Session"); $("sitAbout").hidden=!!plan;
+  $("sitBefore").replaceChildren(...BEFORE.map(t=>el("li",tr(t))));
+  $("sitWords").replaceChildren(...["open",stepsTold(),"close"].map(k=>el("p",tr(NARRATION[k]))));
   $("sitPlan").replaceChildren(...(plan?[0,1,2,3]:[]).map(i=>{
     const [letter,name,text]=phaseOf(i,ending), t=plan[i], line=el("small",t?`${raagName(t)}, ${peopleText(t.artist)}`:tr(text)), li=el("li","",el("b",letter),el("span",tr(name)),line);
+    if(sit?.at===i)li.setAttribute("aria-current","step");
     return li;
   }));
   const notes=plan?[way==="mind"&&!plan[0].taal?.length&&"No song of this hour and ritu has its taal noted yet, so another song stands in the first phase.",
     !beatless(plan[2])&&"The library has no song without a beat for this hour and ritu yet, so the calmest one we have stands in the third phase."].filter(Boolean):[];
   $("sitNote").hidden=!notes.length; $("sitNote").textContent=notes.map(n=>tr(n)).join(" "); $("sitWays").setAttribute("aria-label",tr("Path"));
-  for(const b of document.querySelectorAll("#sitting .chips button"))b.setAttribute("aria-pressed",b.value===ending||b.value===way);
-  for(const id of ["sitHow","sitBegin","sitOther","sitWhatLine"])$(id).hidden=!plan; $("sitWays").hidden=$("sitEnds").hidden=$("sitBreathLine").hidden=$("sitTonesLine").hidden=!plan; $("sitBreath").checked=breath; $("sitTones").checked=tones; $("sitTonesNote").hidden=!plan||!tones;
+  for(const b of document.querySelectorAll("#journey .chips button"))b.setAttribute("aria-pressed",b.value===ending||b.value===way);
+  // The choices wait while a journey plays.
+  $("sitWhatLine").hidden=!plan; $("sitWays").hidden=$("sitChoices").hidden=!plan||!!sit; $("sitLeaveLine").hidden=!sit;
+  $("sitBreath").checked=breath; $("sitTones").checked=tones; $("sitTonesNote").hidden=!tones; dressHear();
 }
-function openSitting(){plan=planSitting();const now=partNow();ending=now.night||now.name==="Himkara"?"silence":"sa";dressSitting();$("sitting").showModal()}
-function beginSitting(){$("sitting").close();if(!plan)return;say("");only=viewing=false;sit={songs:plan,at:-1,ending,way,breath,tones,next:0};dressSitting();scrollTo({top:0});sitGo(0)}
+// A new plan is made when the tab opens, and again when the part of the day changes or more songs have come.
+function planNow(){
+  const now=partNow(), key=`${now.name} ${todaysRitu()} ${tracks.length}`; if(sit||key===dressedAt)return;
+  dressedAt=key; plan=planSitting(); ending=ending||(now.night||now.name==="Himkara"?"silence":"sa"); dressSitting();
+}
+function showTab(journey,focus){
+  $("hourPanel").hidden=journey; $("journey").hidden=!journey; document.body.classList.toggle("onJourney",journey);
+  for(const [id,on] of [["tabHour",!journey],["tabJourney",journey]]){$(id).setAttribute("aria-selected",on);$(id).tabIndex=on?0:-1;if(on&&focus)$(id).focus()}
+  if(journey)planNow();
+}
+function beginSitting(){if(!plan)return;say("");only=viewing=false;sit={songs:plan,at:-1,ending,way,breath,tones,next:0};sitGo(0);$("sitPlan").scrollIntoView({block:"center"})}
 function sitGo(i){
   if(i>3)return endSitting();
   sit.at=i; if(i<3)return i?rest(sit.songs[i]):start(sit.songs[0]);
@@ -971,7 +1006,7 @@ function sitGo(i){
   upNext=null; fading=false; wanted=true; began=Date.now(); audio.volume=1; audio.src=makeClosing(current?.sa,sit.ending,sit.breath,sit.tones); sound(); draw();
   if(sit.breath)say("Breathe in as the tanpura rises, and out as it falls. Keep it easy, and stop if it is not comfortable.");
 }
-function endSitting(){sit=null;wanted=false;fading=false;audio.volume=1;audio.pause();audio.removeAttribute("src");current=null;draw();say("The sitting is over. Play goes back to the music of the hour.")}
+function endSitting(){sit=null;wanted=false;fading=false;audio.volume=1;audio.pause();audio.removeAttribute("src");current=null;draw();say("The session is over. Play goes back to the music of the hour.")}
 function leaveSitting(){if(!sit)return;const closing=sit.at===3;sit=null;if(closing||upNext){upNext=null;return next()}draw()}
 // A song of the sitting that will not load gives its place to the next best one.
 function sitSwap(){const i=sit.at, song=forPhase(i,[...sit.songs,...(sit.failed||[])],[sit.songs[i-1]].filter(Boolean),sit.way);(sit.failed??=[]).push(sit.songs[i]);if(!song)return sitGo(i+1);sit.songs[i]=song;start(song)}
@@ -1004,7 +1039,9 @@ function makeClosing(sa,how,breathing=false,tones=false){
   const quiet=new Int16Array(rate*ways*(silent?SILENCE:2));
   return URL.createObjectURL(new Blob([wavHead((pcm.length+quiet.length)*2,rate,ways),pcm,quiet],{type:"audio/wav"}));
 }
+let sitStep="";
 function drawSitting(){
+  const step=sit?sit.at+sit.songs.map(t=>t.id).join():""; if(step!==sitStep){sitStep=step;dressSitting()} if(!$("journey").hidden)planNow();
   $("sitLine").hidden=!sit; $("sitHz").hidden=!(sit?.at===3&&sit.tones&&audio.currentTime<TANPURA_END); if(!sit)return;
   if(!$("sitHz").hidden){
     const mid=2*(current?.sa||COMMON_SA), apart=tonesApart(audio.currentTime), one=n=>n.toFixed(1);
@@ -1078,16 +1115,19 @@ function closeBhavna(slowly){
   hush(); $("bhavna").close(); if(slowly&&!spoken)rest(); else next(); offerTour();
 }
 // The same words spoken, only when asked for. The song waits meanwhile and goes on afterwards. Play goes straight to the song then, so that two tunings do not follow each other.
-const voice=new Audio(); let resume=false, spoken=false;
-function hush(){voice.pause();voice.removeAttribute("src");dressHear();if(resume){resume=false;if(current&&!wanted)toggle()}}
-function hear(){
+// On the tab of the Complete Journey the voice reads the narration, in three parts one after the other.
+const voice=new Audio(); let resume=false, spoken=false, toRead=[];
+const readings=box=>{const all=journeyVoice[lang]||{}, parts=box.id==="sitHear"?["open",stepsTold(),"close"].map(k=>all[k]):[bhavnaVoice[lang]];return parts.every(Boolean)?parts:[]};
+function hush(){toRead=[];voice.pause();voice.removeAttribute("src");dressHear();if(resume){resume=false;if(current&&!wanted)toggle()}}
+function read(){voice.src=toRead.shift();voice.play().catch(e=>{if(e.name!=="AbortError")hush()})}
+function hear(box){
   if(voice.getAttribute("src"))return hush();
   resume=wanted&&!$("bhavna").open; if(resume)toggle();
-  spoken=true; voice.src=bhavnaVoice[lang]; voice.play().catch(e=>{if(e.name!=="AbortError")hush()}); dressHear();
+  if(box.id!=="sitHear")spoken=true; toRead=readings(box); read(); dressHear();
 }
-function dressHear(){for(const box of document.querySelectorAll(".hear")){box.hidden=!bhavnaVoice[lang];box.firstChild.textContent=tr(voice.getAttribute("src")?"Stop the voice":"Hear these words")}}
-voice.onended=voice.onerror=()=>{if(voice.getAttribute("src"))hush()};
-for(const box of document.querySelectorAll(".hear"))box.firstChild.onclick=hear;
+function dressHear(){for(const box of document.querySelectorAll(".hear")){box.hidden=!readings(box).length||(box.id==="sitHear"&&!!sit);box.firstChild.textContent=tr(voice.getAttribute("src")?"Stop the voice":"Hear these words")}}
+voice.onended=()=>{if(toRead.length)read();else if(voice.getAttribute("src"))hush()}; voice.onerror=()=>{if(voice.getAttribute("src"))hush()};
+for(const box of document.querySelectorAll(".hear"))box.firstChild.onclick=()=>hear(box);
 $("bhavnaPlay").onclick=()=>closeBhavna(true); $("bhavnaSkip").onclick=()=>closeBhavna(false);
 $("bhavna").oncancel=e=>{e.preventDefault();closeBhavna(false)};
 function toggle(){
@@ -1420,12 +1460,11 @@ const showArtists=hoverCard({hidden:false,focus:()=>named1?.focus(),setAttribute
 const showRas=hoverCard($("rasName"),$("rasCard"),$("rasLine"));
 hoverCard($("name"),$("nameCard"),document.querySelector("header"));
 hoverCard($("sitName"),$("sitCard"),$("sitLine")); hoverCard($("sitWhat"),$("sitWhatCard"),$("sitWhatLine"));
-// Escape closes the card first, and the sitting's page only when no card is open.
-let cardOpen=false; addEventListener("keydown",()=>{cardOpen=!$("sitWhatCard").hidden},true); $("sitting").oncancel=e=>{if(cardOpen)e.preventDefault()};
-$("sitOpen").onclick=openSitting; $("sitBegin").onclick=beginSitting; $("sitClose").onclick=()=>$("sitting").close(); $("sitOther").onclick=()=>{plan=planSitting();dressSitting()}; $("sitLeave").onclick=leaveSitting;
+$("tabHour").onclick=()=>showTab(false); $("tabJourney").onclick=()=>showTab(true); $("tabs").onkeydown=e=>{if(/^(Arrow(Left|Right)|Home|End)$/.test(e.key)){e.preventDefault();showTab($("journey").hidden,true)}};
+$("sitBegin").onclick=beginSitting; $("sitOther").onclick=()=>{plan=planSitting();dressSitting()}; $("sitLeave").onclick=$("sitLeaveHere").onclick=leaveSitting;
 for(const b of document.querySelectorAll("#sitEnds button"))b.onclick=()=>{ending=b.value;dressSitting()};
 $("sitTones").onchange=()=>{tones=$("sitTones").checked;dressSitting()}; $("sitBreath").onchange=()=>{breath=$("sitBreath").checked;dressSitting()};
-for(const b of document.querySelectorAll("#sitWays button"))b.onclick=()=>{if(way===b.value)return;way=b.value;plan=planSitting();dressSitting()};
+for(const b of document.querySelectorAll("#sitWays button"))b.onclick=()=>{if(way===b.value)return;if(voice.getAttribute("src"))hush();way=b.value;plan=planSitting();dressSitting()};
 hoverCard($("bhavnaName"),$("bhavnaCard"),$("bhavnaLine"));
 const showPrakriti=hoverCard($("prakritiName"),$("prakritiCard"),$("prakritiLine"));
 const showTaal=hoverCard($("taalName"),$("taalCard"),$("taalLine"));
@@ -1644,8 +1683,8 @@ const online=location.protocol.startsWith("http");
 async function refresh(){
   try{
     const read=async name=>{const r=await fetch(name,{cache:"no-cache"});if(!r.ok)throw new Error(r.status);return r.json()};
-    const [songs,...rest]=await Promise.all(["songs.json","raags.json","frequencies.json","chakras.json","rasas.json","taals.json","intro.json","making.json","hindi.json","ritus.json","artists.json","body.json"].map(read));
-    [raags,frequencies,chakraMap,rasMap,taalMap,intro,making,hindi,rituMap,artists,bodyMap]=rest;
+    const [songs,...rest]=await Promise.all(["songs.json","raags.json","frequencies.json","chakras.json","rasas.json","taals.json","intro.json","making.json","hindi.json","ritus.json","artists.json","body.json","voices.json"].map(read));
+    [raags,frequencies,chakraMap,rasMap,taalMap,intro,making,hindi,rituMap,artists,bodyMap,{bhavna:bhavnaVoice={},journey:journeyVoice={}}]=rest;
     renew();
     useSongs(songs);
   }catch{if(!tracks.length)say("The song list did not load. Check your connection and reload the page.")}
@@ -1698,7 +1737,7 @@ const TOUR=[
   ["#dial","The clock","The ring is one whole day, from one sunrise to the next, in nine parts. The dot is the time now, and the colour of the page follows it."],
   ["#play","Play","One tap starts the music. After that it goes from song to song, and from one part of the day to the next, by itself."],
   ["#quiet","Quiet view","Hides the filters and the lists, and leaves the clock, the raag's name and the music. One more tap brings everything back."],
-  ["#sitOpen","One sitting","Three songs and then the tanpura, down to Sa or to silence. Take the path of Om, or the path of the mind through ahankaar, mun, buddhi and chitta. The player stays as it is for all other times."],
+  ["#tabJourney","Complete Journey","A session of its own: three songs and then the tanpura, down to Sa or to silence. Take the path of Om, or the path of the mind through ahankaar, mun, buddhi and chitta. The player stays as it is for all other times."],
   ["#moonLine","Moon and breath","The moon's day, the muhurat, and which breath is said to run now, Ida or Pingala. Rest the cursor on it, or tap it, to read more."],
   [".langs","Language","The whole page in Hindi or in English, with song titles and artists too."],
   ["#partLine","The hour","The part of the day whose raags are playing now. Any underlined word on this side opens a card about itself."],
