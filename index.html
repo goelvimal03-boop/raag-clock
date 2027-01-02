@@ -179,6 +179,8 @@ tbody tr.listed{cursor:default}
 :is(#welcome,#bhavna) button{min-height:52px;padding:0 26px;border:2px solid var(--bg);border-radius:26px;font:600 18px Mukta,system-ui,sans-serif;cursor:pointer}
 #welcomeStart,#bhavnaPlay{background:var(--bg);color:var(--ink)}
 :is(#welcome,#bhavna) :focus-visible{outline-color:var(--bg)}
+#tabBox{position:relative}#tabBox .told{position:absolute;z-index:8;top:calc(100% + 6px);left:0;width:min(360px,100%);border-radius:12px;box-shadow:0 8px 30px #0006}#tabBox #tabJourneyNote{left:auto;right:0}#tabBox p+p{margin-top:8px}
+@media(max-width:700px){#tabBox .told{position:static;width:auto;border-radius:0 0 12px 12px;box-shadow:none}}
 #tabs{display:flex;gap:4px;margin-top:14px;border-bottom:2px solid var(--ink)}
 #tabs button{flex:1;min-height:46px;padding:4px 8px;border:2px solid transparent;border-bottom:0;border-radius:10px 10px 0 0;background:none;color:inherit;font:600 17px/1.2 Mukta,system-ui,sans-serif;cursor:pointer}
 #tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}#tabs :focus-visible{outline-offset:-5px}
@@ -238,7 +240,11 @@ tbody tr.listed{cursor:default}
   <p id="stages"><span data-t>Origin · Expansion · Bridge · Silence</span> <span id="beta" class="version">Beta 1.2</span></p>
   <p id="tagline"></p>
   <p id="credit"></p>
+  <div id="tabBox">
   <div id="tabs" role="tablist" aria-label="What to hear"><button data-t role="tab" id="tabHour" aria-controls="hourPanel" aria-selected="true">Music of the hour</button><button data-t role="tab" id="tabJourney" aria-controls="journey" aria-selected="false" tabindex="-1">Complete Journey</button></div>
+  <aside class="told" id="tabHourNote" role="note" hidden><h3 data-t>Music of the hour</h3><p data-t>Every raag has its hour. Here the music follows the clock by itself. It finds the part of the day and the ritu, and moves on when they change.</p><p data-t>You will hear one song after another in the raags of this hour, until you stop. To choose a ras, a taal, an artist or anything else, use the menus. The music then keeps to your choice.</p></aside>
+  <aside class="told" id="tabJourneyNote" role="note" hidden><h3 data-t>Complete Journey</h3><p data-t>One sitting with a beginning and an end. It goes from full sound, step by step, towards silence.</p><p data-t>You will hear three songs of this hour, from full to fine, and then the tanpura alone. It comes to rest on Sa, or fades into silence. You can take the path of Om, or the path of the mind. It starts only when you press Begin.</p></aside>
+  </div>
   <div id="hourPanel" role="tabpanel" aria-labelledby="tabHour">
   <div id="dial"><svg viewBox="-200 -200 400 400" aria-hidden="true"></svg><button id="play">Play</button></div>
   <p id="clock" role="timer" aria-live="off"></p>
@@ -1546,6 +1552,18 @@ const showArtists=hoverCard({hidden:false,focus:()=>named1?.focus(),setAttribute
 const showRas=hoverCard($("rasName"),$("rasCard"),$("rasLine"));
 hoverCard($("name"),$("nameCard"),document.querySelector("header"));
 hoverCard($("sitName"),$("sitCard"),$("sitLine")); hoverCard($("sitWhat"),$("sitWhatCard"),$("sitWhatLine"));
+// What each tab is: while the cursor rests on it, or on a tap where there is no cursor, until the next tap.
+let tabTelling;
+const tellTab=id=>{clearTimeout(tabTelling);for(const k of ["tabHour","tabJourney"]){$(k+"Note").hidden=k!==id;k===id?$(k).setAttribute("aria-describedby",k+"Note"):$(k).removeAttribute("aria-describedby")}};
+for(const k of ["tabHour","tabJourney"]){
+  $(k).addEventListener("pointermove",e=>{if(e.pointerType==="mouse"&&$(k+"Note").hidden){clearTimeout(tabTelling);tabTelling=setTimeout(tellTab,250,k)}});
+  $(k).addEventListener("click",e=>{const open=$(k+"Note").hidden&&/touch|pen/.test(e.pointerType);tellTab(open?k:"")});
+  $(k).addEventListener("focus",()=>{if($(k).matches(":focus-visible"))tellTab(k)}); $(k).addEventListener("blur",()=>tellTab(""));
+}
+$("tabBox").addEventListener("pointerenter",()=>clearTimeout(tabTelling));
+$("tabBox").addEventListener("pointerleave",e=>{if(e.pointerType==="mouse"){clearTimeout(tabTelling);tabTelling=setTimeout(tellTab,250,"")}});
+document.addEventListener("click",e=>{if(!$("tabBox").contains(e.target))tellTab("")});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")tellTab("")});
 $("tabHour").onclick=()=>showTab(false); $("tabJourney").onclick=()=>showTab(true); $("tabs").onkeydown=e=>{if(/^(Arrow(Left|Right)|Home|End)$/.test(e.key)){e.preventDefault();showTab($("journey").hidden,true)}};
 $("sitBegin").onclick=beginSitting; $("sitOther").onclick=()=>{plan=planSitting();dressSitting()}; $("sitLeave").onclick=$("sitLeaveHere").onclick=leaveSitting;
 for(const b of document.querySelectorAll("#sitEnds button"))b.onclick=()=>{ending=b.value;dressSitting()};
