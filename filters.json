@@ -1,6 +1,14 @@
 {
  "about": "What each filter and each of its choices means, shown when the cursor rests on it. 'basis' of a filter: source, ours or mixed. Texts on raags, ritus, taals, artists and places in the body stay in their own files. The mood words are explained in our own plain words.",
  "now": "The juke box sets this by itself, to agree with the hour and the ritu. Tick another to choose by hand.",
+ "example": "Take Darbari Kanada. Its prakriti is gambhir, the moods of its songs are grave and majestic, and its ras is Shant, or Karun.",
+ "works": {
+  "prana": "breathing and swallowing",
+  "apana": "letting go, and birth",
+  "samana": "digesting food",
+  "udana": "speech and song",
+  "vyana": "movement"
+ },
  "night": "A night watch. The seven parts of the Saam do not name it.",
  "filters": {
   "time": {
@@ -23,14 +31,15 @@
    "sources": []
   },
   "ras": {
-   "what": "Ras means taste, or essence. It is the feeling the listener tastes, and waking it is what a raag is for. The Natyashastra names eight. Shant was added later, and Bhakti later still.",
+   "what": "Ras means taste, or essence. It is what the listener tastes when the feelings in the music gather into one, and waking it is what a raag is for. Mood is the passing feeling on the way, and prakriti is the temperament of the raag. The Natyashastra names eight rasas. Shant was added later, and Bhakti later still.",
    "basis": "mixed",
    "sources": [
-    "https://www.wisdomlib.org/hinduism/book/the-natyashastra/d/doc209700.html"
+    "https://www.wisdomlib.org/hinduism/book/the-natyashastra/d/doc209700.html",
+    "https://www.wisdomlib.org/hinduism/book/the-natyashastra/d/doc209702.html"
    ]
   },
   "prakriti": {
-   "what": "Prakriti means nature, or temperament. It is the depth at which a raag holds a feeling, not the feeling itself. That is the ras.",
+   "what": "Prakriti means nature, or temperament. It belongs to the raag and stays the same from song to song. It is not a feeling. It is how deeply or lightly, how calmly or restlessly, the raag holds a feeling. The feeling that comes and goes is the mood, and the one that is tasted is the ras.",
    "basis": "mixed",
    "sources": [
     "https://sanskritdocuments.org/doc_z_misc_major_works/lakShyasangItam.html"
@@ -51,12 +60,14 @@
    ]
   },
   "mood": {
-   "what": "Everyday words for how the music feels. Each stands under the ras it is nearest to. The words say it simply, the ras says it in the old way. The sorting is ours.",
-   "basis": "ours",
-   "sources": []
+   "what": "Mood is bhav, a feeling that comes and goes. It belongs to the song, so two songs in one raag can differ. In the Natyashastra many passing feelings serve one lasting feeling, and that one, when it is tasted, is the ras. Prakriti is neither of these. It is the temperament of the raag. The words here, and the ras each stands under, are our own choice.",
+   "basis": "mixed",
+   "sources": [
+    "https://www.wisdomlib.org/hinduism/book/the-natyashastra/d/doc209702.html"
+   ]
   },
   "chakra": {
-   "what": "Chakra means wheel. In yoga the chakras are centres along the spine, each with its own place, element, letters and seed sound. Here a raag goes to a chakra by its main note, the vadi. That match is our own, from a modern chart.",
+   "what": "In the Shat-Chakra-Nirupana the chakras are lotuses, padma, strung like gems on Chitrini, a nadi as fine as a spider's thread, inside Sushumna in the backbone. They are subtle centres of prana and consciousness, each with its element, letters and seed. Through the six, in their order, the yogi goes to full knowledge of Brahman. Here a raag reaches a chakra by its main note, the vadi. That match is our own, from a modern chart.",
    "basis": "mixed",
    "sources": [
     "https://archive.org/stream/x-the-serpent-power/x%20%20The%20serpent%20power_djvu.txt"
@@ -174,11 +185,11 @@
    "buddhi": "The one who decides and knows.",
    "ahankaar": "The one who says “I” and “mine”.",
    "chitta": "The one who holds what has been seen, heard and felt.",
-   "prana": "The breath of life itself. The Prashna Upanishad (3.5) places it in the eyes and ears, and has it move through the mouth and nose.",
-   "apana": "The breath that goes down and lets go. The Prashna Upanishad (3.5) gives it the two lower openings of the body.",
-   "samana": "The breath in the middle, which shares out food evenly. Prashna Upanishad 3.5.",
-   "udana": "The breath that rises. The Prashna Upanishad (3.7) says it leads onward at death. Other texts give it speech and song.",
-   "vyana": "The breath that moves through all the nadis. Prashna Upanishad 3.6."
+   "prana": "The breath of life. Its work is breathing in, swallowing, sneezing and belching. It keeps the senses, the heart and buddhi at their work.",
+   "apana": "The breath that goes down. Its work is letting go: urine, stool, semen and the monthly flow, and the birth of a child.",
+   "samana": "The breath in the middle, beside the digestive fire. Its work is to take in food, digest it, part what nourishes from what is waste, and share it evenly through the body.",
+   "udana": "The breath that rises. Its work is speech and song, effort, enthusiasm, strength and memory. At death it leads onward, says the Prashna Upanishad (3.7).",
+   "vyana": "The breath that fills the whole body through all the nadis. Its work is movement: walking, bending, stretching, opening and closing the eyes."
   },
   "kind": {
    "Nirgun": "Nirgun means without qualities: nih, without, and gun, quality. It points to the One, beyond form, name, gender, mood and measure, and beyond sattva, rajas and tamas. Nirgun songs are sung to that One. You hear songs of how short life is, and of letting go. Many are by Kabir.",
@@ -208,6 +219,7 @@
    "https://yogainternational.com/article/view/what-are-the-7-chakras/"
   ],
   "body": [
+   "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083057.html",
    "https://www.shastras.com/upanishads-atharva-veda/prasna-upanishad/"
   ],
   "prakriti": [

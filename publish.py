@@ -10,7 +10,7 @@ from pathlib import Path
 HERE=Path(__file__).resolve().parent
 OLD,NEW="https://goelvimal03-boop.github.io/raag-clock/","https://goelvimal03-boop.github.io/dhwanikiyatra/"
 SONGS=["songs.json","artists.json","raags.json","rasas.json","chakras.json","taals.json","hindi.json"]
-PAGE=["body.json","filters.json","frequencies.json","ritus.json","intro.json","making.json","manifest.webmanifest","icon.svg","icon-192.png","icon-512.png",".nojekyll"]
+PAGE=["body.json","filters.json","sources.json","frequencies.json","ritus.json","intro.json","making.json","manifest.webmanifest","icon.svg","icon-192.png","icon-512.png",".nojekyll"]
 
 site=Path(sys.argv[1]).resolve()
 if site==HERE or not (site/".git").exists():sys.exit("Give the folder of the website's repository.")

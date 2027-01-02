@@ -1,0 +1,274 @@
+{
+ "intro": "What this site tells you comes from these. Where a match is our own, or from Vimal Goel, the page says so at that place.",
+ "groups": [
+  {
+   "name": "Shastra and old texts",
+   "items": [
+    {
+     "title": "Chandogya Upanishad 2.9",
+     "url": "https://www.sacred-texts.com/hin/sbe01/sbe01043.htm",
+     "for": "The seven parts of the day, as parts of the Saam"
+    },
+    {
+     "title": "Chandogya Upanishad 2.5",
+     "url": "https://sacred-texts.com/hin/sbe01/sbe01039.htm",
+     "for": "The ritus as parts of the Saam"
+    },
+    {
+     "title": "Prashna Upanishad",
+     "url": "https://www.shastras.com/upanishads-atharva-veda/prasna-upanishad/",
+     "for": "The five pranas, 3.5 to 3.7"
+    },
+    {
+     "title": "Shariraka Upanishad",
+     "for": "Places of mun, buddhi, ahankaar and chitta"
+    },
+    {
+     "title": "Amritanada Upanishad 35-36",
+     "for": "Places of the five pranas"
+    },
+    {
+     "title": "Naradiya Shiksha 1.5.5-7",
+     "for": "Where each swara rises in the body"
+    },
+    {
+     "title": "Natyashastra, chapter 6",
+     "url": "https://www.wisdomlib.org/hinduism/book/the-natyashastra/d/doc209700.html",
+     "for": "The eight rasas"
+    },
+    {
+     "title": "Natyashastra, chapter 7",
+     "url": "https://www.wisdomlib.org/hinduism/book/the-natyashastra/d/doc209702.html",
+     "for": "Lasting and passing bhav"
+    },
+    {
+     "title": "Natyashastra, chapter 29",
+     "url": "https://vishvasa.github.io/kAvyam/laxaNam/kalAvisheShaH/nATyam/nATya-shAstram/manamohanAnuvAdaH/29",
+     "for": "Swaras and the rasas they serve"
+    },
+    {
+     "title": "Shat-Chakra-Nirupana, in The Serpent Power",
+     "url": "https://archive.org/stream/x-the-serpent-power/x%20%20The%20serpent%20power_djvu.txt",
+     "for": "The chakras, their lotuses, letters and seeds"
+    },
+    {
+     "title": "Garuda Purana 15",
+     "url": "https://sacred-texts.com/hin/gpu/gpu17.htm",
+     "for": "The chakras in a Purana"
+    },
+    {
+     "title": "Sangita Ratnakara, explained by Hareesh, part 1",
+     "url": "https://hareesh.org/blog/2015/6/14/10-cakra-system-for-musicians",
+     "for": "The chakras for musicians"
+    },
+    {
+     "title": "Sangita Ratnakara, explained by Hareesh, part 2",
+     "url": "https://hareesh.org/blog/2015/6/16/the-10-cakra-system-from-jewel-mine-of-music-part-2-of-2",
+     "for": "The chakras for musicians"
+    },
+    {
+     "title": "Ashtanga Hridaya, Sutrasthana 12",
+     "for": "What each prana does in the body"
+    },
+    {
+     "title": "Charaka Samhita, Chikitsasthana 28",
+     "url": "https://www.wisdomlib.org/hinduism/book/charaka-samhita-english/d/doc1083057.html",
+     "for": "What each prana does in the body"
+    },
+    {
+     "title": "Kalidasa, Ritusamhara",
+     "url": "https://sacred-texts.com/hin/sha/sha18.htm",
+     "for": "The six ritus in poetry"
+    }
+   ]
+  },
+  {
+   "name": "Books on raag",
+   "items": [
+    {
+     "title": "Raga Nidhi, volume 1, B. Subba Rao",
+     "url": "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol1",
+     "for": "Ras and prakriti of raags"
+    },
+    {
+     "title": "Raga Nidhi, volume 2, B. Subba Rao",
+     "url": "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol2",
+     "for": "Ras and prakriti of raags"
+    },
+    {
+     "title": "Raga Nidhi, volume 3, B. Subba Rao",
+     "url": "https://archive.org/details/raganidhiacomparativestudyofhindustanikarnatikragassubbaraob.vol3",
+     "for": "Ras and prakriti of raags"
+    },
+    {
+     "title": "The Raga Guide, edited by Joep Bor",
+     "url": "https://archive.org/details/ragaguideasurveyof74hindustaniragassvarnalataraoetalled.joepbar",
+     "for": "Ras and prakriti of raags"
+    },
+    {
+     "title": "Rag Parichay, part 1, Harishchandra Shrivastava",
+     "url": "https://archive.org/details/YSVO_rag-parichay-part-1-harischandra-shrivastava",
+     "for": "Ras and prakriti of raags"
+    },
+    {
+     "title": "Sangeet Visharad, Vasant",
+     "url": "https://archive.org/details/in.ernet.dli.2015.442381",
+     "for": "Ras and prakriti of raags"
+    },
+    {
+     "title": "Selected Hindustani Ragas, Patrick Moutal",
+     "url": "https://archive.org/details/axzo-a-comparative-study-of-selected-hindustani-ragas-b",
+     "for": "Ras and prakriti of raags"
+    },
+    {
+     "title": "Lakshya Sangitam, V. N. Bhatkhande",
+     "url": "https://sanskritdocuments.org/doc_z_misc_major_works/lakShyasangItam.html",
+     "for": "Ras and prakriti of raags"
+    },
+    {
+     "title": "Sangita Darpana, Damodara",
+     "url": "https://archive.org/details/TxtSktSangItaDarpaNaDamodaraTMSSML19520101",
+     "for": "Old descriptions of raags"
+    }
+   ]
+  },
+  {
+   "name": "Taal and forms of song",
+   "items": [
+    {
+     "title": "Raga Junglism, on taals",
+     "url": "https://ragajunglism.org/ragas/talas",
+     "for": "Beats and claps of each taal"
+    },
+    {
+     "title": "The Concept of Tala in Semi-Classical Music, Sahapedia",
+     "url": "https://www.sahapedia.org/sites/default/files/The%20Concept%20of%20Tala%20in%20Semi-Classical%20Music.pdf",
+     "for": "Taals of the lighter forms"
+    },
+    {
+     "title": "Tala, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tala_(music)",
+     "for": "Taal and laya"
+    },
+    {
+     "title": "Khyal, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Khyal",
+     "for": "What khayal is"
+    },
+    {
+     "title": "Vocal forms in India, GKToday",
+     "url": "https://www.gktoday.in/important-classical-semi-classical-and-light-vocal-forms-in-india/",
+     "for": "The other forms of song"
+    },
+    {
+     "title": "Ritu, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ritu_(season)",
+     "for": "Months of the six ritus"
+    }
+   ]
+  },
+  {
+   "name": "Modern charts and studies",
+   "items": [
+    {
+     "title": "What are the 7 chakras, Yoga International",
+     "url": "https://yogainternational.com/article/view/what-are-the-7-chakras/",
+     "for": "The chakras as taught today"
+    },
+    {
+     "title": "Amit Ray, chart of 84 raags",
+     "url": "https://amitray.com/the-84-ragas-of-indian-classical-music-a-complete-guide/",
+     "for": "Which note goes with which chakra"
+    },
+    {
+     "title": "Mathur and others, 2015",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4415143/",
+     "for": "What listeners felt in raags"
+    },
+    {
+     "title": "Kunikullaya Ubrangala and others, 2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9601678/",
+     "for": "Raags, stress and the heart rate"
+    },
+    {
+     "title": "Mirmohamadi and others, 2024",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11367212/",
+     "for": "A review of two-tone beats"
+    },
+    {
+     "title": "Ingendoh and others, 2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10198548",
+     "for": "A review of two-tone beats"
+    },
+    {
+     "title": "Jirakittayakorn and Wongsawat, 2018",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6165862/",
+     "for": "A 3 Hz beat and sleep"
+    },
+    {
+     "title": "Jirakittayakorn and Wongsawat, 2017",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5487409",
+     "for": "A 6 Hz beat"
+    },
+    {
+     "title": "Calamassi and others, 2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9534204",
+     "for": "432 Hz beside 440 Hz"
+    },
+    {
+     "title": "Hohneck and others, 2025",
+     "url": "https://doaj.org/article/bf44e33c0c3a4d529e250c39c927c1a0",
+     "for": "432 Hz beside 443 Hz"
+    },
+    {
+     "title": "Akimoto and others, 2018",
+     "url": "https://scirp.org/journal/paperinformation?paperid=87146",
+     "for": "528 Hz"
+    },
+    {
+     "title": "MIT News, 2025",
+     "url": "https://news.mit.edu/index%2ephp/2025/study-suggests-40hz-sensory-stimulation-may-benefit-some-alzheimers-patients-1114",
+     "for": "40 Hz"
+    },
+    {
+     "title": "Solfeggio frequencies, science and myth",
+     "url": "https://digitaldharma-io.pages.dev/if/solfeggio-frequencies-science-myth",
+     "for": "Where the solfeggio numbers come from"
+    },
+    {
+     "title": "Gongs Unlimited, the cosmic octave",
+     "url": "https://gongs-unlimited.com/blogs/unlimited-blog/the-cosmic-octave-orbits-frequencies-and-math-part-3",
+     "for": "The 136.1 Hz tone"
+    }
+   ]
+  },
+  {
+   "name": "Recordings",
+   "items": [
+    {
+     "title": "Internet Archive",
+     "url": "https://archive.org",
+     "for": "Most of the songs. Each song shows its own page"
+    },
+    {
+     "title": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org",
+     "for": "The rest of the songs"
+    },
+    {
+     "title": "Saraga, CompMusic",
+     "url": "https://mtg.github.io/saraga",
+     "for": "Raag, taal and laya of some songs"
+    }
+   ]
+  }
+ ],
+ "sites": {
+  "ragajunglism.org": "Raga Junglism",
+  "tanarang.com": "Tanarang",
+  "darbar.org": "Darbar",
+  "en.wikipedia.org": "Wikipedia",
+  "oceanofragas.com": "Ocean of Ragas",
+  "spardhaschoolofmusic.com": "Spardha School of Music"
+ }
+}

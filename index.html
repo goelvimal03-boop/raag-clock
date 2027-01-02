@@ -87,7 +87,7 @@ select,input{width:100%;min-height:44px;font:16px Mukta,system-ui,sans-serif;pad
 .told{padding:12px 14px;background:var(--ink);color:var(--bg);font-weight:400;font-size:15px}.told h3{font:400 21px/1.15 "Rozha One",Georgia,serif;margin-bottom:6px}.told .fine{margin-top:8px}
 .told.beside{position:absolute;z-index:7;top:calc(100% + 4px);width:308px;border-radius:12px;box-shadow:0 8px 30px #0006}
 .hint{justify-self:start;text-decoration:underline dotted 1px;text-underline-offset:4px;cursor:help}.field,#picks label{position:relative}
-.told .source{margin-top:8px}.what{position:absolute;z-index:8;bottom:calc(100% - 20px);left:0;width:320px;border-radius:12px;box-shadow:0 8px 30px #0006}.what.left{left:auto;right:0}.told a{color:inherit}
+.what p+p{margin-top:8px}.what{position:absolute;z-index:8;bottom:calc(100% - 20px);left:0;width:320px;border-radius:12px;box-shadow:0 8px 30px #0006}.what.left{left:auto;right:0}.told a{color:inherit}
 @media(max-width:700px){#picks>:has(>.what){grid-column:1/-1}.hint{min-height:44px;display:flex;align-items:center}.what,.what.left{position:static;width:auto;box-shadow:none;margin-bottom:4px}}
 .choices :focus-visible{outline-offset:-2px}
 #msg:not(:empty){padding:10px 12px;border:2px solid var(--ink);border-radius:8px;font-weight:600}
@@ -151,6 +151,7 @@ footer summary{min-height:44px;display:flex;align-items:center;font-weight:600;c
 footer summary::after{content:"+";margin-left:auto;font-size:22px}
 footer details[open] summary::after{content:"\2212"}
 footer details p{max-width:70ch;margin:0 0 12px}
+#sources ul{max-width:80ch;margin:0 0 12px;padding-left:20px;overflow-wrap:anywhere} #sources li{margin:0 0 6px}
 footer>p{border-top:1px solid;padding-top:14px}
 .fine{font-size:14px}
 #tour{position:fixed;inset:0;z-index:20}#tour.offer{inset:auto 0 0 0}#tour.offer #tourRing,#tour.offer #tourHand{display:none}
@@ -366,6 +367,7 @@ tbody tr.listed{cursor:default}
     <p data-t>This is version <span class="version">Beta 1.2</span>, still being tested, so expect changes.</p>
     <p><button data-t class="small" id="welcomeAgain" hidden>Play the introduction again</button></p>
   </details>
+  <details><summary data-t>Sources</summary><div id="sources"></div></details>
   <details><summary data-t>Credits and copyright</summary>
     <p data-t>The recordings are not ours. Each belongs to its own rights holder. They stream from the <a href="https://archive.org">Internet Archive</a> and <a href="https://commons.wikimedia.org">Wikimedia Commons</a>, and every song shows its source, rights holder and licence where the source gives them.</p>
     <p id="ncNote"></p>
@@ -553,7 +555,7 @@ const partsOf=slot=>PARTS.filter(p=>p.slot===slot&&!p.night).map(p=>p.name);
 const FILTERS=["time","season","raag","ras","prakriti","taal","laya","mood","chakra","body","kind","origin","length","added","artist"], PICKS=[...FILTERS,"slots","moon","chant","tanpura","depth","place"];
 
 const SONGS=/*SONGS*/[];
-let raags=/*RAAGS*/{}, frequencies=/*FREQUENCIES*/[], chakraMap=/*CHAKRAS*/{}, rasMap=/*RASAS*/{}, taalMap=/*TAALS*/{}, rituMap=/*RITUS*/{}, artists=/*ARTISTS*/{}, bodyMap=/*BODY*/{}, filterMap=/*FILTERS*/{}, intro=/*INTRO*/{}, making=/*MAKING*/{}, bhavnaVoice=/*BHAVNA*/{}, journeyVoice=/*JOURNEY*/{}; // definitions, the frequency library, raags matched to chakras and to ras, the taals, the welcome, and the time spent making the site
+let raags=/*RAAGS*/{}, frequencies=/*FREQUENCIES*/[], chakraMap=/*CHAKRAS*/{}, rasMap=/*RASAS*/{}, taalMap=/*TAALS*/{}, rituMap=/*RITUS*/{}, artists=/*ARTISTS*/{}, bodyMap=/*BODY*/{}, filterMap=/*FILTERS*/{}, sourceMap=/*SOURCES*/{}, intro=/*INTRO*/{}, making=/*MAKING*/{}, bhavnaVoice=/*BHAVNA*/{}, journeyVoice=/*JOURNEY*/{}; // definitions, the frequency library, raags matched to chakras and to ras, the taals, the welcome, and the time spent making the site
 let tracks=[], current=null, wanted=false, bag=[], fails=0, part=PARTS[0], chanting=false, lastCheck=Date.now(), fading=false, began=0;
 let saved={}; try{saved=JSON.parse(localStorage.getItem("raagclock")||"{}")}catch{}
 
@@ -612,7 +614,7 @@ function noteOn(k,v){
 function bodyNote(id){
   const p=bodyPart(id); if(!p)return; const fine=el("p",own(bodyMap.note)); fine.className="fine";
   return [own(p),says("body",id),[["Place",capital(tr(p.place))],["Where the place is named",p.placeSource],["Main note of the raags",p.vadis.map(v=>tr(v)).join(", ")],
-    ["How the note is joined to it",p.vadis.length===7?"This part is in all the limbs, so it takes all seven notes. That step is ours.":p.swaraLink==="text"?"The Naradiya Shiksha names this place for the note.":"By a modern chart of notes and chakras, not by an old text."],heardIn(t=>p.vadis.includes(t.vadi))],fine];
+    ["How the note is joined to it",p.vadis.length===7?"This part is in all the limbs, so it takes all seven notes. That step is ours.":p.swaraLink==="text"?"The Naradiya Shiksha names this place for the note.":"By a modern chart of notes and chakras, not by an old text."],["Where the works are told",filterMap.works?.[id]&&"Ashtanga Hridaya, Sutrasthana 12, and Charaka, Chikitsasthana 28"],heardIn(t=>p.vadis.includes(t.vadi))],fine];
 }
 function tell(v){
   clearTimeout(telling); told=v; $(menuOpen||"body").querySelector(".told")?.remove(); if(!v||!menuOpen||!NOTES[menuOpen])return;
@@ -689,7 +691,7 @@ let explained="", explaining, kept=false; const narrow=matchMedia("(max-width:70
 function explain(k,keep=false){
   clearTimeout(explaining); if(explained){$(explained).parentNode.querySelector(".what")?.remove();$(explained+"Face")?.removeAttribute("aria-describedby")} explained=""; kept=false;
   const x=k&&filterMap.filters?.[k]; if(!x||menuOpen===k)return;
-  const field=$(k).parentNode, name=field.firstElementChild, note=el("aside","",el("h3",name.textContent),el("p",tr(x.what)),...(x.sources.length?[sourceLine(x.sources)]:[]));
+  const field=$(k).parentNode, name=field.firstElementChild, note=el("aside","",el("h3",name.textContent),el("p",tr(x.what)),...(["ras","prakriti","mood"].includes(k)?[el("p",tr(filterMap.example))]:[]),...(x.sources.length?[sourceLine(x.sources)]:[]));
   note.className="told what"; note.id="whatNote"; note.setAttribute("role","note"); name.after(note); $(k+"Face")?.setAttribute("aria-describedby","whatNote"); explained=k; kept=keep;
   if(note.getBoundingClientRect().right>innerWidth-8)note.classList.add("left");
 }
@@ -732,7 +734,7 @@ const FACETS={
   // Matched by the raag's main note. The crown stays in the list, empty, because no raag here has its note.
   chakra:{any:"Any chakra",test:has("chakra"),choices:()=>(chakraMap.chakras||[]).map(c=>[c.name,chakraText(c)])},
   // The parts of the gross and the subtle body, by the raag's main note, from body.json. It never narrows the music by itself.
-  body:{first:"Any part of the body",test:(t,v)=>!!bodyPart(v)?.vadis.includes(t.vadi),choices:()=>(bodyMap.parts||[]).map(p=>[p.id,own(p),own(bodyMap.groups.find(g=>g.id===p.group))])},
+  body:{first:"Any part of the body",test:(t,v)=>!!bodyPart(v)?.vadis.includes(t.vadi),choices:()=>(bodyMap.parts||[]).map(p=>[p.id,own(p)+(filterMap.works?.[p.id]?`: ${tr(filterMap.works[p.id])}`:""),own(bodyMap.groups.find(g=>g.id===p.group))])},
   kind:{any:"All raag music",test:has("kind"),choices:()=>[...[...new Set(["Sargam","Instrumental","Nirgun",...tracks.flatMap(t=>t.kind)])].filter(v=>v!=="Frequency").sort().map(v=>[v,tr(v)]),["Frequency",tr("Frequency"),tr("Plays on its own")]]},
   origin:{first:"Both",test:has("region"),choices:()=>["National","International"].map(v=>[v,tr(v)])},
   length:{first:"Any length",test:(t,v)=>t.minutes>0&&LENGTHS[v][1](t.minutes),choices:()=>Object.entries(LENGTHS).map(([k,v])=>[k,tr(v[0])])},
@@ -1358,9 +1360,28 @@ function draw(){
 const el=(tag,text,...inside)=>{const e=document.createElement(tag);if(text)e.textContent=text;e.append(...inside);return e};
 const link=(text,url)=>{if(!/^https?:\/\//.test(url||""))return text;const a=el("a",text);a.href=url;a.target="_blank";a.rel="noopener";return a};
 const addFacts=(list,facts)=>{for(const [name,text] of facts)if(text)list.append(el("div","",el("dt",tr(name)),el("dd",tr(text))))};
+// The title of a source, from sources.json, else the name of its site.
+function sourceName(url){
+  const book=(sourceMap.groups||[]).flatMap(g=>g.items).find(x=>x.url===url), host=new URL(url).hostname;
+  return book?tr(book.title):sourceMap.sites?.[host]||host.replace(/^(www|en)\./,"");
+}
+// The "Sources" drop-down: the books and pages by subject, then every raag and every artist with its own.
+function drawSources(){
+  const row=(name,inside,what)=>el("li","",name,...inside,what?el("span",` ${what}`):"");
+  const fold=(title,rows)=>{const d=el("details","",el("summary",title)),list=el("ul");d.append(list);d.ontoggle=()=>{if(d.open&&!list.children.length)list.append(...rows())};return d};
+  const named=urls=>urls.flatMap((u,i)=>[i?"; ":" ",link(sourceName(u),u)]), own=(map,name)=>()=>Object.keys(map).filter(k=>map[k].urls.length).sort().map(k=>row(el("b",`${name(k)}:`),named(map[k].urls)));
+  const byRaag={}, add=(k,urls)=>{const x=byRaag[k]??={urls:[]};for(const u of urls||[])if(/^https?:/.test(u)&&!x.urls.includes(u))x.urls.push(u)};
+  for(const [k,d] of Object.entries(raags))add(k,d.sources);
+  for(const [k,d] of Object.entries(chakraMap.raags||{}))add(k,[d.source]);
+  for(const [k,d] of Object.entries(rasMap.raags||{})){add(k,d.sources);add(k,d.prakriti?.sources)}
+  const byArtist=Object.fromEntries(Object.entries(artists).map(([k,a])=>[k,{urls:a.sources||[]}]));
+  $("sources").replaceChildren(el("p",tr(sourceMap.intro||"")),
+    ...(sourceMap.groups||[]).map(g=>fold(tr(g.name),()=>g.items.map(x=>row(x.url?link(tr(x.title),x.url):el("b",tr(x.title)),[],`· ${tr(x.for)}`)))),
+    fold(tr("Raag by raag"),own(byRaag,k=>tr(k))),fold(tr("Artist by artist"),own(byArtist,k=>tr(k))));
+}
 function sourceLine(urls){
   const from=el("p",tr("Sources: ")); from.className="fine"; from.style.marginTop="8px";
-  urls.forEach((s,i)=>from.append(i?", ":"",link(new URL(s).hostname.replace(/^(www|en)\./,""),s)));
+  urls.forEach((s,i)=>from.append(i?"; ":"",link(sourceName(s),s)));
   return from;
 }
 const seedOf=c=>c.seed&&(lang==="hi"?tr(c.seed):`${c.seed} (${c.seedLetter})`);
@@ -1748,15 +1769,15 @@ const online=location.protocol.startsWith("http");
 async function refresh(){
   try{
     const read=async name=>{const r=await fetch(name,{cache:"no-cache"});if(!r.ok)throw new Error(r.status);return r.json()};
-    const [songs,...rest]=await Promise.all(["songs.json","raags.json","frequencies.json","chakras.json","rasas.json","taals.json","intro.json","making.json","hindi.json","ritus.json","artists.json","body.json","voices.json","filters.json"].map(read));
-    [raags,frequencies,chakraMap,rasMap,taalMap,intro,making,hindi,rituMap,artists,bodyMap,{bhavna:bhavnaVoice={},journey:journeyVoice={}}]=rest;
+    const [songs,...rest]=await Promise.all(["songs.json","raags.json","frequencies.json","chakras.json","rasas.json","taals.json","intro.json","making.json","hindi.json","ritus.json","artists.json","body.json","voices.json","filters.json","sources.json"].map(read));
+    [raags,frequencies,chakraMap,rasMap,taalMap,intro,making,hindi,rituMap,artists,bodyMap,{bhavna:bhavnaVoice={},journey:journeyVoice={}},filterMap,sourceMap]=rest;
     renew();
     useSongs(songs);
   }catch{if(!tracks.length)say("The song list did not load. Check your connection and reload the page.")}
 }
 // Everything on the page that does not change with the music, in the language chosen.
 function dressPage(){
-  drawNirgun(); dressSitting(); setQuiet(quiet); if(voice.getAttribute("src"))hush(); dressHear();
+  drawNirgun(); drawSources(); dressSitting(); setQuiet(quiet); if(voice.getAttribute("src"))hush(); dressHear();
   document.documentElement.lang=lang;
   for(const e of document.querySelectorAll("[data-t]")){e.english??=e.innerHTML;e.innerHTML=tr(e.english)}
   for(const e of document.querySelectorAll("[aria-label]:not(#barPlay)")){e.label??=e.getAttribute("aria-label");e.setAttribute("aria-label",tr(e.label))}
