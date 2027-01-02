@@ -7,7 +7,7 @@ MUSIC_FOLDER holds the finished recordings and pieces.json, the list of those th
  title     and titleHindi
  raag      spelled as in raags.json; the hour and the ritu come from the songs of that raag already here
  form      such as Alap (an alap has no taal)
- mood      up to three words from rasas.json, such as "Calm, serene"
+ mood      up to three words that the library already uses, such as "Calm, serene"
  sa        the Sa of the melody in Hz
  onlyPicked  true if it should never come up by itself, only when it is chosen
  note      and noteHindi: one or two lines on what one hears, without any claim of a cure
@@ -21,14 +21,14 @@ RATE = "64k"  # the flute and the tanpura have next to nothing above 8 kHz
 CREDIT = "Presented by Vimal Goel, flute and tanpura made by Claude AI"
 read = lambda name: json.loads((HERE / name).read_text())
 songs, raags, hindi = read("songs.json"), read("raags.json"), read("hindi.json")
-known = {m.lower() for r in read("rasas.json")["rasas"] for m in r["moods"]}
+known = {m.lower() for r in read("rasas.json")["rasas"] for m in r["moods"]} | {m.strip().lower() for s in songs for m in s["mood"].split(",")}
 (music / "player").mkdir(exist_ok=True)
 out = []
 for p in json.loads((music / "pieces.json").read_text()):
     raag, same = p["raag"], [s for s in songs if s["raag"] == p["raag"]]
     assert raag in raags and same, f"No such raag in the library: {raag}"
     lost = [m for m in map(str.strip, p["mood"].lower().split(",")) if m not in known]
-    assert not lost, f"Mood words without a ras: {lost}"
+    assert not lost, f"Mood words the library does not use: {lost}"
     name = re.sub(r"[^a-z0-9]+", "-", p["title"].lower()).strip("-")
     small, whole = music / "player" / f"{name}.mp3", music / p["file"]
     if not small.exists() or small.stat().st_mtime < whole.stat().st_mtime:
