@@ -1,0 +1,24 @@
+[
+ {
+  "id": "ours-alap-432-in-bhupali",
+  "ours": true,
+  "title": "Alap 432 in Bhupali",
+  "raag": "Bhoopali",
+  "slot": 18,
+  "season": "",
+  "type": "Instrumental",
+  "form": "Alap",
+  "mood": "Calm, serene, meditative",
+  "region": "National",
+  "artist": "Claude AI",
+  "credit": "Presented by Vimal Goel, flute and tanpura made by Claude AI",
+  "minutes": 11.0,
+  "sa": 272.1,
+  "note": "A slow alap with no beat. It opens on Sa, rests long on Ga, climbs to the upper Sa and comes home.",
+  "onlyPicked": false,
+  "year": "2027",
+  "added": "2027-01-03",
+  "clearance": "cleared",
+  "audio": "ours/alap-432-in-bhupali.mp3"
+ }
+]

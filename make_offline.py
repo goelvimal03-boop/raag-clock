@@ -17,7 +17,16 @@ if len(sys.argv) > 2:
             s["audio"] = links[s["id"]]
     assert page.count("clearedOnly:true") == 1
     page = page.replace("clearedOnly:true", "clearedOnly:false")
-data = {"/*SONGS*/[]": json.dumps(songs, ensure_ascii=False)}
+# Our own compositions go inside the file. Their recordings are kept outside this repository: in the folder "ours" beside this
+# script, or in our-music/player next to the folder of the links file (see ours.py). One whose recording is missing is left out.
+ours = json.loads((here / "ours.json").read_text())
+places = [here / "ours"] + [pathlib.Path(p).resolve().parent.parent / "our-music" / "player" for p in sys.argv[2:3]]
+for t in ours:
+    f = next((f for f in (place / pathlib.Path(t["audio"]).name for place in places) if f.exists()), None)
+    t["audio"] = f and "data:audio/mpeg;base64," + base64.b64encode(f.read_bytes()).decode()
+    if not f:
+        print(f"No recording of {t['title']}: it is left out.")
+data = {"/*SONGS*/[]": json.dumps(songs, ensure_ascii=False), "/*OURS*/[]": json.dumps([t for t in ours if t["audio"]], ensure_ascii=False)}
 intro = json.loads((here / "intro.json").read_text())
 if intro["audio"]:
     intro["audio"] = "data:audio/mpeg;base64," + base64.b64encode((here / intro["audio"]).read_bytes()).decode()

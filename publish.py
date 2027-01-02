@@ -10,7 +10,7 @@ from pathlib import Path
 HERE=Path(__file__).resolve().parent
 OLD,NEW="https://goelvimal03-boop.github.io/raag-clock/","https://goelvimal03-boop.github.io/dhwanikiyatra/"
 SONGS=["songs.json","artists.json","raags.json","rasas.json","chakras.json","taals.json","hindi.json"]
-PAGE=["body.json","filters.json","sources.json","frequencies.json","ritus.json","intro.json","making.json","manifest.webmanifest","icon.svg","icon-192.png","icon-512.png",".nojekyll"]
+PAGE=["body.json","filters.json","sources.json","ours.json","frequencies.json","ritus.json","intro.json","making.json","manifest.webmanifest","icon.svg","icon-192.png","icon-512.png",".nojekyll"]
 
 site=Path(sys.argv[1]).resolve()
 if site==HERE or not (site/".git").exists():sys.exit("Give the folder of the website's repository.")
@@ -26,6 +26,12 @@ if "--songs" not in sys.argv:
     # Listed by hand in search consoles: search engines do not look for it in a folder of github.io.
     (site/"sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n <url><loc>{NEW}</loc></url>\n</urlset>\n')
     shutil.copytree(HERE/"fonts",site/"fonts",dirs_exist_ok=True)
+    # Our own compositions: python3 publish.py SITE_FOLDER --ours FOLDER brings their recordings from our-music/player.
+    if "--ours" in sys.argv:
+        (site/"ours").mkdir(exist_ok=True)
+        for t in json.loads((HERE/"ours.json").read_text()):shutil.copyfile(Path(sys.argv[sys.argv.index("--ours")+1])/Path(t["audio"]).name,site/t["audio"])
+    lost=[t["audio"] for t in json.loads((HERE/"ours.json").read_text()) if not (site/t["audio"]).exists()]
+    if lost:sys.exit(f"Our own recordings are missing in the site: {lost}")
     # The recordings of Claude's voice live only in the website's repository.
     voices={}
     for f in sorted((site/"voice").glob("*.mp3")):
